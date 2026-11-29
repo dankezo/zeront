@@ -125,11 +125,14 @@ def _ver_tuple(s):
 def _in_range(version, range_expr):
     """Evaluate simple '>=a <=b' / '>=a <b' comparator chains."""
     vt = _ver_tuple(version)
+    tokens = (range_expr or "").split()
+    if not tokens:
+        return False
     ok = True
-    for token in (range_expr or "").split():
-        m = re.match(r"(>=|<=|>|<|=)?\s*([\d.]+)", token)
+    for token in tokens:
+        m = re.fullmatch(r"(>=|<=|>|<|=)?(\d+(?:\.\d+)*)", token)
         if not m:
-            continue
+            return False
         op, vs = m.group(1) or "=", m.group(2)
         ct = _ver_tuple(vs)
         if op == ">=":
@@ -157,12 +160,19 @@ def t_check_site(args):
     for x in f["featured"]:
         m = x.get("match") or {}
         if m.get("type") == "server-version":
-            mm = re.search(re.escape(m["product"]) + r"/([\d.]+)", server, re.I)
-            if mm and _in_range(mm.group(1), m.get("affected_range", "")):
+            mm = re.search(re.escape(m["product"]) + r"/(\d+\.\d+\.\d+)", server, re.I)
+            if not mm:
+                continue
+            version = mm.group(1)
+            if version in (m.get("patched_versions") or []) or any(
+                _in_range(version, r) for r in (m.get("patched_ranges") or [])
+            ):
+                continue
+            if _in_range(version, m.get("affected_range", "")):
                 results.append({
                     "flaw": x["id"], "cves": x["cves"], "matched": True,
                     "certainty": m.get("certainty", "version-match"),
-                    "evidence": f"{m['product']} {mm.group(1)} inside affected range {m.get('affected_range')}",
+                    "evidence": f"{m['product']} {mm.group(1)} matches the tracked affected version rule",
                     "fix_en": x["fix_en"], "note": m.get("note_en") or m.get("note_vi", ""),
                 })
         elif m.get("type") == "page-signal":

@@ -17,7 +17,8 @@ function zCmpVer(a, b) {
   return 0;
 }
 function zInRange(v, range) {
-  return String(range || '').split(/\s+/).filter(Boolean).every(function (part) {
+  var parts = String(range || '').trim().split(/\s+/).filter(Boolean);
+  return parts.length > 0 && parts.every(function (part) {
     var m = part.match(/^(>=|<=|>|<|=)?(\d+(?:\.\d+)*)$/);
     if (!m) return false;
     var op = m[1] || '=', c = zCmpVer(v, m[2]);
@@ -41,7 +42,9 @@ function zEvalFingerprint(fp, featured) {
         var vm = fp.server.match(re);
         if (vm) {
           var v = vm[1];
-          if ((m.patched_versions || []).indexOf(v) >= 0) out.push({ item: f, verdict: 'patched', evidence: fp.server });
+          var patched = (m.patched_versions || []).indexOf(v) >= 0 ||
+            (m.patched_ranges || []).some(function (range) { return zInRange(v, range); });
+          if (patched) out.push({ item: f, verdict: 'patched', evidence: fp.server });
           else if (zInRange(v, m.affected_range)) out.push({ item: f, verdict: 'match', evidence: fp.server });
           else out.push({ item: f, verdict: 'clear', evidence: fp.server });
         }

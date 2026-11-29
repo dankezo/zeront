@@ -23,13 +23,13 @@
    "severity": "critical",
    "title_vi": "nginx HTTP/2 - lỗi 'nginx2root' leo thang đặc quyền",
    "title_en": "nginx HTTP/2 - 'nginx2root' privilege escalation",
-   "affected_vi": "nginx 1.9.5 đến 1.31.8 khi bật HTTP/2",
-   "affected_en": "nginx 1.9.5 to 1.31.8 with HTTP/2 enabled",
+   "affected_vi": "nginx từ 1.9.5 đến 1.31.8 khi bật HTTP/2, trừ nhánh stable 1.30.x từ 1.30.7.",
+   "affected_en": "nginx 1.9.5 through 1.31.8 with HTTP/2 enabled, except stable 1.30.x from 1.30.7 onward.",
    "vn_affected": 830,
    "status_vi": "Đã kiểm chứng từng trường hợp trước khi cảnh báo; cảnh báo đã gửi tới chủ các trang bị ảnh hưởng.",
    "status_en": "Every case was verified before outreach; warnings have been sent to the affected site owners.",
-   "fix_vi": "Nâng nginx lên 1.30.7 trở lên, hoặc tắt HTTP/2.",
-   "fix_en": "Upgrade nginx to 1.30.7 or later, or disable HTTP/2.",
+   "fix_vi": "Cập nhật nginx trong nhánh đang dùng: stable từ 1.30.7, mainline từ 1.31.9. Nếu chưa thể cập nhật, tắt HTTP/2 tạm thời.",
+   "fix_en": "Upgrade nginx on your release branch: stable 1.30.7 or later, mainline 1.31.9 or later. If you cannot upgrade yet, temporarily disable HTTP/2.",
    "tracked_since": "2026-11-19",
    "links": [
     "https://nginx.org/en/security_advisories.html"
@@ -39,11 +39,16 @@
     "product": "nginx",
     "affected_range": ">=1.9.5 <=1.31.8",
     "patched_versions": [
-     "1.30.7"
+     "1.30.7",
+     "1.30.8",
+     "1.31.9"
     ],
     "certainty": "version-match",
     "note_vi": "Khớp dải phiên bản từ banner máy chủ. Lỗi chỉ khai thác được khi bật HTTP/2 - cần kiểm tra thêm, chưa phải kết luận chắc chắn.",
-    "note_en": "Version-range match from the server banner. The flaw also needs HTTP/2 enabled - treat as needs-checking, not a confirmed verdict."
+    "note_en": "Version-range match from the server banner. The flaw also needs HTTP/2 enabled - treat as needs-checking, not a confirmed verdict.",
+    "patched_ranges": [
+     ">=1.30.7 <1.31.0"
+    ]
    }
   },
   {

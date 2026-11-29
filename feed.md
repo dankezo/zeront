@@ -7,9 +7,9 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1808. New KEV this week: 
 
 ### nginx HTTP/2 - 'nginx2root' privilege escalation (CVE-2026-123007, CVE-2026-123633)
 - Affected in Vietnam (verified, aggregate): 830 sites
-- nginx 1.9.5 to 1.31.8 with HTTP/2 enabled
+- nginx 1.9.5 through 1.31.8 with HTTP/2 enabled, except stable 1.30.x from 1.30.7 onward.
 - Every case was verified before outreach; warnings have been sent to the affected site owners.
-- Fix: Upgrade nginx to 1.30.7 or later, or disable HTTP/2.
+- Fix: Upgrade nginx on your release branch: stable 1.30.7 or later, mainline 1.31.9 or later. If you cannot upgrade yet, temporarily disable HTTP/2.
 
 ### React Server Components - unauthenticated remote code execution (CVE-2026-126187)
 - Affected in Vietnam (verified, aggregate): 10 sites

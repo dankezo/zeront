@@ -87,6 +87,17 @@ python3 tools/build_feed.py   # regenerates feed.json, feed.xml, data.js
 python3 -m http.server        # open http://localhost:8000
 ```
 
+Run the offline advisory regression tests with Node.js and Python 3:
+
+```bash
+node --test tests/nginx-advisory.test.mjs
+```
+
+For `server-version` rules, `affected_range` is a space-separated AND chain.
+Exclude versions explicitly listed in `patched_versions` or matching any chain
+in the optional `patched_ranges` before flagging an affected version. A banner
+match is not a confirmed vulnerability and does not account for vendor backports.
+
 ## Part of SecuScan
 
 Zeront is the public radar of **[SecuScan](https://secuscan.dannyphan.me/)** - recurring website security checks for small businesses: daily scanning, plain-language reports, and private warnings when your site is affected by a flaw like the ones tracked here.
