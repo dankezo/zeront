@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Mon, 30 Nov 2026 09:54:37 +0000</lastBuildDate>
+ <lastBuildDate>Tue, 01 Dec 2026 17:27:41 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -25,6 +25,20 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-126187</guid>
    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
    <description>react-server-dom-webpack / parcel / turbopack on React 19.0.0 before fixes 19.0.9, 19.1.10, 19.2.9, 19.3.1 Fix: Upgrade the react-server-dom-* packages to the fixed release for your React branch. Confirmed affected sites in Vietnam (aggregate): 10.</description>
+  </item>
+  <item>
+   <title>CVE-2026-125160 - TYPO3 TYPO3 CMS: TYPO3 CMS Information Disclosure Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-125160</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-125160</guid>
+   <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+   <description>TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, po</description>
+  </item>
+  <item>
+   <title>CVE-2026-61500 - Rejetto HTTP File Server (HFS): Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-61500</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-61500</guid>
+   <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+   <description>Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login r</description>
   </item>
   <item>
    <title>CVE-2026-120705 - OSGeo GeoServer: OSGeo GeoServer XML Injection Vulnerability</title>
@@ -186,19 +200,5 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2024-10441</guid>
    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
    <description>Lỗ hổng nằm trong phần mềm quản lý ổ lưu trữ mạng Synology, ở một tiến trình chạy nền của hệ thống. Kẻ xấu từ xa gửi dữ liệu giả mạo là chạy được lệnh tùy ý trên thiết bị lưu trữ. Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.</description>
-  </item>
-  <item>
-   <title>CVE-2026-40217 - BerriAI LiteLLM: BerriAI LiteLLM Unprotected Alternate Channel Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-40217</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-40217</guid>
-   <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Lỗ hổng nằm ở LiteLLM (cổng kết nối tới các dịch vụ AI), tại một địa chỉ chức năng thử nghiệm không được bảo vệ. Kẻ xấu từ xa truy cập vào địa chỉ đó là chạy được lệnh tùy ý trên máy chủ. BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.</description>
-  </item>
-  <item>
-   <title>CVE-2026-90817 - Vanderbilt University Research Electronic Data Capture (REDCap): Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-90817</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-90817</guid>
-   <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Lỗ hổng nằm ở REDCap (phần mềm thu thập dữ liệu nghiên cứu). Kẻ xấu không cần đăng nhập, chỉ cần gửi yêu cầu web được chế sẵn là chèn và chạy được lệnh tùy ý trên máy chủ. Vanderbilt University Research Electronic Data Capture (REDCap) contains a code injection vulnerability which could allow an unauthenticated attacker to execute arbitrary code on the server. An attacker could exploit this via crafted HTTP r</description>
   </item>
 </channel></rss>
