@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Wed, 02 Dec 2026 22:47:24 +0000</lastBuildDate>
+ <lastBuildDate>Fri, 04 Dec 2026 02:01:53 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -25,6 +25,13 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-126187</guid>
    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
    <description>react-server-dom-webpack / parcel / turbopack on React 19.0.0 before fixes 19.0.9, 19.1.10, 19.2.9, 19.3.1 Fix: Upgrade the react-server-dom-* packages to the fixed release for your React branch. Confirmed affected sites in Vietnam (aggregate): 10.</description>
+  </item>
+  <item>
+   <title>CVE-2026-87887 - Acronis Acronis Backup: Acronis Acronis Backup Incorrect Authorization Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-87887</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-87887</guid>
+   <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Acronis Backup plugin for cPanel &amp; WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.</description>
   </item>
   <item>
    <title>CVE-2026-125160 - TYPO3 TYPO3 CMS: TYPO3 CMS Information Disclosure Vulnerability</title>
@@ -193,12 +200,5 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-76466</guid>
    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
    <description>Thiết bị Cisco Expressway (dùng cho họp và gọi video) bị cài sẵn một thông tin đăng nhập cố định không thay được. Kẻ xấu biết thông tin này và kết nối được vào mạng là chạy được lệnh với quyền cao nhất (root) trên thiết bị trong cụm. Cisco Expressway Series contains a use of hard-coded credentials vulnerability that allows an unauthenticated, remote attacker with persistent cookies and network access to execute commands as root on a clustered device via the database ser</description>
-  </item>
-  <item>
-   <title>CVE-2024-10441 - Synology DiskStation Manager (DSM): Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2024-10441</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2024-10441</guid>
-   <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Lỗ hổng nằm trong phần mềm quản lý ổ lưu trữ mạng Synology, ở một tiến trình chạy nền của hệ thống. Kẻ xấu từ xa gửi dữ liệu giả mạo là chạy được lệnh tùy ý trên thiết bị lưu trữ. Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.</description>
   </item>
 </channel></rss>
