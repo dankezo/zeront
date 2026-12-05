@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeront Extension - Privacy Policy</title>
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0b0e11;color:#e8ecee;margin:0;padding:40px 20px;line-height:1.65}
+  main{max-width:760px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 4px}
+  h2{font-size:18px;margin:28px 0 6px;color:#7ee2ae}
+  p,li{color:#c3ccd1}
+  .muted{color:#8b959c;font-size:14px}
+  a{color:#7ee2ae}
+</style>
+</head>
+<body>
+<main>
+  <h1>Zeront - Vulnerability Radar: Privacy Policy</h1>
+  <p class="muted">Extension published by SecuScan (Danny Phan). Last updated: 5 December 2026.</p>
+
+  <h2>What the extension does</h2>
+  <p>Zeront checks websites you choose against a daily vulnerability radar (built from CISA KEV and public vulnerability data) and, when you ask it to, runs read-only security scans through the Zeront gateway. It works only on public fingerprints - server banners, generator tags and public page signals. It never needs, asks for, or uses your password or admin access to any website.</p>
+
+  <h2>Data we process</h2>
+  <ul>
+    <li><strong>Your watchlist</strong> (the domains you add) and check results are stored locally in your browser's extension storage. They are not uploaded anywhere.</li>
+    <li><strong>Current-tab fingerprint:</strong> when you open the popup, the extension reads the open page's public technology fingerprint (for example the server banner and generator meta tag) and matches it against the public radar feed on your device.</li>
+    <li><strong>Scan requests:</strong> when you press a scan button, only the target domain name is sent to the Zeront gateway (gateway.secuscan.dannyphan.me). The gateway logs the request with the source IP address solely to enforce scan quotas and prevent abuse.</li>
+    <li><strong>Radar feed:</strong> the extension downloads public, aggregate vulnerability data from secuscan.dannyphan.me and dankezo.github.io. Downloading this feed does not identify you to us beyond a normal web request.</li>
+  </ul>
+
+  <h2>Data we do NOT collect</h2>
+  <ul>
+    <li>No browsing history. The extension does not track which pages you visit; it reads a page's fingerprint only when you open the popup or run a check on a site you added.</li>
+    <li>No personal information: no names, emails, accounts, passwords, form contents, or page text.</li>
+    <li>No analytics, no advertising identifiers, no fingerprinting of you or your device.</li>
+  </ul>
+
+  <h2>Sharing</h2>
+  <p>We do not sell, rent, or transfer any data to third parties. Data is used only to provide the extension's security-check functionality.</p>
+
+  <h2>Permissions, in plain words</h2>
+  <ul>
+    <li><em>storage</em> - keep your watchlist and results in your browser.</li>
+    <li><em>alarms</em> - run the daily background check of your watchlist.</li>
+    <li><em>notifications</em> - tell you when a watched site matches a tracked flaw.</li>
+    <li><em>scripting + activeTab</em> - read the current tab's public fingerprint when you open the popup.</li>
+    <li><em>Optional site access</em> - granted by you per domain when you enable daily checks for a site you own; revocable at any time in the options page or Chrome settings.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Questions or removal requests: <a href="mailto:dannyphan190@gmail.com">dannyphan190@gmail.com</a>. Scan opt-out for site owners is described at <a href="https://secuscan.dannyphan.me/scanner/">secuscan.dannyphan.me/scanner</a>.</p>
+</main>
+</body>
+</html>
