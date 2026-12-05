@@ -250,6 +250,16 @@ def main():
         kev_ids = {v["cve"] for v in kev_recent}
     watchlist = fetch_watchlist(kev_ids)
 
+    # Curated major incidents & breaches (hand-picked from the security
+    # watch; these are public incidents, not CVEs, so they live outside
+    # the KEV pipeline). Source file: data/incidents.json.
+    incidents_path = ROOT / "data" / "incidents.json"
+    incidents = []
+    if incidents_path.exists():
+        incidents = json.loads(incidents_path.read_text(encoding="utf-8"))
+        incidents.sort(key=lambda x: x.get("date", ""), reverse=True)
+        incidents = incidents[:12]
+
     week_cutoff = (now - timedelta(days=7)).strftime("%Y-%m-%d")
     kev_new_week = sum(1 for v in kev_recent if v["added"] >= week_cutoff)
 
@@ -270,6 +280,7 @@ def main():
         },
         "featured": featured,
         "kev_recent": kev_recent,
+        "incidents": incidents,
         "match_rules": match_rules,
         "watchlist": watchlist,
         "sources": [
@@ -325,6 +336,16 @@ def main():
         for w in watchlist:
             md.append(f"| [{w['cve']}]({w['link']}) | {w['vendor']} {w['product']} - {w['title']} | {round(w['epss'] * 100)}% |")
         md.append("")
+    if incidents:
+        md.append("## Notable incidents & breaches (curated)")
+        md.append("")
+        md.append("Major public security incidents - breaches, supply-chain compromises and platform incidents. These are not CVEs and carry no Vietnam affected count.")
+        md.append("")
+        for it in incidents:
+            md.append(f"### {it['date']} - {it['title_en']}")
+            md.append(f"- {it['summary_en']}")
+            md.append(f"- Source: [{it['source_name']}]({it['source_url']})")
+            md.append("")
     md.append("Data policy: aggregates only; individual websites are never named. License: MIT. Machine-readable: feed.json (schema zeront-feed/2), feed.xml (RSS), llms.txt.")
     (ROOT / "feed.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 
@@ -347,6 +368,13 @@ def main():
             "link": v["link"],
             "desc": (v["plain_vi"] + " " if v.get("plain_vi") else "") + v["desc"],
             "date": v["added"],
+        })
+    for it in incidents:
+        items.append({
+            "title": f"[Incident] {it['title_en']}",
+            "link": it["source_url"],
+            "desc": it["summary_en"],
+            "date": it["date"],
         })
     rss_items = []
     for it in items:
@@ -376,7 +404,7 @@ def main():
         + "\n</channel></rss>\n"
     )
     (ROOT / "feed.xml").write_text(rss, encoding="utf-8")
-    print(f"OK: featured={len(featured)} kev_recent={len(kev_recent)} kev_total={kev_total} source={kev_source} match_attached={len(attached)} match_rules={len(match_rules)}")
+    print(f"OK: featured={len(featured)} kev_recent={len(kev_recent)} kev_total={kev_total} source={kev_source} match_attached={len(attached)} match_rules={len(match_rules)} incidents={len(incidents)}")
 
 
 if __name__ == "__main__":

@@ -124,6 +124,18 @@ header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba
 .wrow .ep{text-align:right}
 .wrow .ep .n{font-family:var(--mono);font-size:1.35rem;font-weight:700;color:var(--amber);line-height:1}
 .wrow .ep .l{color:var(--dim);font-size:.72rem;margin-top:3px;max-width:180px;line-height:1.4}
+.irows{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel)}
+.irow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 18px;padding:14px 18px;border-top:1px solid var(--line);align-items:center}
+.irow:first-child{border-top:0}
+.irow .im{font-family:var(--mono);font-size:.74rem;color:var(--dim);letter-spacing:.02em}
+.irow .im .tag{color:var(--amber);font-weight:700;text-transform:uppercase}
+.irow .it{font-weight:600;margin-top:3px}
+.irow .it a{color:var(--txt);text-decoration:none}
+.irow .it a:hover{color:var(--green)}
+.irow .id{color:var(--mut);font-size:.85rem;margin-top:2px;line-height:1.5}
+.irow .isrc{text-align:right}
+.irow .isrc .n{font-weight:700;color:var(--green);font-size:.86rem;text-decoration:none;white-space:nowrap}
+.irow .isrc .l{color:var(--dim);font-size:.72rem;margin-top:3px;font-family:var(--mono)}
 .srcgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
 .srccard{display:block;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none}
 .srccard:hover{border-color:var(--green)}
@@ -137,11 +149,12 @@ section{padding:38px 0 6px}
 #tracked{border-top:1px solid rgba(255,255,255,.05);margin-top:30px;padding-top:44px}
 #kev,#agents{position:relative;z-index:0;margin-top:38px;padding-top:46px}
 #kev::before,#agents::before{content:'';position:absolute;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);background:#0a1a12;z-index:-1}
-#sources{margin-top:38px;padding-top:46px}
+#sources,#incidents{margin-top:38px;padding-top:46px}
 #tracked h2::before{content:'01 · ';color:var(--green);font-family:var(--mono)}
 #kev h2::before{content:'02 · ';color:var(--green);font-family:var(--mono)}
-#sources h2::before{content:'03 · ';color:var(--green);font-family:var(--mono)}
-#agents h2::before{content:'04 · ';color:var(--green);font-family:var(--mono)}
+#incidents h2::before{content:'03 · ';color:var(--green);font-family:var(--mono)}
+#sources h2::before{content:'04 · ';color:var(--green);font-family:var(--mono)}
+#agents h2::before{content:'05 · ';color:var(--green);font-family:var(--mono)}
 h2{font-size:1.55rem;font-weight:800;margin-bottom:6px}
 .secsub{color:var(--mut);margin-bottom:22px;max-width:72ch}
 
@@ -297,6 +310,8 @@ footer::before{content:'';position:absolute;top:0;bottom:0;left:calc(50% - 50vw)
   .trow .aff.st{display:block;-webkit-line-clamp:none;overflow:visible}
   .trow .fixline a{white-space:normal}
   .svc{flex-direction:column;align-items:flex-start}
+  .irow{grid-template-columns:1fr}
+  .irow .isrc{text-align:left}
   .hd nav a{display:none}
   .hd nav{gap:0}
   .brand small{white-space:nowrap}
@@ -310,6 +325,7 @@ footer::before{content:'';position:absolute;top:0;bottom:0;left:calc(50% - 50vw)
     <nav>
       <a href="#tracked" data-vi="Đang theo dõi" data-en="Tracked">Đang theo dõi</a>
       <a href="#kev" data-vi="Mới khai thác" data-en="Newly exploited">Mới khai thác</a>
+      <a href="#incidents" data-vi="Sự cố lớn" data-en="Incidents">Sự cố lớn</a>
       <a href="#agents" class="hideS" data-vi="Cho agent" data-en="For agents">Cho agent</a>
       <a href="https://secuscan.dannyphan.me/" data-vi="SecuScan" data-en="SecuScan">SecuScan</a>
       <span class="lang"><button id="lv" class="on">VI</button><button id="le">EN</button></span>
@@ -346,7 +362,7 @@ footer::before{content:'';position:absolute;top:0;bottom:0;left:calc(50% - 50vw)
       </div>
       <label class="scrsc"><input type="checkbox" id="scRsc"> <span data-vi="Trang dùng Next.js / React Server Components" data-en="The site uses Next.js / React Server Components">Trang dùng Next.js / React Server Components</span></label>
       <button class="scbtn" id="scBtn" data-vi="Đối chiếu với radar" data-en="Check against the radar">Đối chiếu với radar</button>
-      <p class="schint" data-vi="Extension Zeront (mục 04 bên dưới) tự đọc các dấu vết này của trang đang mở, khỏi nhập tay." data-en="The Zeront extension (section 04 below) reads these fingerprints from the open page automatically - no typing needed.">Extension Zeront (mục 04 bên dưới) tự đọc các dấu vết này của trang đang mở, khỏi nhập tay.</p>
+      <p class="schint" data-vi="Extension Zeront (mục 05 bên dưới) tự đọc các dấu vết này của trang đang mở, khỏi nhập tay." data-en="The Zeront extension (section 05 below) reads these fingerprints from the open page automatically - no typing needed.">Extension Zeront (mục 05 bên dưới) tự đọc các dấu vết này của trang đang mở, khỏi nhập tay.</p>
       <div id="scResults"></div>
     </div>
   </section>
@@ -371,6 +387,12 @@ footer::before{content:'';position:absolute;top:0;bottom:0;left:calc(50% - 50vw)
     <div id="watchView" hidden>
     <div class="wrows" id="wrows"></div>
     </div>
+  </section>
+
+  <section id="incidents">
+    <h2 data-vi="Sự cố & rò rỉ lớn trên thế giới" data-en="Major incidents & breaches worldwide">Sự cố & rò rỉ lớn trên thế giới</h2>
+    <p class="secsub" data-vi="Các sự cố bảo mật lớn đã công bố - lộ dữ liệu, chiếm chuỗi cung ứng, nền tảng bị xâm nhập - chọn lọc từ nguồn báo chí bảo mật uy tín. Đây không phải lỗ hổng CVE nên không có số ảnh hưởng tại Việt Nam; mục này để nắm bối cảnh và rút bài học phòng ngừa." data-en="Major disclosed security incidents - data breaches, supply-chain compromises, platform breaches - curated from reputable security press. These are not CVEs, so they carry no Vietnam affected count; this section is for situational awareness and prevention lessons.">Các sự cố bảo mật lớn đã công bố - lộ dữ liệu, chiếm chuỗi cung ứng, nền tảng bị xâm nhập - chọn lọc từ nguồn báo chí bảo mật uy tín. Đây không phải lỗ hổng CVE nên không có số ảnh hưởng tại Việt Nam; mục này để nắm bối cảnh và rút bài học phòng ngừa.</p>
+    <div class="irows" id="irows"></div>
   </section>
 
   <section id="sources">
@@ -769,7 +791,22 @@ document.getElementById('copyBtn').addEventListener('click', function(){
     document.body.removeChild(ta);
   }
 });
-function renderAll(){ renderStats(); renderCards(); renderRows(); renderUpd(); renderPrompt(); renderRadar(); renderWatch(); renderSc(); }
+function renderIncidents(){
+  var el = document.getElementById('irows'); if(!el) return;
+  var list = D.incidents || [];
+  el.innerHTML = list.length ? list.map(function(it){
+    var title = lang==='vi' ? it.title_vi : it.title_en;
+    var sum = lang==='vi' ? it.summary_vi : it.summary_en;
+    var tag = lang==='vi' ? it.tag_vi : it.tag_en;
+    var host = ''; try { host = new URL(it.source_url).hostname.replace(/^www\./,''); } catch(e) {}
+    var when = lang==='vi' ? 'Nguồn' : 'Source';
+    return '<div class="irow"><div><div class="im"><span class="tag">'+esc(tag)+'</span> · '+esc(it.date)+'</div>'
+      + '<div class="it"><a href="'+it.source_url+'" target="_blank" rel="noopener">'+esc(title)+'</a></div>'
+      + '<div class="id">'+esc(sum)+'</div></div>'
+      + '<div class="isrc"><a class="n" href="'+it.source_url+'" target="_blank" rel="noopener">'+esc(it.source_name)+'</a><div class="l">'+when+' · '+esc(host)+'</div></div></div>';
+  }).join('') : '<div class="empty">'+T[lang].empty+'</div>';
+}
+function renderAll(){ renderStats(); renderCards(); renderRows(); renderUpd(); renderPrompt(); renderRadar(); renderWatch(); renderIncidents(); renderSc(); }
 document.querySelectorAll('.chip').forEach(function(c){
   c.addEventListener('click', function(){
     document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on');});

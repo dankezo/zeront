@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Sat, 05 Dec 2026 09:14:22 +0000</lastBuildDate>
+ <lastBuildDate>Sat, 05 Dec 2026 12:34:39 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -200,5 +200,33 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-129448</guid>
    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
    <description>Lỗ hổng nằm ở Apache Roller (phần mềm làm trang blog/tin tức), tại cổng nhận dữ liệu XML-RPC. Kẻ xấu không cần đăng nhập, chỉ cần gửi dữ liệu giả mạo là chạy được lệnh tùy ý trên máy chủ. Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authent</description>
+  </item>
+  <item>
+   <title>[Incident] Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems</title>
+   <link>https://www.ynetnews.com/article/by335ilxqx</link>
+   <guid>https://www.ynetnews.com/article/by335ilxqx</guid>
+   <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Per the New York Times citing US officials, China-linked hackers used Artex - an open-source AI framework built for defence - to automate intrusions into CIA, FBI and US Department of Agriculture systems. The FBI warned about Artex on Nov 13; the extent of the breaches is still unclear.</description>
+  </item>
+  <item>
+   <title>[Incident] Woolworths (Australia) breach exposes ~14 million customer records</title>
+   <link>https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/</link>
+   <guid>https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/</guid>
+   <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Attackers gained unauthorised access to the Australian supermarket giant's customer database: names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers. Credit card details, bank data and passwords were not affected, per the company.</description>
+  </item>
+  <item>
+   <title>[Incident] G.SKILL website hacked, software downloads push a Windows backdoor</title>
+   <link>https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</link>
+   <guid>https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</guid>
+   <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Download links on the official gskill.com were altered to point to a lookalike domain, gskill.cfd (registered Dec 1), serving installers disguised as Trident Z Lighting Control with a Windows backdoor. Avoid downloading G.SKILL software until the company confirms the links are safe.</description>
+  </item>
+  <item>
+   <title>[Incident] Acquia (Drupal cloud platform) breached, customers told to rotate every stored secret</title>
+   <link>https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/</link>
+   <guid>https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/</guid>
+   <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Unauthorised activity began Nov 19 inside Acquia's platform; attackers may have copied customer environment configuration data, including environment variables and credentials. Acquia revoked its own keys and told every customer to reissue all secrets stored in their environments.</description>
   </item>
 </channel></rss>
