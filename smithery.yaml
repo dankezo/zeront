@@ -1,0 +1,21 @@
+# Smithery configuration: https://smithery.ai/docs/config#smitheryyaml
+# Zeront MCP server - local stdio server (pure Python 3 standard library).
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      feedUrl:
+        type: string
+        description: "Override the Zeront feed URL (default: the public SecuScan radar feed, mirrored on GitHub Pages)."
+      gatewayUrl:
+        type: string
+        description: "Override the Zeront scan gateway URL (default: https://gateway.secuscan.dannyphan.me)."
+  commandFunction: |-
+    (config) => ({
+      command: 'python3',
+      args: ['mcp/server.py'],
+      env: Object.assign({},
+        config.feedUrl ? { ZERONT_FEED_URL: config.feedUrl } : {},
+        config.gatewayUrl ? { ZERONT_GATEWAY_URL: config.gatewayUrl } : {})
+    })
