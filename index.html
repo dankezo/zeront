@@ -221,6 +221,27 @@ a.tchip:hover{background:rgba(47,191,113,.1)}
 .bdg.due{background:var(--panel2);border:1px solid var(--line);color:var(--mut);font-family:var(--mono);text-transform:none;letter-spacing:0}
 .empty{color:var(--dim);text-align:center;padding:26px;border:1px dashed var(--line);border-radius:12px}
 
+/* self-check (inline matcher against the full feed item list) */
+.selfcheck{margin-top:16px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.selfcheck h3{font-size:1.02rem;margin-bottom:4px}
+.selfcheck .scsub{color:var(--mut);font-size:.88rem;max-width:78ch}
+.scgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.scgrid label{display:block;color:var(--dim);font-size:.78rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin-bottom:5px}
+.scgrid input[type=text]{width:100%;background:var(--panel2);border:1px solid var(--line);border-radius:10px;color:var(--txt);font:inherit;font-size:.93rem;padding:10px 14px}
+.scrsc{display:flex;gap:9px;align-items:center;margin-top:13px;color:var(--mut);font-size:.9rem;cursor:pointer}
+.scbtn{margin-top:14px;background:var(--green);color:#06281a;border:0;font:inherit;font-weight:700;font-size:.93rem;padding:11px 20px;border-radius:10px;cursor:pointer}
+.scbtn:hover{filter:brightness(1.08)}
+.schint{color:var(--dim);font-size:.83rem;margin-top:10px}
+#scResults{margin-top:14px;display:flex;flex-direction:column;gap:10px}
+#scResults:empty{margin-top:0}
+.scv{border:1px solid var(--line);border-left:3px solid var(--dim);border-radius:10px;padding:12px 15px;background:var(--panel2)}
+.scv.match{border-left-color:var(--red)}
+.scv.signal{border-left-color:var(--amber)}
+.scv.ok{border-left-color:var(--green)}
+.scv .t{font-weight:700;font-size:.95rem}
+.scv .e{font-family:var(--mono);font-size:.82rem;color:#ffc65c;margin-top:2px}
+.scv .n{color:var(--mut);font-size:.86rem;margin-top:3px}
+
 /* agent section */
 .agent{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .agent>*{min-width:0}
@@ -258,6 +279,7 @@ footer::before{content:'';position:absolute;top:0;bottom:0;left:calc(50% - 50vw)
   .trow .cnt{text-align:left}
   .trow .cnt .l{max-width:none}
   .agent{grid-template-columns:1fr}
+  .scgrid{grid-template-columns:1fr}
   .thead{display:none}
   .row{grid-template-columns:96px minmax(0,1fr);grid-template-areas:'urg main' 'urg imp' 'urg meta' 'det det';row-gap:4px}
   .row .urg{grid-area:urg}
@@ -315,6 +337,18 @@ footer::before{content:'';position:absolute;top:0;bottom:0;left:calc(50% - 50vw)
     <h2 data-vi="Đang theo dõi tại Việt Nam" data-en="Tracked in Vietnam">Đang theo dõi tại Việt Nam</h2>
     <p class="secsub" data-vi="Lỗi Zeront đang canh trên dữ liệu quét thật tại Việt Nam. Chỉ công bố số tổng hợp - chủ trang bị ảnh hưởng nhận cảnh báo riêng." data-en="Flaws watched against real scan data in Vietnam. Aggregates only - affected owners are warned privately.">Lỗi Zeront đang canh trên dữ liệu quét thật tại Việt Nam. Chỉ công bố số tổng hợp - chủ trang bị ảnh hưởng nhận cảnh báo riêng.</p>
     <div class="cards" id="cards"></div>
+    <div class="selfcheck" id="selfcheck">
+      <h3 data-vi="Tự đối chiếu web của bạn" data-en="Cross-check your own site">Tự đối chiếu web của bạn</h3>
+      <p class="scsub" data-vi="Nhập dấu vết công khai của trang (thấy trong mã nguồn trang hoặc DevTools) - trang này đối chiếu ngay trong trình duyệt của bạn với toàn bộ luật khớp của radar, gồm cả các luật tự suy từ dữ liệu NVD. Không gửi dữ liệu đi đâu." data-en="Enter your site's public fingerprints (visible in the page source or DevTools) - this page checks them right in your browser against every radar match rule, including the rules auto-derived from NVD data. Nothing is sent anywhere.">Nhập dấu vết công khai của trang (thấy trong mã nguồn trang hoặc DevTools) - trang này đối chiếu ngay trong trình duyệt của bạn với toàn bộ luật khớp của radar, gồm cả các luật tự suy từ dữ liệu NVD. Không gửi dữ liệu đi đâu.</p>
+      <div class="scgrid">
+        <div><label for="scServer" data-vi="Banner máy chủ (Server header)" data-en="Server banner (Server header)">Banner máy chủ (Server header)</label><input type="text" id="scServer" placeholder="nginx/1.24.0"></div>
+        <div><label for="scGen" data-vi="Thẻ generator của trang" data-en="Page generator tag">Thẻ generator của trang</label><input type="text" id="scGen" placeholder="WordPress 6.7.2"></div>
+      </div>
+      <label class="scrsc"><input type="checkbox" id="scRsc"> <span data-vi="Trang dùng Next.js / React Server Components" data-en="The site uses Next.js / React Server Components">Trang dùng Next.js / React Server Components</span></label>
+      <button class="scbtn" id="scBtn" data-vi="Đối chiếu với radar" data-en="Check against the radar">Đối chiếu với radar</button>
+      <p class="schint" data-vi="Extension Zeront (mục 04 bên dưới) tự đọc các dấu vết này của trang đang mở, khỏi nhập tay." data-en="The Zeront extension (section 04 below) reads these fingerprints from the open page automatically - no typing needed.">Extension Zeront (mục 04 bên dưới) tự đọc các dấu vết này của trang đang mở, khỏi nhập tay.</p>
+      <div id="scResults"></div>
+    </div>
   </section>
 
   <section id="kev">
@@ -393,7 +427,7 @@ footer::before{content:'';position:absolute;top:0;bottom:0;left:calc(50% - 50vw)
     </div>
     <div class="promptbox">
       <h3 data-vi="Prompt sẵn cho agent của bạn" data-en="Ready-made prompt for your agent">Prompt sẵn cho agent của bạn</h3>
-      <p data-vi="Không cần cài thêm gì: sao chép prompt này, dán vào agent bạn đang dùng (ChatGPT, Claude, Gemini...), điền địa chỉ web của bạn. Agent sẽ tự đối chiếu trang của bạn với radar Zeront ngay bây giờ, và nếu nền tảng hỗ trợ chạy theo lịch, nó sẽ tự kiểm tra mỗi ngày và chỉ báo khi có lỗi dính tới trang của bạn." data-en="Nothing to install: copy this prompt, paste it into the agent you already use (ChatGPT, Claude, Gemini...), and fill in your website address. The agent will check your site against the Zeront radar right away, and if its platform supports scheduling, it will re-check daily and only speak up when a flaw matches your site.">Không cần cài thêm gì: sao chép prompt này, dán vào agent bạn đang dùng (ChatGPT, Claude, Gemini...), điền địa chỉ web của bạn. Agent sẽ tự đối chiếu trang của bạn với radar Zeront ngay bây giờ, và nếu nền tảng hỗ trợ chạy theo lịch, nó sẽ tự kiểm tra mỗi ngày và chỉ báo khi có lỗi dính tới trang của bạn.</p>
+      <p data-vi="Dán prompt vào agent của bạn (ChatGPT, Claude, Gemini...), điền địa chỉ web - agent tự canh radar, có lỗi dính tới web của bạn là báo." data-en="Paste the prompt into your agent (ChatGPT, Claude, Gemini...), add your website - it watches the radar and alerts you when a flaw matches your site.">Dán prompt vào agent của bạn (ChatGPT, Claude, Gemini...), điền địa chỉ web - agent tự canh radar, có lỗi dính tới web của bạn là báo.</p>
       <pre id="promptPrev"></pre>
       <div class="copyrow">
         <button class="copybtn" id="copyBtn" data-vi="Sao chép prompt" data-en="Copy the prompt">Sao chép prompt</button>
@@ -402,7 +436,7 @@ footer::before{content:'';position:absolute;top:0;bottom:0;left:calc(50% - 50vw)
     </div>
     <div class="promptbox">
       <h3 data-vi="Extension Zeront cho trình duyệt" data-en="Zeront browser extension">Extension Zeront cho trình duyệt</h3>
-      <p data-vi="Cài một lần vào Chrome/Edge: Zeront tự đối chiếu trang bạn đang mở và các website của bạn với radar mỗi ngày, có dấu hiệu dính lỗi là báo ngay trên biểu tượng. Không cần cài lên máy chủ, không cần đưa mật khẩu quản trị." data-en="Install once into Chrome/Edge: Zeront cross-checks the page you are viewing and your own websites against the radar daily, and badges its icon the moment something matches. Nothing to install on a server, no admin password needed.">Cài một lần vào Chrome/Edge: Zeront tự đối chiếu trang bạn đang mở và các website của bạn với radar mỗi ngày, có dấu hiệu dính lỗi là báo ngay trên biểu tượng. Không cần cài lên máy chủ, không cần đưa mật khẩu quản trị.</p>
+      <p data-vi="Cài vào Chrome/Edge: tự đối chiếu trang đang mở và web của bạn với radar mỗi ngày, dính lỗi là báo trên biểu tượng. Không cần mật khẩu quản trị." data-en="Install in Chrome/Edge: it cross-checks the page you are viewing and your own sites against the radar daily, badging its icon on a match. No admin password needed.">Cài vào Chrome/Edge: tự đối chiếu trang đang mở và web của bạn với radar mỗi ngày, dính lỗi là báo trên biểu tượng. Không cần mật khẩu quản trị.</p>
       <div class="copyrow">
         <a class="copybtn" style="text-decoration:none" href="https://github.com/dankezo/zeront/releases/download/v0.1.0/zeront-extension-v0.1.0.zip" data-vi="Tải extension (.zip)" data-en="Download the extension (.zip)">Tải extension (.zip)</a>
         <a class="btn o" href="extension.html" data-vi="Hướng dẫn cài đặt" data-en="Install guide">Hướng dẫn cài đặt</a>
@@ -432,13 +466,13 @@ var T = {
     ['kev_total','Lỗ hổng đã bị khai thác thật, toàn cầu (danh mục KEV)',''],
     ['kev_new_this_week','Lỗ hổng mới lọt danh mục KEV trong 7 ngày qua',''],
     ['warnings_sent','Cảnh báo đã gửi tận tay chủ trang bị ảnh hưởng','']],
-    due:'Hạn vá (CISA)', rw:'Mã độc tống tiền', rwTip:'Phần mềm mã hóa dữ liệu của nạn nhân để đòi tiền chuộc - lỗi này đã bị dùng trong các vụ tống tiền thật.', empty:'Không có mục nào khớp bộ lọc.', ph:'Tìm theo mã CVE, hãng, sản phẩm...', since:'Theo dõi từ', check:'Kiểm tra web của bạn', why:'Vì sao có trong danh sách: CISA xác nhận lỗ hổng này đã bị khai thác thật ngoài đời - không phải lỗi lý thuyết.', src:'Hồ sơ CVE đầy đủ', cnt:'{n} lỗi mới nhất trong danh mục {t} lỗi của CISA', dueT:'Hạn CISA', urgNow:'Vá ngay', urgWeek:'Vá tuần này', urgDays:'Còn {n} ngày', listedAgo:'Vào danh sách {r}', detailTxt:'Chi tiết', novn:'Chưa có số liệu quét tại Việt Nam cho lỗi này - Zeront chỉ công bố con số khi đã quét và kiểm chứng thật.', srcDesc:'Mô tả gốc của CISA (tiếng Anh)', denom:'trong {t} trang đã quét ({p}%)', yoursite:'Web của bạn có dính không? Kiểm tra miễn phí', sevCrit:'Rất nguy hiểm', legT:'đang dính tại Việt Nam', legK:'mới vào danh sách KEV', affLab:'Dính lỗi:', epssTop:'Top {x}% dễ bị khai thác nhất toàn cầu', epssDet:'Xác suất bị khai thác trong 30 ngày tới (EPSS, FIRST): {p}% - cao hơn {pct}% tổng số lỗ hổng đã biết.', wProb:'xác suất khai thác toàn cầu trong 30 ngày tới', wTop:'cao hơn {pct}% số lỗ hổng đã biết'},
+    due:'Hạn vá (CISA)', rw:'Mã độc tống tiền', rwTip:'Phần mềm mã hóa dữ liệu của nạn nhân để đòi tiền chuộc - lỗi này đã bị dùng trong các vụ tống tiền thật.', empty:'Không có mục nào khớp bộ lọc.', ph:'Tìm theo mã CVE, hãng, sản phẩm...', since:'Theo dõi từ', check:'Kiểm tra web của bạn', why:'Vì sao có trong danh sách: CISA xác nhận lỗ hổng này đã bị khai thác thật ngoài đời - không phải lỗi lý thuyết.', src:'Hồ sơ CVE đầy đủ', cnt:'{n} lỗi mới nhất trong danh mục {t} lỗi của CISA', dueT:'Hạn CISA', urgNow:'Vá ngay', urgWeek:'Vá tuần này', urgDays:'Còn {n} ngày', listedAgo:'Vào danh sách {r}', detailTxt:'Chi tiết', novn:'Chưa có số liệu quét tại Việt Nam cho lỗi này - Zeront chỉ công bố con số khi đã quét và kiểm chứng thật.', srcDesc:'Mô tả gốc của CISA (tiếng Anh)', denom:'trong {t} trang đã quét ({p}%)', yoursite:'Web của bạn có dính không? Kiểm tra miễn phí', sevCrit:'Rất nguy hiểm', legT:'đang dính tại Việt Nam', legK:'mới vào danh sách KEV', affLab:'Dính lỗi:', epssTop:'Top {x}% dễ bị khai thác nhất toàn cầu', epssDet:'Xác suất bị khai thác trong 30 ngày tới (EPSS, FIRST): {p}% - cao hơn {pct}% tổng số lỗ hổng đã biết.', wProb:'xác suất khai thác toàn cầu trong 30 ngày tới', wTop:'cao hơn {pct}% số lỗ hổng đã biết', scVmatch:'Trong dải phiên bản dính lỗi đang theo dõi', scVsignal:'Có dấu hiệu công nghệ dính lỗi - cần kiểm tra phiên bản', scVpatched:'Đã ở bản vá', scVclear:'Ngoài dải phiên bản dính lỗi', scNeed:'Nhập ít nhất một dấu vết (banner máy chủ, thẻ generator, hoặc tick dấu hiệu Next.js) rồi bấm đối chiếu.', scNone:'Chưa thấy dấu hiệu dính các lỗi đang theo dõi', scCount:'Đã đối chiếu {n} mục radar (gồm các luật tự suy từ dữ liệu NVD) với dấu vết bạn nhập.', scFix:'Cách vá'},
   en:{upd:'Updated', tracked:'verified affected websites in Vietnam', fix:'Fix:', stats:[
     ['sites_tracked_vn','Websites tracked by SecuScan in Vietnam',''],
     ['kev_total','Vulnerabilities exploited in the wild, worldwide (KEV catalog)',''],
     ['kev_new_this_week','New KEV additions in the last 7 days',''],
     ['warnings_sent','Warnings delivered to affected site owners','']],
-    due:'CISA due date', rw:'Ransomware', rwTip:'Malware that encrypts a victim\u2019s data for ransom - this flaw has been used in real ransomware campaigns.', empty:'No entries match this filter.', ph:'Search by CVE id, vendor, product...', since:'Tracked since', check:'Check your website', why:'Why it is listed: CISA has confirmed this flaw is exploited in the wild - not a theoretical issue.', src:'Full CVE record', cnt:'{n} newest flaws in CISA\u2019s {t}-entry catalog', dueT:'CISA due', urgNow:'Patch now', urgWeek:'Patch this week', urgDays:'{n} days left', listedAgo:'Listed {r}', detailTxt:'Details', novn:'No Vietnam scan data for this flaw yet - Zeront only publishes figures it has actually scanned and verified.', srcDesc:'Original CISA description (English)', denom:'of {t} scanned sites ({p}%)', yoursite:'Is your site affected? Free check', sevCrit:'Critical', legT:'affected sites in Vietnam', legK:'newly listed in KEV', affLab:'Affected:', epssTop:'Top {x}% most exploitable worldwide', epssDet:'Chance of exploitation in the next 30 days (EPSS, FIRST): {p}% - higher than {pct}% of all known flaws.', wProb:'global chance of exploitation in the next 30 days', wTop:'higher than {pct}% of all known flaws'}
+    due:'CISA due date', rw:'Ransomware', rwTip:'Malware that encrypts a victim\u2019s data for ransom - this flaw has been used in real ransomware campaigns.', empty:'No entries match this filter.', ph:'Search by CVE id, vendor, product...', since:'Tracked since', check:'Check your website', why:'Why it is listed: CISA has confirmed this flaw is exploited in the wild - not a theoretical issue.', src:'Full CVE record', cnt:'{n} newest flaws in CISA\u2019s {t}-entry catalog', dueT:'CISA due', urgNow:'Patch now', urgWeek:'Patch this week', urgDays:'{n} days left', listedAgo:'Listed {r}', detailTxt:'Details', novn:'No Vietnam scan data for this flaw yet - Zeront only publishes figures it has actually scanned and verified.', srcDesc:'Original CISA description (English)', denom:'of {t} scanned sites ({p}%)', yoursite:'Is your site affected? Free check', sevCrit:'Critical', legT:'affected sites in Vietnam', legK:'newly listed in KEV', affLab:'Affected:', epssTop:'Top {x}% most exploitable worldwide', epssDet:'Chance of exploitation in the next 30 days (EPSS, FIRST): {p}% - higher than {pct}% of all known flaws.', wProb:'global chance of exploitation in the next 30 days', wTop:'higher than {pct}% of all known flaws', scVmatch:'In the tracked affected version range', scVsignal:'Signs of an affected technology - version check needed', scVpatched:'Already on a patched version', scVclear:'Outside the affected version range', scNeed:'Enter at least one fingerprint (server banner, generator tag, or the Next.js signal) and run the check.', scNone:'No signs of the tracked flaws found', scCount:'Checked {n} radar items (including rules auto-derived from NVD data) against the fingerprints you entered.', scFix:'Fix'}
 };
 function renderStats(){
   document.getElementById('stats').innerHTML = T[lang].stats.map(function(s){
@@ -465,6 +499,123 @@ function renderCards(){
       + '<div class="fixline"><b>'+T[lang].fix+'</b> '+fx+' &nbsp;·&nbsp; <a href="https://secuscan.dannyphan.me/kiem-tra/">'+T[lang].yoursite+' →</a></div></article>';
   }).join('');
 }
+/* Inline matcher: same semantics as the extension's shared matcher
+   (extension/src/match.js) - list-form affected_range with OR
+   semantics, "banner": "generator" rules, dotted versions of any
+   length (e.g. Microsoft-IIS/6.0). zFeedItems evaluates the full feed:
+   featured rules first, then auto-derived rules attached to
+   kev_recent entries and the top-level match_rules array. */
+function zParseVer(s) {
+  return String(s || '').split('.').map(function (x) { var n = parseInt(x, 10); return isNaN(n) ? 0 : n; });
+}
+function zCmpVer(a, b) {
+  var pa = zParseVer(a), pb = zParseVer(b), n = Math.max(pa.length, pb.length);
+  for (var i = 0; i < n; i++) {
+    var d = (pa[i] || 0) - (pb[i] || 0);
+    if (d !== 0) return d < 0 ? -1 : 1;
+  }
+  return 0;
+}
+function zInRange(v, range) {
+  if (Array.isArray(range)) return range.some(function (r) { return zInRange(v, r); });
+  return String(range || '').split(/\s+/).filter(Boolean).every(function (part) {
+    var m = part.match(/^(>=|<=|>|<|=)?(\d+(?:\.\d+)*)$/);
+    if (!m) return false;
+    var op = m[1] || '=', c = zCmpVer(v, m[2]);
+    if (op === '>=') return c >= 0;
+    if (op === '<=') return c <= 0;
+    if (op === '>') return c > 0;
+    if (op === '<') return c < 0;
+    return c === 0;
+  });
+}
+function zEvalFingerprint(fp, featured) {
+  var out = [];
+  (featured || []).forEach(function (f) {
+    var m = f.match;
+    if (!m) return;
+    if (m.type === 'server-version') {
+      var src = null, re = null;
+      if (m.banner === 'generator') {
+        if (fp.generator && fp.generator.toLowerCase().indexOf(m.product.toLowerCase()) >= 0) {
+          src = fp.generator;
+          re = new RegExp(m.product + '\\s+([\\d.]+)', 'i');
+        }
+      } else if (fp.server && fp.server.toLowerCase().indexOf(m.product.toLowerCase()) >= 0) {
+        src = fp.server;
+        re = new RegExp(m.product + '\\/([\\d.]+)', 'i');
+      }
+      if (src) {
+        var vm = src.match(re);
+        if (vm) {
+          var v = vm[1];
+          if ((m.patched_versions || []).indexOf(v) >= 0) out.push({ item: f, verdict: 'patched', evidence: src });
+          else if (zInRange(v, m.affected_range)) out.push({ item: f, verdict: 'match', evidence: src });
+          else out.push({ item: f, verdict: 'clear', evidence: src });
+        }
+      }
+    } else if (m.type === 'page-signal') {
+      var hits = (m.signals || []).filter(function (s) {
+        return (fp.signals || []).indexOf(s) >= 0 || (s === '/_next/' && fp.next);
+      });
+      if (hits.length) out.push({ item: f, verdict: 'signal', evidence: hits.join(', ') });
+    }
+  });
+  return out;
+}
+function zFeedItems(feed) {
+  var items = [], covered = {};
+  ((feed && feed.featured) || []).forEach(function (f) {
+    items.push(f);
+    (f.cves || []).forEach(function (c) { covered[c] = 1; });
+  });
+  function addAuto(cve, match) {
+    if (!cve || !match || covered[cve]) return;
+    covered[cve] = 1;
+    items.push({ id: cve, cves: [cve], match: match, auto: true });
+  }
+  ((feed && feed.kev_recent) || []).forEach(function (v) { addAuto(v.cve, v.match); });
+  ((feed && feed.match_rules) || []).forEach(function (r) { addAuto(r.cve, r.match); });
+  return items;
+}
+/* Self-check widget: verdict labels mirror the extension popup. */
+var SC_VT = { match: 'scVmatch', signal: 'scVsignal', patched: 'scVpatched', clear: 'scVclear' };
+var scState = 'idle', scEv = [];
+function renderSc(){
+  var box = document.getElementById('scResults'); if(!box) return;
+  if(scState === 'idle'){ box.innerHTML = ''; return; }
+  if(scState === 'need'){ box.innerHTML = '<div class="scv"><div class="t">'+T[lang].scNeed+'</div></div>'; return; }
+  var hits = scEv.filter(function(e){ return e.verdict === 'match' || e.verdict === 'signal'; });
+  if(hits.length){
+    box.innerHTML = hits.map(function(e){
+      var m = e.item.match;
+      var note = lang==='vi' ? (m.note_vi || '') : (m.note_en || m.note_vi || '');
+      var link = e.item.auto
+        ? '<a href="https://www.cve.org/CVERecord?id='+e.item.cves[0]+'" target="_blank" rel="noopener">'+T[lang].scFix+'</a>'
+        : '<a href="#tracked">'+T[lang].scFix+'</a>';
+      return '<div class="scv '+e.verdict+'"><div class="t">'+T[lang][SC_VT[e.verdict]]+'</div>'
+        + '<div class="e">'+esc(e.item.cves.join(', '))+' · '+esc(e.evidence)+'</div>'
+        + '<div class="n">'+esc(note)+' '+link+'</div></div>';
+    }).join('');
+  } else {
+    box.innerHTML = '<div class="scv ok"><div class="t">'+T[lang].scNone+'</div><div class="n">'+T[lang].scCount.replace('{n}', zFeedItems(D).length)+'</div></div>';
+  }
+}
+function runSc(){
+  var server = document.getElementById('scServer').value.trim();
+  var gen = document.getElementById('scGen').value.trim();
+  var rsc = document.getElementById('scRsc').checked;
+  if(!server && !gen && !rsc){ scState = 'need'; scEv = []; renderSc(); return; }
+  var fp = { server: server || null, generator: gen || null,
+             signals: rsc ? ['/_next/', 'react-server-dom', '__next_f'] : [],
+             next: rsc, wp: false };
+  scEv = zEvalFingerprint(fp, zFeedItems(D));
+  scState = 'done'; renderSc();
+}
+document.getElementById('scBtn').addEventListener('click', runSc);
+['scServer','scGen'].forEach(function(id){
+  document.getElementById(id).addEventListener('keydown', function(e){ if(e.key === 'Enter') runSc(); });
+});
 var filter='all', query='';
 function renderRows(){
   var weekAgo = new Date(Date.now()-7*864e5).toISOString().slice(0,10);
@@ -618,7 +769,7 @@ document.getElementById('copyBtn').addEventListener('click', function(){
     document.body.removeChild(ta);
   }
 });
-function renderAll(){ renderStats(); renderCards(); renderRows(); renderUpd(); renderPrompt(); renderRadar(); renderWatch(); }
+function renderAll(){ renderStats(); renderCards(); renderRows(); renderUpd(); renderPrompt(); renderRadar(); renderWatch(); renderSc(); }
 document.querySelectorAll('.chip').forEach(function(c){
   c.addEventListener('click', function(){
     document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on');});

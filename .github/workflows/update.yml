@@ -16,13 +16,24 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Cache NVD/KEV source data for the coverage generator
+        uses: actions/cache@v4
+        with:
+          path: tools/cache
+          key: coverage-cache-${{ github.run_id }}
+          restore-keys: |
+            coverage-cache-
+      - name: Derive match rules from NVD CPE data
+        run: python3 tools/gen_coverage.py --scope all
       - name: Rebuild feed from CISA KEV + aggregates
         run: python3 tools/build_feed.py
+      - name: Coverage regression gate
+        run: python3 tools/test_coverage.py
       - name: Commit if changed
         run: |
           git config user.name "zeront-bot"
           git config user.email "zeront-bot@users.noreply.github.com"
-          git add feed.json feed.xml feed.md data.js
+          git add feed.json feed.xml feed.md data.js tools/coverage-proposal.json
           if git diff --cached --quiet; then
             echo "No changes."
           else

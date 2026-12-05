@@ -27,15 +27,49 @@ a web page, a browser extension, an MCP server and this skill:
    - `server-version`: parse the version from the banner and test it
      against `affected_range` (for example nginx `>=1.9.5 <=1.31.8`).
    - `page-signal`: check whether any listed signal appears in the page.
+   - Some `kev_recent` entries carry the same kind of `match` rule,
+     and the feed's `match_rules[]` lists more of them ({cve, match});
+     these are auto-derived from NVD CPE data. `affected_range` may be
+     a list of range strings (any one matching is a hit), and a rule
+     with `"banner": "generator"` reads the version from the generator
+     tag (for example `WordPress 6.7.2`) instead of the Server header.
+     Auto rules carry no Vietnam affected count.
+   - `zeront_check_site` also matches the remaining `kev_recent`
+     entries by product name. Those hits come back with certainty
+     `recent-list-match`: those KEV entries carry no version range, so
+     the match only says the site appears to run that product. Entries
+     without usable matcher data are skipped.
 4. Report with the certainty the data carries:
    - A version match means "the version is inside the affected range",
      plus any extra condition in the rule's note (for example nginx2root
      also needs HTTP/2 enabled). Never upgrade a fingerprint match into
      "your site is hacked / definitely exploitable".
+   - A `recent-list-match` is weaker: report it as "appears to run the
+     affected product, version unverified" and point to the vendor
+     advisory for the exact affected versions.
    - If nothing matches, say the site does not match the flaws Zeront
      currently tracks - not that the site is "safe" in general.
 5. Always give the fix from the feed (`fix_en` / `fix_vi`) and the CVE
    links.
+
+## When the user wants a real scan, not just a fingerprint match
+
+If the Zeront MCP server is connected, two tools run the actual
+SecuScan engines through the Zeront gateway:
+
+- `zeront_request_scan` with `type: "deep"` (standard SecuScan check
+  suite: cert, TLS, headers, sensitive files, CORS, CVE cross-check)
+  or `type: "tier-r"` (Tier R read-only recon), plus the `target`
+  domain. Returns a `job_id` and the remaining quota.
+- `zeront_scan_result` with that `job_id`: poll until `status` is
+  `done`, then report the severity counts and top findings as
+  returned. Deep scans take about a minute, Tier R several minutes.
+
+Quota: 10 deep + 10 tier-r per source network per rolling 7 days. If
+the tool returns a `quota_exceeded` error, relay it as-is - do not
+retry in a loop and do not promise a result the gateway did not queue.
+Scans are read-only and only for sites the user owns or is authorized
+to test.
 
 ## Daily briefing (when asked, or on a schedule the user set up)
 

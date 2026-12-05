@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Fri, 04 Dec 2026 02:01:53 +0000</lastBuildDate>
+ <lastBuildDate>Sat, 05 Dec 2026 04:26:25 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -25,6 +25,27 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-126187</guid>
    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
    <description>react-server-dom-webpack / parcel / turbopack on React 19.0.0 before fixes 19.0.9, 19.1.10, 19.2.9, 19.3.1 Fix: Upgrade the react-server-dom-* packages to the fixed release for your React branch. Confirmed affected sites in Vietnam (aggregate): 10.</description>
+  </item>
+  <item>
+   <title>CVE-2026-139934 - Microsoft Azure API Management (APIM): Microsoft Azure API Management Incorrect Authorization Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-139934</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-139934</guid>
+   <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative op</description>
+  </item>
+  <item>
+   <title>CVE-2026-80325 - Ping Identity PingIDM: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-80325</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-80325</guid>
+   <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user </description>
+  </item>
+  <item>
+   <title>CVE-2026-80326 - Ping Identity PingIDM: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-80326</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-80326</guid>
+   <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privil</description>
   </item>
   <item>
    <title>CVE-2026-87887 - Acronis Acronis Backup: Acronis Acronis Backup Incorrect Authorization Vulnerability</title>
@@ -179,26 +200,5 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-129448</guid>
    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
    <description>Lỗ hổng nằm ở Apache Roller (phần mềm làm trang blog/tin tức), tại cổng nhận dữ liệu XML-RPC. Kẻ xấu không cần đăng nhập, chỉ cần gửi dữ liệu giả mạo là chạy được lệnh tùy ý trên máy chủ. Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authent</description>
-  </item>
-  <item>
-   <title>CVE-2026-123890 - Broadcom VMware vCenter: VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-123890</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-123890</guid>
-   <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Lỗ hổng nằm ở VMware vCenter (phần mềm quản lý các máy chủ ảo), ở khâu kiểm tra đăng nhập. Kẻ xấu chỉ cần kết nối được vào mạng là qua mặt được bước đăng nhập, vào hệ thống mà không cần mật khẩu. Broadcom VMware vCenter contains an authentication bypass using an alternate path or channel vulnerability in the VMware Directory Service that allows an unauthenticated attacker with network access to vCenter to bypass authentication and g</description>
-  </item>
-  <item>
-   <title>CVE-2025-42884 - SAP NetWeaver: SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2025-42884</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2025-42884</guid>
-   <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Lỗ hổng nằm ở SAP NetWeaver (phần mềm quản lý doanh nghiệp), ở khâu xử lý câu truy vấn dữ liệu. Kẻ xấu không cần đăng nhập, chèn dữ liệu giả vào câu truy vấn là xem được hoặc sửa đổi thông tin trên máy chủ. SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected JNDI environment propert</description>
-  </item>
-  <item>
-   <title>CVE-2026-76466 - Cisco Expressway Series: Cisco Expressway Series Use of Hard-coded Credentials Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-76466</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-76466</guid>
-   <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Thiết bị Cisco Expressway (dùng cho họp và gọi video) bị cài sẵn một thông tin đăng nhập cố định không thay được. Kẻ xấu biết thông tin này và kết nối được vào mạng là chạy được lệnh với quyền cao nhất (root) trên thiết bị trong cụm. Cisco Expressway Series contains a use of hard-coded credentials vulnerability that allows an unauthenticated, remote attacker with persistent cookies and network access to execute commands as root on a clustered device via the database ser</description>
   </item>
 </channel></rss>

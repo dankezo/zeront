@@ -56,7 +56,7 @@ async function zCheckSites(feed) {
       var r = await fetch('https://' + s.domain + '/', { cache: 'no-store' });
       var html = await r.text();
       var fp = zFingerprintFromHtml(html, r.headers.get('server'));
-      var ev = zEvalFingerprint(fp, feed.featured || []);
+      var ev = zEvalFingerprint(fp, zFeedItems(feed));
       var hits = ev.filter(function (e) { return e.verdict === 'match' || e.verdict === 'signal'; });
       results[s.domain] = { at: Date.now(), hits: hits.map(function (h) { return { id: h.item.id, verdict: h.verdict, evidence: h.evidence }; }) };
       totalMatches += hits.length;

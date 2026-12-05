@@ -1,0 +1,27 @@
+# Zeront scan gateway - Cloudflare Worker (NOT deployed yet).
+# Deploy steps live in ~/workspace/zeront/V02-WORKER-REPORT.md.
+# The E2B_API_KEY is a SECRET: set it with
+#   wrangler secret put E2B_API_KEY
+# never in this file, never in code.
+
+name = "zeront-scan-gateway"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+# KV namespace for quota counters + job records. Create with
+#   wrangler kv namespace create SCAN_KV
+# and paste the returned id below before deploying.
+[[kv_namespaces]]
+binding = "SCAN_KV"
+id = "366df92809fd43eca34ae83ffe8609a7"
+
+[vars]
+# This Worker's own public origin (used to build runner callback URLs).
+PUBLIC_BASE_URL = "https://gateway.secuscan.dannyphan.me"
+# E2B template for scan sandboxes. "base" verified live 2026-12-05
+# (resolves to the team's default template). 
+E2B_TEMPLATE_ID = "base"
+# E2B_API_BASE defaults to https://api.e2b.app in code; set only for tests.
+
+# Custom domain route (attach after the domain is on Cloudflare):
+routes = [{ pattern = "gateway.secuscan.dannyphan.me", custom_domain = true }]

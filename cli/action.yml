@@ -1,0 +1,46 @@
+name: "SecuScan Lite"
+description: "Passive security check for your own site - homepage, TLS, headers, cookies, CORS and SPF/DKIM/DMARC. Runs locally in your CI, read-only, nothing is sent anywhere."
+author: "SecuScan"
+branding:
+  icon: "shield"
+  color: "green"
+inputs:
+  target:
+    description: "Domain or URL to check (your own site), e.g. example.com"
+    required: true
+  fail-on-error:
+    description: "Fail the job when error-level findings exist (advisories never fail)"
+    required: false
+    default: "true"
+outputs:
+  report:
+    description: "Path to the JSON report written by the scan"
+    value: ${{ steps.scan.outputs.report }}
+runs:
+  using: "composite"
+  steps:
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: "3.x"
+    - name: Run SecuScan Lite
+      id: scan
+      shell: bash
+      run: |
+        REPORT="${RUNNER_TEMP:-/tmp}/secuscan-lite-report.json"
+        set +e
+        python3 "${{ github.action_path }}/secuscan_lite.py" \
+          "${{ inputs.target }}" --json > "$REPORT"
+        CODE=$?
+        set -e
+        echo "report=$REPORT" >> "$GITHUB_OUTPUT"
+        cat "$REPORT"
+        if [ "$CODE" -eq 2 ]; then
+          echo "::error::SecuScan Lite could not check the target (bad input or unreachable)."
+          exit 2
+        fi
+        if [ "$CODE" -eq 1 ] && [ "${{ inputs.fail-on-error }}" = "true" ]; then
+          echo "::error::SecuScan Lite found error-level findings - see the report above."
+          exit 1
+        fi
+        exit 0

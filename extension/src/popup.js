@@ -76,7 +76,7 @@ async function main() {
       if (fp.wp) bits.push('<b>WordPress</b>');
       fpEl.innerHTML = bits.length ? bits.join(' · ') : 'Không thấy dấu vết công nghệ nào nổi bật.';
       if (feed) {
-        var ev = zEvalFingerprint(fp, feed.featured || []);
+        var ev = zEvalFingerprint(fp, zFeedItems(feed));
         var hits = ev.filter(function (e) { return e.verdict === 'match' || e.verdict === 'signal'; });
         if (hits.length) {
           box.innerHTML = hits.map(function (e) {
@@ -86,7 +86,7 @@ async function main() {
           }).join('');
         } else {
           box.innerHTML = '<div class="verdict ok"><div class="t">Chưa thấy dấu hiệu dính các lỗi đang theo dõi</div>'
-            + '<div class="n">Đối chiếu ' + (feed.featured || []).length + ' mục radar với dấu vết công khai của trang này.</div></div>';
+            + '<div class="n">Đối chiếu ' + zFeedItems(feed).length + ' mục radar với dấu vết công khai của trang này.</div></div>';
         }
       }
     } catch (e) {

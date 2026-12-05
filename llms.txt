@@ -18,7 +18,8 @@ individual websites are never named or scored in public data.
 ## Feed schema (zeront-feed/2)
 
 Top level: generated_at, stats (sites_tracked_vn, warnings_sent,
-kev_total, kev_new_this_week), featured[], kev_recent[], sources[].
+kev_total, kev_new_this_week), featured[], kev_recent[], match_rules[],
+watchlist[], sources[].
 
 featured[] - flaws tracked in Vietnam from SecuScan's own scans:
   id, cves[], severity, title_vi/title_en, affected_vi/affected_en
@@ -34,6 +35,15 @@ kev_recent[] - newest CISA KEV entries (last 21 days, max 25):
   impact_vi / impact_en (short plain-language consequence label),
   plain_vi (1-2 sentence Vietnamese plain-language explanation of where
   the flaw is and what an attacker gains; may be null), link (CVE record).
+  Some entries also carry a match rule (same shape as featured[].match),
+  auto-derived from NVD CPE data.
+
+match_rules[] - more auto-derived match rules ({cve, match}) for KEV
+  flaws outside the recent window, derived from NVD CPE data by
+  tools/gen_coverage.py. Same match shape as featured[]; affected_range
+  may be a list of range strings (OR semantics), and a rule may read
+  the version from the page generator tag ("banner": "generator").
+  Auto rules carry no Vietnam affected count.
 
 ## How an agent should use this
 
@@ -41,6 +51,8 @@ kev_recent[] - newest CISA KEV entries (last 21 days, max 25):
 2. Fingerprint the user's site (server header, CMS/framework signals,
    package versions when source access is granted).
 3. Match against featured[].match rules first (highest confidence),
-   then kev_recent by vendor/product.
+   then any match rule attached to a kev_recent entry or listed in
+   match_rules[] (auto-derived from NVD data; a real version test but
+   no Vietnam count), then kev_recent by vendor/product name.
 4. Report matches in plain language with impact_vi/plain_vi, the fix,
    and the CISA due date. Re-check daily.

@@ -17,6 +17,9 @@ function zCmpVer(a, b) {
   return 0;
 }
 function zInRange(v, range) {
+  /* affected_range may be a list of range strings (disjoint per-branch
+     ranges from NVD data): OR semantics - any one range matching is a hit. */
+  if (Array.isArray(range)) return range.some(function (r) { return zInRange(v, r); });
   return String(range || '').split(/\s+/).filter(Boolean).every(function (part) {
     var m = part.match(/^(>=|<=|>|<|=)?(\d+(?:\.\d+)*)$/);
     if (!m) return false;
@@ -36,14 +39,28 @@ function zEvalFingerprint(fp, featured) {
     var m = f.match;
     if (!m) return;
     if (m.type === 'server-version') {
-      if (fp.server && fp.server.toLowerCase().indexOf(m.product.toLowerCase()) >= 0) {
-        var re = new RegExp(m.product + '\\/(\\d+\\.\\d+\\.\\d+)', 'i');
-        var vm = fp.server.match(re);
+      /* banner: "generator" rules read the version from the page
+         generator tag ("WordPress 6.7.2"); all other server-version
+         rules read it from the Server header ("nginx/1.24.0"). The
+         version pattern accepts any dotted-numeric version, including
+         two-component ones (Microsoft-IIS/6.0, OpenSSH/10.6). */
+      var src = null, re = null;
+      if (m.banner === 'generator') {
+        if (fp.generator && fp.generator.toLowerCase().indexOf(m.product.toLowerCase()) >= 0) {
+          src = fp.generator;
+          re = new RegExp(m.product + '\\s+([\\d.]+)', 'i');
+        }
+      } else if (fp.server && fp.server.toLowerCase().indexOf(m.product.toLowerCase()) >= 0) {
+        src = fp.server;
+        re = new RegExp(m.product + '\\/([\\d.]+)', 'i');
+      }
+      if (src) {
+        var vm = src.match(re);
         if (vm) {
           var v = vm[1];
-          if ((m.patched_versions || []).indexOf(v) >= 0) out.push({ item: f, verdict: 'patched', evidence: fp.server });
-          else if (zInRange(v, m.affected_range)) out.push({ item: f, verdict: 'match', evidence: fp.server });
-          else out.push({ item: f, verdict: 'clear', evidence: fp.server });
+          if ((m.patched_versions || []).indexOf(v) >= 0) out.push({ item: f, verdict: 'patched', evidence: src });
+          else if (zInRange(v, m.affected_range)) out.push({ item: f, verdict: 'match', evidence: src });
+          else out.push({ item: f, verdict: 'clear', evidence: src });
         }
       }
     } else if (m.type === 'page-signal') {
@@ -54,6 +71,27 @@ function zEvalFingerprint(fp, featured) {
     }
   });
   return out;
+}
+/* Full item list a fingerprint is checked against: the hand-written
+   featured items first (authoritative), then auto-derived rules (from
+   NVD data) attached to kev_recent entries and the top-level
+   match_rules array. A CVE a featured item covers is never duplicated
+   by an auto rule. Auto items are normalised to the featured shape
+   ({id, cves, match}) the renderers expect. */
+function zFeedItems(feed) {
+  var items = [], covered = {};
+  ((feed && feed.featured) || []).forEach(function (f) {
+    items.push(f);
+    (f.cves || []).forEach(function (c) { covered[c] = 1; });
+  });
+  function addAuto(cve, match) {
+    if (!cve || !match || covered[cve]) return;
+    covered[cve] = 1;
+    items.push({ id: cve, cves: [cve], match: match, auto: true });
+  }
+  ((feed && feed.kev_recent) || []).forEach(function (v) { addAuto(v.cve, v.match); });
+  ((feed && feed.match_rules) || []).forEach(function (r) { addAuto(r.cve, r.match); });
+  return items;
 }
 /* Fingerprint from raw homepage HTML + Server header (background checks). */
 function zFingerprintFromHtml(html, server) {

@@ -3,7 +3,10 @@
 
 Pulls the CISA KEV catalog (public), merges SecuScan aggregate scan
 figures (data/aggregates.json) and the hand-tracked featured items
-(data/featured.json), and writes:
+(data/featured.json), attaches auto-derived match rules from
+tools/coverage-proposal.json (output of tools/gen_coverage.py, from
+NVD CPE data) to kev_recent entries and emits the rest as a top-level
+match_rules array, and writes:
 
   feed.json  - machine-readable feed for agents and developers
   feed.xml   - RSS 2.0 feed
@@ -217,6 +220,29 @@ def main():
         v["epss"] = e[0] if e else None
         v["epss_pct"] = e[1] if e else None
 
+    # Auto-derived match rules (tools/gen_coverage.py, from NVD CPE
+    # data). Hand-written featured rules stay authoritative: a generated
+    # rule is never used for a CVE a featured item already covers.
+    # Generated rules carry no vn_affected - scan aggregates do not
+    # exist per product/version, so the field is omitted, not estimated.
+    proposal_path = ROOT / "tools" / "coverage-proposal.json"
+    gen_rules = {}
+    if proposal_path.exists():
+        proposal = json.loads(proposal_path.read_text(encoding="utf-8"))
+        gen_rules = {r["cve"]: r["match"] for r in proposal.get("rules", [])}
+    featured_cves = {c for f in featured for c in f.get("cves", [])}
+    attached = set()
+    for v in kev_recent:
+        m = gen_rules.get(v["cve"])
+        if m and v["cve"] not in featured_cves:
+            v["match"] = m
+            attached.add(v["cve"])
+    match_rules = [
+        {"cve": cve, "match": gen_rules[cve]}
+        for cve in sorted(gen_rules)
+        if cve not in attached and cve not in featured_cves
+    ]
+
     kev_ids = set()
     if kev:
         kev_ids = {v.get("cveID") for v in kev.get("vulnerabilities", [])}
@@ -244,6 +270,7 @@ def main():
         },
         "featured": featured,
         "kev_recent": kev_recent,
+        "match_rules": match_rules,
         "watchlist": watchlist,
         "sources": [
             {"name": "CISA Known Exploited Vulnerabilities Catalog", "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"},
@@ -278,6 +305,18 @@ def main():
         epss = f"{round(v['epss'] * 100)}%" if v.get("epss") is not None else "-"
         md.append(f"| [{v['cve']}]({v['link']}) | {v['vendor']} {v['product']} - {v['name']} | {v['impact_en']} | {v['due']} | {epss} |")
     md.append("")
+    if match_rules:
+        md.append("## Auto-derived match rules (from NVD data)")
+        md.append("")
+        md.append(f"{len(match_rules)} more KEV flaws carry machine match rules derived from NVD CPE data; rules for CVEs inside the recent window above are attached inline to those kev_recent entries instead. A version inside a rule's range fits the affected range - it is not by itself proof the flaw is exploitable. These rules carry no Vietnam affected count.")
+        md.append("")
+        md.append("| CVE | Product | Affected range |")
+        md.append("|---|---|---|")
+        for r in match_rules:
+            rng = r["match"].get("affected_range")
+            rng_s = "; ".join(rng) if isinstance(rng, list) else (rng or "-")
+            md.append(f"| {r['cve']} | {r['match'].get('product', '')} | {rng_s} |")
+        md.append("")
     if watchlist:
         md.append("## Watchlist - high exploitation probability, not in KEV yet")
         md.append("")
@@ -337,7 +376,7 @@ def main():
         + "\n</channel></rss>\n"
     )
     (ROOT / "feed.xml").write_text(rss, encoding="utf-8")
-    print(f"OK: featured={len(featured)} kev_recent={len(kev_recent)} kev_total={kev_total} source={kev_source}")
+    print(f"OK: featured={len(featured)} kev_recent={len(kev_recent)} kev_total={kev_total} source={kev_source} match_attached={len(attached)} match_rules={len(match_rules)}")
 
 
 if __name__ == "__main__":

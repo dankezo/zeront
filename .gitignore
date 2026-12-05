@@ -1,3 +1,11 @@
 qa/
 dist/
 *.bak-*
+tools/cache/
+node_modules/
+__pycache__/
+gateway/
+V02-BUILD-REPORT.md
+V02-WORKER-REPORT.md
+COVERAGE-REPORT.md
+COMPLIANCE-UPGRADE-REPORT.md
