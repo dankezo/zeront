@@ -1,6 +1,6 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-05T04:26:25Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Updated: 2026-12-05T09:14:22Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
 Websites tracked in Vietnam: 61169. KEV catalog total: 1814. New KEV this week: 6. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
