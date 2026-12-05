@@ -18,6 +18,17 @@ into /home/user/zg/. The runner:
               mail-auth DNS checks from secuscan_checks (imported,
               not copied) + server version signals; a handful of
               requests to the target,
+     deep extras (deep tier ONLY, added 05/12/2026): two extra modules
+              run in parallel with the base engines - a TLS module
+              (testssl.sh, pinned + sha256-verified at runtime) and
+              Nuclei with the grind fleet's guarded template packs
+              (also pinned + verified). Their results merge into the
+              deep result with a per-source breakdown and house
+              mapping: unproven weaknesses are advisories, never
+              errors; only proven exploitable results are findings.
+              Each module is budget-bounded and failure-isolated - a
+              module that cannot finish degrades to a partial note,
+              never to a failed scan,
   4. POSTs the compact result to the Worker's callback URL with the
      per-job token (header X-Callback-Token), and also writes it to
      result.json next to this script for evidence.
@@ -34,6 +45,7 @@ DNS answers without it, it does not crash).
 Read-only only. No Tier A active/auth tests anywhere in this path.
 """
 import datetime
+import hashlib
 import http.client
 import importlib.util
 import ipaddress
@@ -44,9 +56,12 @@ import socket
 import ssl
 import subprocess
 import sys
+import tarfile
+import threading
 import time
 import urllib.parse
 import urllib.request
+import zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PROBE2 = os.path.join(HERE, "probe2.py")
@@ -151,7 +166,10 @@ def finding(sev, title, detail, cat=None):
             "detail": (detail or "")[:240], "_cat": cat}
 
 
-def summarize_deep(facts, checks_out):
+def _deep_findings(facts, checks_out):
+    """The base deep suite's findings list (before packing). Split out
+    of summarize_deep so run_deep can merge the TLS/Nuclei extras into
+    the same list and pack once - one counting pass, no double count."""
     findings = []
     cats_bad = set()
 
@@ -268,10 +286,16 @@ def summarize_deep(facts, checks_out):
             add("medium", "Trang chưa chuyển HTTP sang HTTPS",
                 f.get("detail", ""), "tls")
 
-    return pack(findings, cats_bad, total_categories=9, engine="secuscan-deep",
-                extra={"server": server or None,
-                       "tls_negotiated": facts.get("tls_negotiated"),
-                       "wordpress": bool(facts.get("wp_detected"))})
+    extra = {"server": server or None,
+             "tls_negotiated": facts.get("tls_negotiated"),
+             "wordpress": bool(facts.get("wp_detected"))}
+    return findings, cats_bad, extra
+
+
+def summarize_deep(facts, checks_out):
+    findings, cats_bad, extra = _deep_findings(facts, checks_out)
+    return pack(findings, cats_bad, total_categories=9,
+                engine="secuscan-deep", extra=extra)
 
 
 TIERR_TITLES = {
@@ -319,13 +343,746 @@ def pack(findings, cats_bad, total_categories, engine, extra):
     return out
 
 
+# ------------------------------------------------------------- deep extras
+# TLS deep module (testssl.sh) + Nuclei guarded packs. DEEP TIER ONLY.
+# Both tools are fetched into the sandbox at runtime from pinned
+# releases and sha256-verified before use; nothing is embedded in
+# engines.js (Worker size limit) and nothing is cached across
+# sandboxes. Each module is budget-bounded and failure-isolated: a
+# module that cannot run or cannot finish degrades to a partial note
+# in the result, never to a failed scan.
+#
+# House mapping law (Danny): a weakness that is not proven exploitable
+# (old TLS versions offered, weak ciphers, missing OCSP stapling, a
+# Nuclei template match without concrete sensitive evidence) is an
+# ADVISORY - severity info, advisory:true, never counted in `counts`,
+# never scored. Only a check with a real, named exploitable result
+# (testssl.sh reporting the host VULNERABLE to a named attack without
+# hedging, or a Nuclei hit carrying concrete secret-shaped evidence)
+# becomes a finding. When in doubt: advisory.
+
+DEEPX_DIR = os.path.join(HERE, "deepx")
+TIMEOUT_FETCH = 75        # per artifact: download + verify + extract
+TIMEOUT_TLS_RUN = 150     # testssl.sh subprocess budget
+TIMEOUT_NUCLEI_RUN_A = 90   # priority packs (exposures + takeovers)
+TIMEOUT_NUCLEI_RUN_B = 100  # misconfiguration pack (the big one)
+TIMEOUT_NUCLEI_RUN_WP = 60  # wordpress CVE/vuln pack budget
+EXTRAS_DEADLINE = 235     # s from deep start; modules still running
+                          # past this are reported as partial
+
+TESTSSL_VERSION = "3.2.1"
+TESTSSL_URL = "https://testssl.sh/testssl.sh-3.2.1.tar.gz"
+TESTSSL_SHA256 = ("b10fcd6fc25ba3832858ac529bfe391d701b68f12"
+                  "b631482a19be98a9efb176e")
+NUCLEI_VERSION = "3.11.1"
+NUCLEI_URL = ("https://github.com/projectdiscovery/nuclei/releases/"
+              "download/v3.11.1/nuclei_3.11.1_linux_amd64.zip")
+NUCLEI_SHA256 = ("ea63d4ae232808cd7c6bc00d0142428e231fab59dae010422"
+                 "46097d195835ab6")
+TEMPLATES_VERSION = "10.5.4"
+TEMPLATES_URL = ("https://codeload.github.com/projectdiscovery/"
+                 "nuclei-templates/tar.gz/refs/tags/v10.5.4")
+TEMPLATES_SHA256 = ("403b5f3f23386ff59f044f374206125f75d8f777af844"
+                    "c53af12e498a8dc88e2")
+
+# The grind fleet's guarded selection (stack/runners/deepscan_runner.py):
+# read-only exposure / misconfiguration / takeover packs, interactsh
+# off, dos+intrusive+fuzzing tags always excluded. WordPress targets
+# add the CVE + vulnerability packs filtered to wordpress-tagged
+# templates (second run, so the tag filter cannot shrink the base
+# packs - nuclei applies -tags across the whole run).
+NUCLEI_PACKS = ("http/exposures/configs", "http/exposures/files",
+                "http/exposures/backups", "http/exposures/logs",
+                "http/misconfiguration", "http/takeovers")
+# Run order: the exposure + takeover packs (highest value, 537 of
+# 1546 templates) get their own budget first so they always finish;
+# the 1009-template misconfiguration pack runs second with its own
+# budget and degrades to an honest partial note when it cannot
+# finish (measured in the sandbox 05/12/2026: the full set does not
+# complete inside a shared 150 s budget).
+NUCLEI_PACKS_A = ("http/exposures/configs", "http/exposures/files",
+                  "http/exposures/backups", "http/exposures/logs",
+                  "http/takeovers")
+NUCLEI_PACKS_B = ("http/misconfiguration",)
+NUCLEI_WP_PACKS = ("http/cves", "http/vulnerabilities")
+NUCLEI_EXCLUDE_TAGS = "dos,intrusive,fuzzing"
+NUCLEI_ADVISORY_CAP = 15  # merged advisory items per scan (rest counted)
+
+
+def _fetch_pinned(url, sha256, dest, timeout=TIMEOUT_FETCH):
+    """Download one pinned artifact and verify its sha256 before use."""
+    req = urllib.request.Request(
+        url, headers={"User-Agent": "zeront-runner/0.3"})
+    h = hashlib.sha256()
+    with urllib.request.urlopen(req, timeout=timeout) as r, \
+            open(dest, "wb") as f:
+        while True:
+            chunk = r.read(1 << 20)
+            if not chunk:
+                break
+            h.update(chunk)
+            f.write(chunk)
+    if h.hexdigest() != sha256:
+        raise RuntimeError("sha256 mismatch: " + url.rsplit("/", 1)[-1])
+
+
+# ---------------------------------------------------------------- TLS module
+# testssl.sh JSON ids for the classic named-vulnerability checks:
+# id -> (display name, severity when the host is really vulnerable).
+TLS_VULN_CHECKS = {
+    "heartbleed": ("Heartbleed (CVE-2014-0160)", "critical"),
+    "CCS": ("CCS Injection (CVE-2014-0224)", "high"),
+    "ROBOT": ("ROBOT (Bleichenbacher TLS)", "high"),
+    "ticketbleed": ("Ticketbleed (CVE-2016-9244)", "medium"),
+    "POODLE_SSL": ("POODLE SSLv3 (CVE-2014-3566)", "medium"),
+    "DROWN": ("DROWN (CVE-2016-0800)", "medium"),
+    "FREAK": ("FREAK (CVE-2015-0204)", "medium"),
+    "LOGJAM": ("LOGJAM (CVE-2015-4000)", "medium"),
+    "SWEET32": ("SWEET32 (CVE-2016-2183)", "medium"),
+    "BEAST": ("BEAST (CVE-2011-3389)", "low"),
+    "CRIME_TLS": ("CRIME TLS (CVE-2012-4929)", "low"),
+    "LUCKY13": ("Lucky13 (CVE-2013-0169)", "low"),
+    "BREACH": ("BREACH (CVE-2013-3587)", "low"),
+}
+TLS_PROTOCOL_IDS = {"SSLv2": "SSL 2.0", "SSLv3": "SSL 3.0",
+                    "TLS1": "TLS 1.0", "TLS1_1": "TLS 1.1"}
+
+
+def _tls_verdict(text):
+    low = (text or "").lower()
+    if "not vulnerable" in low or "not offered" in low:
+        return "ok"
+    if "potentially" in low:
+        return "potentially"
+    if "vulnerable" in low:
+        return "vulnerable"
+    if "offered" in low:
+        return "offered"
+    return "info"
+
+
+def parse_testssl(entries):
+    """testssl.sh JSON entries -> normalized items
+    [{check, status, evidence}] with status in
+    vulnerable / potentially / weak / ok. Only the bounded set the
+    house mapping cares about is normalized; cert entries are skipped
+    (probe2 owns certificate expiry and validity)."""
+    items = []
+    seen = set()
+    for e in entries or []:
+        eid = str(e.get("id") or "")
+        base = eid.split(" <", 1)[0].strip()
+        text = str(e.get("finding") or "")
+        if base in TLS_VULN_CHECKS:
+            key = ("vuln", base)
+            if key in seen:
+                continue
+            seen.add(key)
+            v = _tls_verdict(text)
+            if v in ("vulnerable", "potentially"):
+                items.append({"check": base, "status": v,
+                              "evidence": text})
+            elif v == "ok":
+                items.append({"check": base, "status": "ok",
+                              "evidence": text})
+        elif base in TLS_PROTOCOL_IDS:
+            key = ("proto", base)
+            if key in seen:
+                continue
+            seen.add(key)
+            if _tls_verdict(text) == "offered":
+                items.append({"check": "protocol:" + base,
+                              "status": "weak", "evidence": text})
+        elif base == "OCSP_stapling":
+            if "ocsp" in seen:
+                continue
+            seen.add("ocsp")
+            if "not offered" in text.lower():
+                items.append({"check": "ocsp-stapling", "status": "weak",
+                              "evidence": text})
+        elif base == "RC4":
+            if "rc4" in seen:
+                continue
+            seen.add("rc4")
+            if _tls_verdict(text) in ("vulnerable", "potentially"):
+                items.append({"check": "cipher:RC4", "status": "weak",
+                              "evidence": text})
+    return items
+
+
+def tls_items_to_reports(items, probe_tls_old):
+    """Normalized TLS items -> report findings/advisories.
+    probe_tls_old is the set of old versions ("1.0"/"1.1") probe2
+    already reported, so the module never double-reports them.
+    Returns (reports, stats)."""
+    reports = []
+    stats = {"checks": len(items), "findings": 0, "advisories": 0,
+             "deduped": 0}
+
+    def advisory(title, detail):
+        nf = finding("info", title, detail)
+        nf["advisory"] = True
+        nf["source"] = "tls"
+        reports.append(nf)
+        stats["advisories"] += 1
+
+    for it in items:
+        check, status = it["check"], it["status"]
+        if check in TLS_VULN_CHECKS:
+            name, sev = TLS_VULN_CHECKS[check]
+            if status == "vulnerable":
+                nf = finding(sev, "Dính " + name,
+                             "testssl.sh kiểm chứng trực tiếp: " +
+                             it["evidence"])
+                nf["source"] = "tls"
+                reports.append(nf)
+                stats["findings"] += 1
+            elif status == "potentially":
+                advisory("Nghi dính " + name + " (chưa chắc chắn)",
+                         "testssl.sh chỉ báo mức tiềm ẩn, chưa chứng "
+                         "minh khai thác được: " + it["evidence"])
+        elif check.startswith("protocol:"):
+            pid = check.split(":", 1)[1]
+            ver = {"TLS1": "1.0", "TLS1_1": "1.1"}.get(pid)
+            if ver and ver in probe_tls_old:
+                stats["deduped"] += 1
+                continue
+            advisory("Còn bật giao thức cũ " + TLS_PROTOCOL_IDS[pid],
+                     "Máy chủ vẫn chấp nhận " + TLS_PROTOCOL_IDS[pid] +
+                     " - nên tắt; chưa phải lỗi khai thác được.")
+        elif check == "ocsp-stapling":
+            advisory("Chưa bật OCSP stapling",
+                     "testssl.sh: " + it["evidence"] +
+                     " - bật OCSP stapling giúp trình duyệt kiểm tra "
+                     "thu hồi chứng chỉ nhanh hơn.")
+        elif check == "cipher:RC4":
+            advisory("Còn hỗ trợ mật mã RC4",
+                     "RC4 đã bị coi là yếu - nên tắt; chưa phải lỗi "
+                     "khai thác được. testssl.sh: " + it["evidence"])
+    return reports, stats
+
+
+def _have(binary):
+    return subprocess.run(["which", binary],
+                          capture_output=True).returncode == 0
+
+
+def _ensure_testssl_deps():
+    """testssl.sh hard-requires hexdump (bsdextrautils) AND a DNS
+    utility (dig/host/drill/nslookup - dnsutils) in the sandbox; the
+    E2B base image ships neither (measured 05/12/2026: testssl died
+    FATAL on both, one after the other). Best-effort install of both
+    packages in one apt run, same pattern as ensure_dig."""
+    if _have("hexdump") and _have("dig"):
+        return True
+    try:
+        subprocess.run(
+            "sudo -n apt-get update -qq && sudo -n "
+            "DEBIAN_FRONTEND=noninteractive apt-get install -y -qq "
+            "bsdextrautils dnsutils",
+            shell=True, capture_output=True, timeout=90)
+    except Exception:
+        pass
+    return _have("hexdump") and _have("dig")
+
+
+def run_tls_module(domain, workdir, deadline=None):
+    """Fetch + verify + run testssl.sh against domain:443.
+    Returns {items, seconds, note}. Raises on hard failure; the
+    caller converts that into a partial note. `deadline` (absolute
+    time) caps the testssl subprocess so the module returns before
+    the caller's join deadline instead of being cut mid-flight."""
+    t0 = time.time()
+    note = None
+    d = os.path.join(workdir, "testssl")
+    os.makedirs(d, exist_ok=True)
+    tarball = os.path.join(d, "testssl.tar.gz")
+    _fetch_pinned(TESTSSL_URL, TESTSSL_SHA256, tarball)
+    with tarfile.open(tarball) as tf:
+        tf.extractall(d, filter="data")
+    script = os.path.join(d, "testssl.sh-" + TESTSSL_VERSION, "testssl.sh")
+    if not os.path.exists(script):
+        raise RuntimeError("testssl.sh missing after extract")
+    if not _ensure_testssl_deps():
+        raise RuntimeError("thiếu hexdump/dig cho testssl.sh trong "
+                           "sandbox (cài bsdextrautils + dnsutils "
+                           "không thành công)")
+    out_json = os.path.join(d, "tls.json")
+    cmd = ["bash", script, "-p", "-U", "--warnings", "off",
+           "--color", "0", "--jsonfile", out_json, domain]
+    run_budget = TIMEOUT_TLS_RUN
+    if deadline:
+        run_budget = max(30, min(run_budget,
+                                 int(deadline - time.time()) - 5))
+    try:
+        subprocess.run(cmd, cwd=os.path.dirname(script),
+                       capture_output=True, text=True,
+                       timeout=run_budget)
+    except subprocess.TimeoutExpired:
+        note = ("testssl.sh chạy quá ngân sách %ds - kết quả TLS là "
+                "một phần" % run_budget)
+    if not os.path.exists(out_json):
+        raise RuntimeError("testssl.sh produced no JSON output")
+    with open(out_json, encoding="utf-8") as f:
+        entries = json.load(f)
+    _testssl_entries_or_raise(entries)
+    return {"items": parse_testssl(entries),
+            "seconds": round(time.time() - t0, 1), "note": note}
+
+
+def _testssl_entries_or_raise(entries):
+    """Honesty guard: a dead testssl run still writes a small JSON
+    (a FATAL scanProblem entry, e.g. a missing sandbox tool - measured
+    live 05/12/2026). Never let that surface as a clean 'ok' with
+    zero checks; raise so the module reports an honest error."""
+    for e in entries or []:
+        if str(e.get("severity") or "") == "FATAL" or \
+                str(e.get("id") or "") == "scanProblem":
+            raise RuntimeError("testssl.sh lỗi: " +
+                               str(e.get("finding") or "?")[:160])
+    if not any(str(e.get("id") or "").split(" <", 1)[0].strip() in
+               ("service", "TLS1_2", "TLS1_3") for e in entries or []):
+        raise RuntimeError("testssl.sh không trả về dữ liệu quét "
+                           "nhận diện được")
+
+
+# ------------------------------------------------------------- nuclei module
+SECRET_RES = [
+    re.compile(r"-----BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----"),
+    re.compile(r"\bAKIA[0-9A-Z]{16}\b"),
+    re.compile(r"\bgh[pousr]_[A-Za-z0-9]{20,}\b"),
+    re.compile(r"\beyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}"
+               r"\.[A-Za-z0-9_-]{10,}\b"),
+    re.compile(r"(?i)\b(?:api[_-]?key|secret|passwd|password|token|"
+               r"aws_secret_access_key|db_password)\b\s*[:=]\s*"
+               r"[\"']?[^\s\"'<]{8,}"),
+    re.compile(r"[A-Z][A-Z0-9_]{2,}\s*=\s*[^\s\"'<]{8,}"),
+]
+
+
+def secret_shaped(text):
+    return any(r.search(text or "") for r in SECRET_RES)
+
+
+def parse_nuclei_jsonl(text):
+    """Nuclei -jsonl output -> hit dicts (deepscan_runner's parse,
+    extended with classification + response head for evidence and
+    signature checks)."""
+    hits = []
+    for line in (text or "").splitlines():
+        line = line.strip()
+        if not line.startswith("{"):
+            continue
+        try:
+            item = json.loads(line)
+        except Exception:
+            continue
+        info = item.get("info") or {}
+        hits.append({
+            "template_id": item.get("template-id"),
+            "name": info.get("name"),
+            "severity": (info.get("severity") or "info").lower(),
+            "tags": info.get("tags") or [],
+            "cve_ids": (info.get("classification") or {}).get(
+                "cve-id") or [],
+            "matched_at": item.get("matched-at"),
+            "template_path": item.get("template-path") or
+                item.get("template") or "",
+            "matcher_name": item.get("matcher-name"),
+            "extracted": item.get("extracted-results") or [],
+            "response": (item.get("response") or "")[:800],
+        })
+    return hits
+
+
+def _hit_path(hit):
+    try:
+        return urllib.parse.urlparse(hit.get("matched_at") or "").path
+    except Exception:
+        return ""
+
+
+def nuclei_hits_to_reports(hits, base_ctx):
+    """Nuclei hits -> report findings/advisories with dedupe against
+    the base suite. base_ctx: {header_finding, dir_finding,
+    exposed_paths}. Returns (reports, stats). Secret VALUES are never
+    copied into a report - only the pattern class is described."""
+    reports = []
+    stats = {"hits": len(hits), "findings": 0, "advisories": 0,
+             "deduped": 0}
+    seen = set()
+    advisories = []
+
+    def add_finding(sev, title, detail):
+        nf = finding(sev, title, detail)
+        nf["source"] = "nuclei"
+        reports.append(nf)
+        stats["findings"] += 1
+
+    def add_advisory(title, detail):
+        nf = finding("info", title, detail)
+        nf["advisory"] = True
+        nf["source"] = "nuclei"
+        advisories.append(nf)
+        stats["advisories"] += 1
+
+    for hit in hits:
+        key = (hit.get("template_id"), hit.get("matched_at"))
+        if key in seen:
+            stats["deduped"] += 1
+            continue
+        seen.add(key)
+        tid = hit.get("template_id") or ""
+        name = hit.get("name") or tid
+        path = _hit_path(hit)
+        tpath = hit.get("template_path") or ""
+        where = hit.get("matched_at") or ""
+
+        # 1. Same exposed file the base suite already confirmed.
+        if path and path in (base_ctx.get("exposed_paths") or set()):
+            stats["deduped"] += 1
+            continue
+        # 2. Missing security headers (base suite owns this check).
+        low_id = (tid + " " + name).lower()
+        if "missing" in low_id and "header" in low_id:
+            if base_ctx.get("header_finding"):
+                stats["deduped"] += 1
+            else:
+                add_advisory("Thiếu header bảo vệ (Nuclei khớp mẫu)",
+                             "Mẫu Nuclei '" + name + "' khớp tại " +
+                             where + " - bộ kiểm tra chính chưa ghi "
+                             "nhận thiếu các header cốt lõi; coi là đề "
+                             "xuất, chưa phải lỗi.")
+            continue
+        # 3. Directory listing.
+        if "directory-listing" in tid or "directory listing" in \
+                name.lower():
+            if base_ctx.get("dir_finding"):
+                stats["deduped"] += 1
+            elif "Index of" in (hit.get("response") or ""):
+                add_finding("medium",
+                            "Thư mục đang liệt kê file công khai",
+                            "Nuclei khớp mẫu liệt kê thư mục tại " +
+                            where + " (trang Index of /).")
+            else:
+                add_advisory("Nghi liệt kê thư mục (Nuclei khớp mẫu)",
+                             "Mẫu '" + name + "' khớp tại " + where +
+                             " nhưng chưa thấy trang Index of / xác "
+                             "nhận - coi là đề xuất kiểm tra thêm.")
+            continue
+        # 4. Exposures: a finding only with concrete secret-shaped
+        #    evidence or the base suite's own content signature.
+        if "/exposures/" in tpath:
+            evidence = "\n".join(str(x) for x in hit.get("extracted")
+                                 or [])
+            if evidence and secret_shaped(evidence):
+                add_finding(
+                    "high", "Dữ liệu nhạy cảm lộ công khai (Nuclei)",
+                    "Mẫu '" + name + "' tại " + where + " trích được "
+                    "nội dung khớp mẫu khóa bí mật/mật khẩu. Giá trị "
+                    "thật không được ghi lại - chủ web cần kiểm tra "
+                    "và thu hồi ngay.")
+            elif path in ("/.env", "/.git/HEAD", "/backup.zip",
+                          "/db.sql", "/phpinfo.php", "/.DS_Store") and \
+                    file_signature(path, hit.get("response") or "", ""):
+                add_finding(
+                    "high", "File nhạy cảm đang lộ công khai (Nuclei)",
+                    "Mẫu '" + name + "' tại " + where + " - nội dung "
+                    "khớp chữ ký file nhạy cảm của bộ kiểm tra chính.")
+            else:
+                add_advisory("Nuclei khớp mẫu lộ dữ liệu: " + name,
+                             "Mẫu khớp tại " + where + " nhưng chưa "
+                             "có bằng chứng nội dung nhạy cảm - coi "
+                             "là đề xuất, chưa phải lỗi.")
+            continue
+        # 5. Takeover fingerprints: one HTTP fingerprint cannot prove
+        #    the name is claimable - advisory (Tier R does the DNS
+        #    side properly).
+        if "/takeovers/" in tpath:
+            add_advisory("Nghi nguy cơ chiếm tên miền phụ (Nuclei)",
+                         "Mẫu '" + name + "' khớp tại " + where +
+                         " - cần kiểm chứng DNS thêm trước khi kết "
+                         "luận; chưa phải lỗi.")
+            continue
+        # 6. CVE / vulnerability template matches: a match is not a
+        #    proven exploit path - advisory, needs lab verification.
+        if hit.get("cve_ids") or "/cves/" in tpath or \
+                "/vulnerabilities/" in tpath:
+            cves = ", ".join(hit["cve_ids"]) or "CVE"
+            add_advisory("Khớp mẫu " + cves + " (Nuclei)",
+                         "Mẫu '" + name + "' khớp tại " + where +
+                         " theo dấu hiệu phiên bản/phản hồi - khớp "
+                         "mẫu chưa chứng minh khai thác được, cần "
+                         "kiểm chứng thêm.")
+            continue
+        # 7. Everything else (misconfiguration pack and friends):
+        #    configuration weaknesses are advisories by house law.
+        add_advisory("Nuclei khớp mẫu: " + name,
+                     "Mẫu khớp tại " + where + " (mức mẫu: " +
+                     (hit.get("severity") or "info") + ") - khớp mẫu "
+                     "cấu hình chưa chứng minh khai thác được; coi "
+                     "là đề xuất, chưa phải lỗi.")
+
+    reports.extend(advisories[:NUCLEI_ADVISORY_CAP])
+    stats["advisories_merged"] = min(len(advisories),
+                                     NUCLEI_ADVISORY_CAP)
+    return reports, stats
+
+
+def _reachable(domain):
+    try:
+        _pget(domain, True, "/", timeout=6)
+        return True
+    except Exception:
+        return False
+
+
+def _nuclei_run(binary, tpl_root, packs, url, timeout, tags=None):
+    cmd = [binary, "-u", url, "-ni", "-rl", "25", "-c", "25",
+           "-bulk-size", "25", "-timeout", "5", "-retries", "0",
+           "-etags", NUCLEI_EXCLUDE_TAGS, "-jsonl", "-silent",
+           "-no-color", "-irr", "-duc"]
+    for p in packs:
+        cmd += ["-t", os.path.join(tpl_root, p)]
+    if tags:
+        cmd += ["-tags", tags]
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True,
+                           timeout=timeout)
+        return r.stdout or "", None
+    except subprocess.TimeoutExpired as e:
+        out = e.stdout or ""
+        if isinstance(out, bytes):
+            out = out.decode("utf-8", "replace")
+        return out, ("hết ngân sách %ds - kết quả một phần" % timeout)
+
+
+def _phase_budget(default, deadline):
+    """Shrink a phase budget to the time left before the caller's
+    deadline; None means 'skip this phase'."""
+    if not deadline:
+        return default
+    left = int(deadline - time.time()) - 8
+    if left < 15:
+        return None
+    return min(default, left)
+
+
+def run_nuclei_module(domain, wp_detected, workdir, deadline=None):
+    """Fetch + verify nuclei and the guarded template packs, run
+    them against the target. Returns {hits, templates, seconds,
+    note, unreliable}. Raises on hard failure. Each phase's budget
+    shrinks to the caller's deadline so completed phases are always
+    returned, never cut mid-flight."""
+    t0 = time.time()
+    notes = []
+    d = os.path.join(workdir, "nuclei")
+    os.makedirs(d, exist_ok=True)
+    zip_path = os.path.join(d, "nuclei.zip")
+    _fetch_pinned(NUCLEI_URL, NUCLEI_SHA256, zip_path)
+    with zipfile.ZipFile(zip_path) as zf:
+        zf.extract("nuclei", d)
+    binary = os.path.join(d, "nuclei")
+    os.chmod(binary, 0o755)
+
+    tar_path = os.path.join(d, "templates.tar.gz")
+    _fetch_pinned(TEMPLATES_URL, TEMPLATES_SHA256, tar_path)
+    root = "nuclei-templates-" + TEMPLATES_VERSION
+    want = [root + "/" + p + "/" for p in NUCLEI_PACKS]
+    if wp_detected:
+        want += [root + "/" + p + "/" for p in NUCLEI_WP_PACKS]
+    with tarfile.open(tar_path) as tf:
+        members = [m for m in tf.getmembers()
+                   if any(m.name.startswith(w) for w in want)]
+        tf.extractall(d, members=members, filter="data")
+    tpl_root = os.path.join(d, root)
+    templates = 0
+    for p in NUCLEI_PACKS:
+        for _dp, _dn, fn in os.walk(os.path.join(tpl_root, p)):
+            templates += sum(1 for x in fn if x.endswith(".yaml"))
+
+    url = "https://" + domain
+    pre = _reachable(domain)
+    if not pre:
+        return {"hits": [], "templates": templates,
+                "seconds": round(time.time() - t0, 1),
+                "note": "mục tiêu không phản hồi trước lượt Nuclei - "
+                        "bỏ qua để tránh đốt IP (luật anti-burn của "
+                        "đội grind)",
+                "unreliable": False}
+    hits = []
+    phases = [(NUCLEI_PACKS_A, TIMEOUT_NUCLEI_RUN_A, "gói lộ dữ liệu",
+               None),
+              (NUCLEI_PACKS_B, TIMEOUT_NUCLEI_RUN_B, "gói cấu hình",
+               None)]
+    if wp_detected:
+        phases.append((NUCLEI_WP_PACKS, TIMEOUT_NUCLEI_RUN_WP,
+                       "WordPress", "wordpress"))
+    for packs, budget, label, tags in phases:
+        eff = _phase_budget(budget, deadline)
+        if eff is None:
+            notes.append(f"({label}) bỏ qua - hết ngân sách lượt quét")
+            continue
+        out, partial = _nuclei_run(binary, tpl_root, packs, url, eff,
+                                   tags=tags)
+        if partial:
+            notes.append(f"({label}) " + partial)
+        hits += parse_nuclei_jsonl(out)
+    unreliable = not _reachable(domain)
+    if unreliable:
+        notes.append("mục tiêu ngừng phản hồi sau lượt Nuclei - IP "
+                     "quét có thể đã bị chặn giữa chừng; mọi khớp "
+                     "mẫu Nuclei hạ xuống đề xuất")
+    return {"hits": hits, "templates": templates,
+            "seconds": round(time.time() - t0, 1),
+            "note": "; ".join(notes) or None,
+            "unreliable": unreliable}
+
+
+# ------------------------------------------------------------- extras merge
+def merge_deep_extras(findings, facts, extras):
+    """Merge TLS + Nuclei module results into the base findings list.
+    Returns (merged_findings, sources, partial_notes). Every merged
+    item carries its source; base items are tagged "secuscan"."""
+    notes = []
+    for f in findings:
+        f.setdefault("source", "secuscan")
+    sources = {}
+
+    header_finding = any((f.get("title") or "").startswith(
+        "Thiếu header bảo vệ") for f in findings)
+    dir_finding = any("liệt kê file" in (f.get("title") or "")
+                      for f in findings)
+    exposed_paths = set()
+    for p, c in (facts.get("files") or {}).items():
+        if c == "200" and file_signature(
+                p, (facts.get("snips") or {}).get(p, ""),
+                (facts.get("ctypes") or {}).get(p, "")):
+            exposed_paths.add(p)
+    probe_tls_old = {k for k in ("1.0", "1.1")
+                     if (facts.get("tls") or {}).get(k)}
+
+    tls = extras.get("tls")
+    if tls is None:
+        sources["tls"] = {"tool": "testssl.sh " + TESTSSL_VERSION,
+                          "status": "partial", "checks": 0,
+                          "findings": 0, "advisories": 0, "deduped": 0,
+                          "note": "quá ngân sách thời gian của lượt "
+                                  "quét - chưa có kết quả"}
+        notes.append("TLS: " + sources["tls"]["note"])
+    elif tls.get("error"):
+        sources["tls"] = {"tool": "testssl.sh " + TESTSSL_VERSION,
+                          "status": "error", "checks": 0, "findings": 0,
+                          "advisories": 0, "deduped": 0,
+                          "note": tls["error"]}
+        notes.append("TLS: " + tls["error"])
+    else:
+        reports, stats = tls_items_to_reports(tls["items"],
+                                              probe_tls_old)
+        findings.extend(reports)
+        sources["tls"] = {"tool": "testssl.sh " + TESTSSL_VERSION,
+                          "status": "partial" if tls.get("note")
+                          else "ok",
+                          "seconds": tls["seconds"], **stats,
+                          "note": tls.get("note")}
+        if tls.get("note"):
+            notes.append("TLS: " + tls["note"])
+
+    nuc = extras.get("nuclei")
+    if nuc is None:
+        sources["nuclei"] = {"tool": "nuclei " + NUCLEI_VERSION,
+                             "status": "partial", "templates": 0,
+                             "hits": 0, "findings": 0, "advisories": 0,
+                             "deduped": 0,
+                             "note": "quá ngân sách thời gian của "
+                                     "lượt quét - chưa có kết quả"}
+        notes.append("Nuclei: " + sources["nuclei"]["note"])
+    elif nuc.get("error"):
+        sources["nuclei"] = {"tool": "nuclei " + NUCLEI_VERSION,
+                             "status": "error", "templates": 0,
+                             "hits": 0, "findings": 0, "advisories": 0,
+                             "deduped": 0, "note": nuc["error"]}
+        notes.append("Nuclei: " + nuc["error"])
+    else:
+        reports, stats = nuclei_hits_to_reports(
+            nuc["hits"], {"header_finding": header_finding,
+                          "dir_finding": dir_finding,
+                          "exposed_paths": exposed_paths})
+        if nuc.get("unreliable"):
+            # Anti-burn honesty (grind fleet rule): hits from a run
+            # the target stopped answering are not reliable - every
+            # would-be finding degrades to an advisory.
+            for r in reports:
+                if not r.get("advisory"):
+                    r["severity"] = "info"
+                    r["advisory"] = True
+                    stats["findings"] -= 1
+                    stats["advisories"] += 1
+        findings.extend(reports)
+        sources["nuclei"] = {
+            "tool": "nuclei " + NUCLEI_VERSION + " + templates " +
+                    TEMPLATES_VERSION,
+            "status": "partial" if nuc.get("note") else "ok",
+            "seconds": nuc["seconds"], "templates": nuc["templates"],
+            **stats, "note": nuc.get("note")}
+        if nuc.get("note"):
+            notes.append("Nuclei: " + nuc["note"])
+    return findings, sources, notes
+
+
 # ------------------------------------------------------------------ engines
 def run_deep(domain):
+    started = time.time()
+    extras = {"tls": None, "nuclei": None}
+    workdir = DEEPX_DIR
+    try:
+        os.makedirs(workdir, exist_ok=True)
+    except Exception:
+        workdir = HERE
+
+    deadline_abs = started + EXTRAS_DEADLINE
+
+    def tls_job():
+        try:
+            extras["tls"] = run_tls_module(domain, workdir,
+                                           deadline=deadline_abs)
+        except Exception as e:
+            extras["tls"] = {"error": "không chạy được testssl.sh: " +
+                             str(e)[:160], "items": []}
+
+    def nuclei_job():
+        try:
+            extras["nuclei"] = run_nuclei_module(
+                domain, bool(facts.get("wp_detected")), workdir,
+                deadline=deadline_abs)
+        except Exception as e:
+            extras["nuclei"] = {"error": "không chạy được Nuclei: " +
+                                str(e)[:160], "hits": []}
+
+    # TLS is independent of the engines - start it immediately.
+    # Nuclei needs probe2's WordPress signal, so it starts right
+    # after probe2 returns; its downloads overlap the checks run.
+    t_tls = threading.Thread(target=tls_job, daemon=True)
+    t_tls.start()
     cfg = json.dumps({"domain": domain, "subs": [], "hosts": []})
     facts = run_json([sys.executable, PROBE2, cfg], timeout=TIMEOUT_PROBE2)
+    t_nuc = threading.Thread(target=nuclei_job, daemon=True)
+    t_nuc.start()
     checks_out = run_json([sys.executable, SECUSCAN_CHECKS,
                            "https://" + domain], timeout=TIMEOUT_CHECKS)
-    return summarize_deep(facts, checks_out)
+    findings, cats_bad, extra = _deep_findings(facts, checks_out)
+    for t in (t_tls, t_nuc):
+        left = started + EXTRAS_DEADLINE - time.time()
+        if left > 0:
+            t.join(left)
+    findings, sources, notes = merge_deep_extras(findings, facts, extras)
+    out = pack(findings, cats_bad, total_categories=9,
+               engine="secuscan-deep", extra=extra)
+    out["sources"] = sources
+    if notes:
+        out["partial_notes"] = notes
+    out["scan_seconds"] = round(time.time() - started, 1)
+    return out
 
 
 def ensure_dig():
