@@ -25,3 +25,9 @@ E2B_TEMPLATE_ID = "base"
 
 # Custom domain route (attach after the domain is on Cloudflare):
 routes = [{ pattern = "gateway.secuscan.dannyphan.me", custom_domain = true }]
+
+# Weekly rescan of verified domains (passive only): Mondays 03:00 UTC.
+# The scheduled handler refreshes each verified domain's report
+# snapshot and records last_change against the previous snapshot.
+[triggers]
+crons = ["0 3 * * 1"]

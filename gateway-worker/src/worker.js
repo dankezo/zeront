@@ -22,7 +22,18 @@
  *          instructions (DNS TXT or well-known file), 90-day validity
  *   POST /verify-check   {"target"} -> checks DNS (DoH) and/or the
  *          well-known file; marks the domain verified on success
+ *   GET  /report/<domain>       -> shareable HTML report of the latest
+ *          finished scan (score + A-F grade); ?format=json or the
+ *          /report/<domain>.json form returns the snapshot JSON
  *   GET  /health                    -> {"ok": true}
+ *
+ * Scheduled (Cron Trigger, weekly - see wrangler.toml [triggers]):
+ *   re-runs a PASSIVE scan for every verified domain (cap 50/run),
+ *   through the same launch path as HTTP scans. Each completion
+ *   refreshes the report snapshot and records the diff against the
+ *   previous snapshot as last_change. No quota is consumed and no
+ *   contact is collected at verification time, so v1 surfaces changes
+ *   only on the report page - there are no email alerts.
  *
  * State: Workers KV (binding SCAN_KV).
  *   q:<ip>:<type>     JSON array of unix-second timestamps (rolling)
@@ -31,6 +42,7 @@
  *   verified:<domain> verified marker (TTL 90 days), domain-level
  *   cool:<domain>     last accepted scan stamp (cooldown 10 min)
  *   optout:<domain>   opt-out blocklist entry (set by ops in KV)
+ *   report:<domain>   latest finished-scan snapshot (overwritten)
  *
  * Quota: per source IP (CF-Connecting-IP): 10 deep + 10 tier-r per
  * rolling 7 days (Danny 05/12/2026), 20 passive per rolling day.
@@ -257,6 +269,100 @@ async function loadJob(kv, id) {
   catch (e) { return null; }
 }
 
+// ------------------------------------------------- report snapshots
+/* Score and grade for a finished scan, mirroring the SecuScan health
+ * logic the dashboard uses: start at 100 and deduct per real finding -
+ * severe (the runner's "critical" and "high" buckets) -10, medium -4,
+ * low -2, floored at 0. Advisory findings never deduct: the runner
+ * routes them to severity "info" with advisory:true and never counts
+ * them in `counts`, so scoreOf only ever sees real findings.
+ * Grade bands: 95+ A+, 90+ A, 80+ B, 70+ C, 55+ D, below 55 F. */
+function scoreOf(counts) {
+  const c = counts || {};
+  const s = 100
+    - 10 * ((c.critical || 0) + (c.high || 0))
+    - 4 * (c.medium || 0)
+    - 2 * (c.low || 0);
+  return Math.max(0, s);
+}
+
+function gradeOf(score) {
+  if (score >= 95) return 'A+';
+  if (score >= 90) return 'A';
+  if (score >= 80) return 'B';
+  if (score >= 70) return 'C';
+  if (score >= 55) return 'D';
+  return 'F';
+}
+
+const SEV_RANK = { critical: 0, high: 1, medium: 2, low: 3 };
+
+/* Titles of the real (counted, non-advisory) findings in a snapshot.
+ * The snapshot carries the scan's top findings (up to 8, the same list
+ * /scan-result returns), so diffs are computed over that list. */
+function realTitles(snap) {
+  const out = new Set();
+  for (const f of (snap && snap.findings) || []) {
+    if (f && SEV_RANK[f.severity] !== undefined && !f.advisory && f.title) {
+      out.add(String(f.title));
+    }
+  }
+  return out;
+}
+
+function diffSnapshots(prev, next) {
+  const countsDiff = {};
+  for (const k of ['critical', 'high', 'medium', 'low']) {
+    countsDiff[k] = (next.counts[k] || 0) - (prev.counts[k] || 0);
+  }
+  const before = realTitles(prev);
+  const after = realTitles(next);
+  return {
+    at: next.scanned_at,
+    previous_scanned_at: prev.scanned_at || null,
+    previous_score: (typeof prev.score === 'number') ? prev.score : null,
+    counts_diff: countsDiff,
+    new_findings: [...after].filter((t) => !before.has(t)),
+    resolved_findings: [...before].filter((t) => !after.has(t)),
+  };
+}
+
+/* Store the latest finished scan of a domain as its public report
+ * snapshot (key report:<domain>, overwritten on every completion).
+ * When a previous snapshot exists, the change against it is recorded
+ * as last_change - this is what the weekly rescan surfaces. */
+async function saveSnapshot(kv, job) {
+  const result = job.result || {};
+  const counts = { critical: 0, high: 0, medium: 0, low: 0, ...(result.counts || {}) };
+  const score = scoreOf(counts);
+  const snap = {
+    domain: job.target,
+    type: job.type,
+    job_id: job.id,
+    scanned_at: job.finished_at || Date.now() / 1000,
+    engine: result.engine || null,
+    generated_at: result.generated_at || null,
+    score,
+    grade: gradeOf(score),
+    counts,
+    info_count: result.info_count || 0,
+    findings: Array.isArray(result.top_findings) ? result.top_findings : [],
+    result,
+    last_change: null,
+  };
+  const prev = await kvJson(kv, `report:${job.target}`);
+  if (prev && prev.domain === job.target) {
+    try { snap.last_change = diffSnapshots(prev, snap); } catch (e) { snap.last_change = null; }
+  }
+  await kv.put(`report:${job.target}`, JSON.stringify(snap));
+  return snap;
+}
+
+function reportUrl(env, domain) {
+  const base = (env.PUBLIC_BASE_URL || '').replace(/\/+$/, '');
+  return `${base}/report/${domain}`;
+}
+
 // -------------------------------------------------------------- E2B wire
 function e2bApiBase(env) {
   return (env.E2B_API_BASE || 'https://api.e2b.app').replace(/\/+$/, '');
@@ -416,6 +522,249 @@ async function launch(job, env) {
   }
 }
 
+// ------------------------------------------------------- report page
+function esc(s) {
+  return String(s == null ? '' : s)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+}
+
+function htmlResp(status, html) {
+  return new Response(html, {
+    status,
+    headers: {
+      'Content-Type': 'text/html; charset=utf-8',
+      'Access-Control-Allow-Origin': '*',
+    },
+  });
+}
+
+function fmtTime(ts) {
+  if (!ts) return '';
+  try {
+    return new Intl.DateTimeFormat('vi-VN', {
+      timeZone: 'Asia/Bangkok', dateStyle: 'medium', timeStyle: 'short',
+    }).format(new Date(ts * 1000));
+  } catch (e) { return new Date(ts * 1000).toISOString(); }
+}
+
+const TYPE_LABELS = {
+  passive: 'Quét thụ động (passive)',
+  deep: 'Quét sâu (deep)',
+  'tier-r': 'Quét R (tier-r)',
+};
+const SEV_META = {
+  critical: { vi: 'Nghiêm trọng', color: '#ff7a7a' },
+  high: { vi: 'Cao', color: '#ffa94d' },
+  medium: { vi: 'Trung bình', color: '#ffd43b' },
+  low: { vi: 'Thấp', color: '#8ce99a' },
+  info: { vi: 'Thông tin', color: '#7d9b88' },
+};
+const GRADE_COLORS = { 'A+': '#51cf66', A: '#8ce99a', B: '#ffd43b', C: '#ffa94d', D: '#ff8787', F: '#ff6b6b' };
+
+const PAGE_CSS = `
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #07120d; color: #e8f5ec;
+    font-family: "Be Vietnam Pro", "Segoe UI", Arial, sans-serif; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 28px 18px 48px; }
+  .brand { color: #7d9b88; font-size: 13px; letter-spacing: 2px;
+    text-transform: uppercase; margin-bottom: 14px; }
+  .brand b { color: #e8f5ec; }
+  .panel { background: #0d1d15; border: 1px solid #1f3a2b;
+    border-radius: 12px; padding: 22px; margin-bottom: 16px; }
+  .hero { display: flex; gap: 20px; justify-content: space-between;
+    align-items: center; flex-wrap: wrap; }
+  .domain { font-size: 30px; font-weight: 700; word-break: break-all; }
+  .meta { color: #7d9b88; font-size: 14px; margin-top: 8px; line-height: 1.6; }
+  .chips { margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap; }
+  .chip { border: 1px solid #1f3a2b; border-radius: 999px;
+    padding: 4px 12px; font-size: 13px; color: #e8f5ec; }
+  .chip b { margin-left: 4px; }
+  .gradebox { text-align: center; min-width: 130px; }
+  .grade { font-size: 64px; font-weight: 800; line-height: 1; }
+  .score { color: #7d9b88; font-size: 14px; margin-top: 6px; }
+  h2 { font-size: 18px; margin: 0 0 14px; }
+  .finding { border-top: 1px solid #1f3a2b; padding: 12px 0; }
+  .finding:first-of-type { border-top: none; }
+  .sev { display: inline-block; font-size: 12px; font-weight: 700;
+    border-radius: 6px; padding: 2px 8px; margin-right: 8px;
+    background: #07120d; border: 1px solid #1f3a2b; }
+  .ftitle { font-weight: 600; }
+  .fdetail { color: #7d9b88; font-size: 14px; margin-top: 5px; line-height: 1.55; }
+  details.panel summary { cursor: pointer; font-size: 18px; font-weight: 700; }
+  details.panel .finding:first-of-type { margin-top: 8px; }
+  .change li, .plain { line-height: 1.6; }
+  .dim { color: #7d9b88; }
+  a { color: #8ce99a; }
+  .btn { display: inline-block; margin-top: 14px; background: #1f3a2b;
+    color: #e8f5ec; text-decoration: none; padding: 10px 18px;
+    border-radius: 8px; font-weight: 600; }
+  .foot { color: #7d9b88; font-size: 13px; line-height: 1.6; margin-top: 20px; }
+  ul { margin: 8px 0 0; padding-left: 20px; }
+`;
+
+function pageShell(title, bodyHtml) {
+  return '<!DOCTYPE html>\n<html lang="vi">\n<head>\n<meta charset="utf-8">\n' +
+    '<meta name="viewport" content="width=device-width, initial-scale=1">\n' +
+    '<meta name="robots" content="noindex">\n' +
+    `<title>${esc(title)}</title>\n<style>${PAGE_CSS}</style>\n</head>\n<body>\n` +
+    `<div class="wrap">\n<div class="brand"><b>SecuScan</b> - Zeront</div>\n${bodyHtml}\n` +
+    '<div class="foot">Báo cáo do SecuScan tạo tự động. ' +
+    'Mỗi lần quét mới sẽ thay thế ảnh chụp này.<br>' +
+    'Trang chủ: <a href="https://secuscan.dannyphan.me">secuscan.dannyphan.me</a></div>\n' +
+    '</div>\n</body>\n</html>';
+}
+
+function findingHtml(f) {
+  const meta = SEV_META[f.severity] || SEV_META.info;
+  return '<div class="finding">' +
+    `<span class="sev" style="color:${meta.color}">${esc(meta.vi)}</span>` +
+    `<span class="ftitle">${esc(f.title || '')}</span>` +
+    (f.detail ? `<div class="fdetail">${esc(f.detail)}</div>` : '') +
+    '</div>';
+}
+
+function reportPage(snap) {
+  const findings = Array.isArray(snap.findings) ? snap.findings : [];
+  const real = findings.filter((f) => f && SEV_RANK[f.severity] !== undefined && !f.advisory);
+  const advisories = findings.filter((f) => f && (f.advisory || SEV_RANK[f.severity] === undefined));
+  const c = snap.counts || {};
+  const chip = (sev) => {
+    const meta = SEV_META[sev];
+    return `<span class="chip" style="color:${meta.color}">${esc(meta.vi)}<b>${c[sev] || 0}</b></span>`;
+  };
+  let html = '<div class="panel hero"><div>' +
+    `<div class="domain">${esc(snap.domain)}</div>` +
+    `<div class="meta">Loại quét: ${esc(TYPE_LABELS[snap.type] || snap.type)}<br>` +
+    `Thời gian quét: ${esc(fmtTime(snap.scanned_at))} (giờ Việt Nam)</div>` +
+    `<div class="chips">${chip('critical')}${chip('high')}${chip('medium')}${chip('low')}</div>` +
+    '</div>' +
+    `<div class="gradebox"><div class="grade" style="color:${GRADE_COLORS[snap.grade] || '#e8f5ec'}">${esc(snap.grade)}</div>` +
+    `<div class="score">${esc(snap.score)}/100 điểm</div></div></div>`;
+
+  const lc = snap.last_change;
+  if (lc) {
+    const d = lc.counts_diff || {};
+    const parts = ['critical', 'high', 'medium', 'low']
+      .filter((k) => (d[k] || 0) !== 0)
+      .map((k) => `${SEV_META[k].vi}: ${d[k] > 0 ? '+' : ''}${d[k]}`);
+    let inner = '';
+    if (parts.length) inner += `<div class="plain">Thay đổi số lượng: ${esc(parts.join(' - '))}</div>`;
+    if (typeof lc.previous_score === 'number') {
+      inner += `<div class="plain">Điểm lần trước: ${esc(lc.previous_score)}/100 - điểm hiện tại: ${esc(snap.score)}/100</div>`;
+    }
+    if ((lc.new_findings || []).length) {
+      inner += '<div class="plain" style="margin-top:8px">Phát hiện mới:</div><ul>' +
+        lc.new_findings.map((t) => `<li>${esc(t)}</li>`).join('') + '</ul>';
+    }
+    if ((lc.resolved_findings || []).length) {
+      inner += '<div class="plain" style="margin-top:8px">Đã hết so với lần trước:</div><ul>' +
+        lc.resolved_findings.map((t) => `<li>${esc(t)}</li>`).join('') + '</ul>';
+    }
+    if (!inner) inner = '<div class="plain">Không có thay đổi so với lần quét trước.</div>';
+    html += `<div class="panel change"><h2>Thay đổi so với lần quét trước</h2>${inner}</div>`;
+  }
+
+  html += '<div class="panel"><h2>Phát hiện</h2>';
+  html += real.length
+    ? real.map(findingHtml).join('')
+    : '<div class="plain">Không phát hiện lỗi nào trong lần quét này.</div>';
+  html += '</div>';
+
+  if (advisories.length) {
+    html += '<details class="panel"><summary>Đề xuất tăng cường (không tính là lỗi)</summary>' +
+      advisories.map(findingHtml).join('') + '</details>';
+  }
+
+  html += '<div class="foot">Đây là kết quả của lần quét gần nhất cho tên miền này. ' +
+    'Chủ sở hữu đã xác minh được quét lại tự động mỗi tuần bằng quét thụ động, ' +
+    'và trang này sẽ cập nhật theo.<br>' +
+    'Muốn quét website của bạn? <a href="https://secuscan.dannyphan.me/scanner">secuscan.dannyphan.me/scanner</a></div>';
+  return pageShell(`Báo cáo quét bảo mật - ${snap.domain}`, html);
+}
+
+function noReportPage(domain) {
+  const html = '<div class="panel">' +
+    `<div class="domain" style="font-size:24px">${esc(domain)}</div>` +
+    '<p class="plain">Chưa có kết quả quét cho tên miền này.</p>' +
+    '<p class="dim" style="line-height:1.6">Tên miền này chưa được quét lần nào, ' +
+    'nên chưa có báo cáo để hiển thị. Bạn có thể yêu cầu quét miễn phí tại trang ' +
+    'scanner của SecuScan: quét thụ động không cần xác minh, quét sâu và quét R ' +
+    'cần xác minh quyền sở hữu tên miền.</p>' +
+    '<a class="btn" href="https://secuscan.dannyphan.me/scanner">Yêu cầu quét miễn phí</a>' +
+    '</div>';
+  return pageShell(`Chưa có kết quả quét - ${domain}`, html);
+}
+
+async function handleReport(rawPart, url, env) {
+  let part = String(rawPart || '').replace(/\//g, '');
+  let wantJson = url.searchParams.get('format') === 'json';
+  if (part.endsWith('.json')) {
+    wantJson = true;
+    part = part.slice(0, part.length - '.json'.length);
+  }
+  const domain = cleanDomain(part);
+  if (!domain) {
+    return wantJson
+      ? jsonResp(404, { error: 'not_found' })
+      : htmlResp(404, noReportPage(part || ''));
+  }
+  const snap = await kvJson(env.SCAN_KV, `report:${domain}`);
+  if (!snap) {
+    if (wantJson) {
+      return jsonResp(404, {
+        error: 'no_report', domain,
+        note: 'Tên miền này chưa có kết quả quét.',
+        scanner_url: 'https://secuscan.dannyphan.me/scanner',
+      });
+    }
+    return htmlResp(200, noReportPage(domain));
+  }
+  if (wantJson) return jsonResp(200, snap);
+  return htmlResp(200, reportPage(snap));
+}
+
+// ------------------------------------------- weekly rescan (cron)
+/* Weekly Cron Trigger handler: re-scan every verified domain with a
+ * PASSIVE scan (cheap, public-surface only). Expired verified markers
+ * are gone from KV by TTL, so a plain prefix list is exactly the set
+ * of still-verified domains. Jobs go through the same launch() path
+ * as HTTP scans but consume no per-IP quota and stamp no per-domain
+ * cooldown. Completion lands in handleCallback, which refreshes the
+ * report snapshot and records last_change. Capped at 50 domains per
+ * run to stay inside subrequest and CPU limits. */
+const RESCAN_CAP = 50;
+
+async function runWeeklyRescan(env) {
+  const kv = env.SCAN_KV;
+  const domains = [];
+  let cursor;
+  do {
+    const page = await kv.list({ prefix: 'verified:', cursor, limit: 100 });
+    for (const k of page.keys) {
+      const d = k.name.slice('verified:'.length);
+      if (d) domains.push(d);
+    }
+    cursor = page.list_complete ? undefined : page.cursor;
+  } while (cursor && domains.length < RESCAN_CAP);
+  let started = 0;
+  for (const domain of domains.slice(0, RESCAN_CAP)) {
+    if (await isOptedOut(kv, domain)) continue;
+    const job = {
+      id: hex(crypto.getRandomValues(new Uint8Array(8))),
+      type: 'passive', target: domain, status: 'queued',
+      created_at: Date.now() / 1000, started_at: null, finished_at: null,
+      result: null, error: null,
+      cb: hex(crypto.getRandomValues(new Uint8Array(16))),
+      sandbox_id: null, origin: 'weekly-rescan',
+    };
+    await saveJob(kv, job);
+    await launch(job, env);
+    started++;
+  }
+  return started;
+}
+
 // ---------------------------------------------------------------- routes
 async function handleScanRequest(request, env, ctx) {
   let body;
@@ -482,6 +831,7 @@ async function handleScanRequest(request, env, ctx) {
   return jsonResp(202, {
     id, status: 'queued', type, target,
     quota: { limit: q.limit, used: q.used, remaining: Math.max(0, q.limit - q.used) },
+    report_url: reportUrl(env, target),
   });
 }
 
@@ -574,6 +924,11 @@ async function handleCallback(id, request, env, ctx) {
   }
   job.finished_at = Date.now() / 1000;
   await saveJob(env.SCAN_KV, job);
+  if (job.status === 'done' && job.result) {
+    // Refresh the shareable report snapshot. Best-effort: the job
+    // record stays the source of truth if the snapshot write fails.
+    try { await saveSnapshot(env.SCAN_KV, job); } catch (e) { /* ignore */ }
+  }
   if (job.sandbox_id) ctx.waitUntil(e2bKillSandbox(env, job.sandbox_id));
   return jsonResp(200, { ok: true });
 }
@@ -609,6 +964,17 @@ export default {
     if (request.method === 'POST' && path.startsWith('/scan-result-callback/')) {
       return handleCallback(path.slice('/scan-result-callback/'.length).replace(/\//g, ''), request, env, ctx);
     }
+    if (request.method === 'GET' && path.startsWith('/report/')) {
+      return handleReport(path.slice('/report/'.length), url, env);
+    }
     return jsonResp(404, { error: 'not_found' });
   },
+
+  /* Cron Trigger (weekly, wrangler.toml [triggers]): passive rescan
+   * of verified domains; see runWeeklyRescan. */
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(runWeeklyRescan(env));
+  },
 };
+
+export { scoreOf, gradeOf, diffSnapshots, runWeeklyRescan };

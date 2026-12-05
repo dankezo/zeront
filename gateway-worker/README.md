@@ -62,3 +62,6 @@ python3 test/run_sandbox_e2e.py   # needs the E2B wrapper (SSH to vm-ai-harness)
 
 Deployment is deliberately NOT done here - the exact remaining steps
 are in `../V02-WORKER-REPORT.md`.
+
+Public API documentation (endpoints, quotas, verification standard,
+error codes, report pages): `../docs/API.md`.
