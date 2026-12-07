@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  <a href="https://m8ven.ai/mcp/dankezo-zeront-zemenf?s=readme"><img alt="M8ven Score" src="https://m8ven.ai/badge/mcp/dankezo-zeront-zemenf?v=0aa0f9612782b7ee1a4069a3545d459e"></a>
+</p>
+
+<p align="center">
   <a href="https://secuscan.dannyphan.me/radar/"><b>Live radar</b></a> ·
   <a href="https://secuscan.dannyphan.me/radar/feed.json">feed.json</a> ·
   <a href="https://secuscan.dannyphan.me/radar/feed.xml">feed.xml (RSS)</a> ·
