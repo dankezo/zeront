@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Mon, 07 Dec 2026 09:53:07 +0000</lastBuildDate>
+ <lastBuildDate>Tue, 08 Dec 2026 11:53:46 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -25,6 +25,13 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-126187</guid>
    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
    <description>react-server-dom-webpack / parcel / turbopack on React 19.0.0 before fixes 19.0.9, 19.1.10, 19.2.9, 19.3.1 Fix: Upgrade the react-server-dom-* packages to the fixed release for your React branch. Confirmed affected sites in Vietnam (aggregate): 10.</description>
+  </item>
+  <item>
+   <title>CVE-2026-145693 - Microsoft Exchange Server: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-145693</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-145693</guid>
+   <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can ex</description>
   </item>
   <item>
    <title>CVE-2026-139934 - Microsoft Azure API Management (APIM): Microsoft Azure API Management Incorrect Authorization Vulnerability</title>
@@ -193,13 +200,6 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-134624</guid>
    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
    <description>N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are re</description>
-  </item>
-  <item>
-   <title>CVE-2026-129448 - Apache Roller: Apache Roller Deserialization of Untrusted Data Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-129448</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-129448</guid>
-   <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Lỗ hổng nằm ở Apache Roller (phần mềm làm trang blog/tin tức), tại cổng nhận dữ liệu XML-RPC. Kẻ xấu không cần đăng nhập, chỉ cần gửi dữ liệu giả mạo là chạy được lệnh tùy ý trên máy chủ. Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authent</description>
   </item>
   <item>
    <title>[Incident] Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems</title>
