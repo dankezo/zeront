@@ -6,6 +6,8 @@
 <title>Zeront - Radar lỗ hổng bảo mật | SecuScan</title>
 <meta name="description" content="Radar lỗ hổng bảo mật: lỗi mới đang bị khai thác trên thế giới (CISA KEV), các lỗi đang theo dõi tại Việt Nam kèm số liệu ảnh hưởng tổng hợp và cách vá. Cập nhật hằng ngày.">
 <link rel="canonical" href="https://secuscan.dannyphan.me/radar/">
+<link rel="alternate" hreflang="vi" href="https://secuscan.dannyphan.me/radar/">
+<link rel="alternate" hreflang="en" href="https://dankezo.github.io/zeront/en/">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0c1219">
 <meta name="author" content="SecuScan">
@@ -50,7 +52,7 @@ a:hover{text-decoration:underline}
 
 /* header */
 header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(7,18,13,.92);backdrop-filter:blur(8px);z-index:20}
-.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 0}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 22px}
 .brand{display:flex;align-items:center;gap:12px;color:var(--txt)}
 .brand:hover{text-decoration:none}
 .mark{width:38px;height:38px;border-radius:50%;border:2px solid var(--green);position:relative;flex:none}
@@ -62,8 +64,9 @@ header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba
 .hd nav a{color:var(--mut)}
 .hd nav a:hover{color:var(--txt)}
 .lang{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
-.lang button{background:transparent;border:0;color:var(--mut);font:inherit;font-size:.82rem;padding:5px 11px;cursor:pointer}
-.lang button.on{background:var(--green);color:#06281a;font-weight:700}
+.hd nav .lang a{display:block;background:transparent;border:0;color:var(--mut);font:inherit;font-size:.82rem;padding:6px 11px;cursor:pointer}
+.hd nav .lang a:focus-visible{outline:2px solid var(--txt);outline-offset:-3px}
+.hd nav .lang a[aria-current="page"]{background:var(--green);color:#06281a;font-weight:700}
 
 /* hero */
 .hero{display:grid;grid-template-columns:1.55fr auto;gap:34px;align-items:center;padding:38px 34px 30px;margin-top:26px;background:linear-gradient(180deg,rgba(47,191,113,.07),rgba(47,191,113,0) 72%);border:1px solid var(--line);border-radius:18px}
@@ -284,7 +287,7 @@ footer::before{content:'';position:absolute;top:0;bottom:0;left:calc(50% - 50vw)
 .ft{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 @media (max-width:900px){
-  .hero{grid-template-columns:1fr;padding:26px 18px 22px;margin-top:18px}
+  .hero{grid-template-columns:minmax(0,1fr);padding:26px 18px 22px;margin-top:18px}
   .radarbox{order:-1}.radar{width:232px;height:232px}
   .hero h1{font-size:2rem}
   .stats{grid-template-columns:1fr 1fr}
@@ -312,9 +315,11 @@ footer::before{content:'';position:absolute;top:0;bottom:0;left:calc(50% - 50vw)
   .svc{flex-direction:column;align-items:flex-start}
   .irow{grid-template-columns:1fr}
   .irow .isrc{text-align:left}
-  .hd nav a{display:none}
+  .hd nav > a{display:none}
+  .hd{padding:13px 16px;gap:8px}
   .hd nav{gap:0}
-  .brand small{white-space:nowrap}
+  .brand small{white-space:normal}
+  html[lang="en"] .radarbox{order:0}
 }
 </style>
 </head>
@@ -328,7 +333,7 @@ footer::before{content:'';position:absolute;top:0;bottom:0;left:calc(50% - 50vw)
       <a href="#incidents" data-vi="Sự cố lớn" data-en="Incidents">Sự cố lớn</a>
       <a href="#agents" class="hideS" data-vi="Cho agent" data-en="For agents">Cho agent</a>
       <a href="https://secuscan.dannyphan.me/" data-vi="SecuScan" data-en="SecuScan">SecuScan</a>
-      <span class="lang"><button id="lv" class="on">VI</button><button id="le">EN</button></span>
+      <span class="lang"><a href="./" lang="vi" hreflang="vi" aria-label="Ti&#7871;ng Vi&#7879;t" aria-current="page">VI</a><a href="en/" lang="en" hreflang="en" aria-label="English">EN</a></span>
     </nav>
   </div>
 </header>
@@ -336,10 +341,10 @@ footer::before{content:'';position:absolute;top:0;bottom:0;left:calc(50% - 50vw)
 <div class="wrap">
   <div class="hero">
     <div>
-      <h1 data-vi="Biết lỗ hổng <span class='hl'>trước khi</span> nó thành sự cố của bạn" data-en="Know the flaw <span class='hl'>before</span> it becomes your incident">Biết lỗ hổng <span class="hl">trước khi</span> nó thành sự cố của bạn</h1>
-      <p class="sub" data-vi="Zeront canh các lỗ hổng đang bị khai thác thật trên thế giới, đối chiếu dữ liệu quét tại Việt Nam: lỗi nào đang nóng, bao nhiêu trang dính, vá thế nào." data-en="Zeront watches vulnerabilities being exploited in the wild, cross-checked against scan data in Vietnam: which flaws are hot, how many sites are hit, and how to fix them.">Zeront canh các lỗ hổng đang bị khai thác thật trên thế giới, đối chiếu dữ liệu quét tại Việt Nam: lỗi nào đang nóng, bao nhiêu trang dính, vá thế nào.</p>
+      <h1 data-vi="Biết lỗ hổng <span class='hl'>trước khi</span> nó thành sự cố của bạn" data-en="Vulnerability radar for <span class='hl'>patch prioritization</span>">Biết lỗ hổng <span class="hl">trước khi</span> nó thành sự cố của bạn</h1>
+      <p class="sub" data-vi="Zeront canh các lỗ hổng đang bị khai thác thật trên thế giới, đối chiếu dữ liệu quét tại Việt Nam: lỗi nào đang nóng, bao nhiêu trang dính, vá thế nào." data-en="Follow CISA KEV updates and see what to patch. For selected vulnerabilities tracked by SecuScan in Vietnam, Zeront also reports aggregate impact without naming affected websites.">Zeront canh các lỗ hổng đang bị khai thác thật trên thế giới, đối chiếu dữ liệu quét tại Việt Nam: lỗi nào đang nóng, bao nhiêu trang dính, vá thế nào.</p>
       <div class="cta">
-        <a class="btn g" href="https://secuscan.dannyphan.me/#quickcheck" data-vi="Kiểm tra web của bạn - miễn phí" data-en="Check your website - free">Kiểm tra web của bạn - miễn phí</a>
+        <a class="btn g" href="https://secuscan.dannyphan.me/#quickcheck" data-en-href="#kev" data-vi="Kiểm tra web của bạn - miễn phí" data-en="Browse exploited vulnerabilities">Kiểm tra web của bạn - miễn phí</a>
         <a class="btn o" href="#tracked" data-vi="Xem lỗi đang theo dõi tại Việt Nam ↓" data-en="See flaws tracked in Vietnam ↓">Xem lỗi đang theo dõi tại Việt Nam ↓</a>
       </div>
       <div class="upd" id="upd"></div>
@@ -480,8 +485,8 @@ footer::before{content:'';position:absolute;top:0;bottom:0;left:calc(50% - 50vw)
 <script src="data.js"></script>
 <script>
 var D = window.ZERONT_DATA || {stats:{},featured:[],kev_recent:[]};
-var lang = 'vi';
-var fmt = function(n){ return (n===null||n===undefined) ? '-' : Number(n).toLocaleString('vi-VN'); };
+var lang = document.documentElement.lang === 'en' ? 'en' : 'vi';
+var fmt = function(n){ return (n===null||n===undefined) ? '-' : Number(n).toLocaleString(lang === 'en' ? 'en-US' : 'vi-VN'); };
 var T = {
   vi:{upd:'Cập nhật lúc', tracked:'trang tại Việt Nam đã xác minh bị ảnh hưởng', fix:'Cách vá:', stats:[
     ['sites_tracked_vn','Trang web đang được SecuScan theo dõi tại Việt Nam',''],
@@ -494,7 +499,7 @@ var T = {
     ['kev_total','Vulnerabilities exploited in the wild, worldwide (KEV catalog)',''],
     ['kev_new_this_week','New KEV additions in the last 7 days',''],
     ['warnings_sent','Warnings delivered to affected site owners','']],
-    due:'CISA due date', rw:'Ransomware', rwTip:'Malware that encrypts a victim\u2019s data for ransom - this flaw has been used in real ransomware campaigns.', empty:'No entries match this filter.', ph:'Search by CVE id, vendor, product...', since:'Tracked since', check:'Check your website', why:'Why it is listed: CISA has confirmed this flaw is exploited in the wild - not a theoretical issue.', src:'Full CVE record', cnt:'{n} newest flaws in CISA\u2019s {t}-entry catalog', dueT:'CISA due', urgNow:'Patch now', urgWeek:'Patch this week', urgDays:'{n} days left', listedAgo:'Listed {r}', detailTxt:'Details', novn:'No Vietnam scan data for this flaw yet - Zeront only publishes figures it has actually scanned and verified.', srcDesc:'Original CISA description (English)', denom:'of {t} scanned sites ({p}%)', yoursite:'Is your site affected? Free check', sevCrit:'Critical', legT:'affected sites in Vietnam', legK:'newly listed in KEV', affLab:'Affected:', epssTop:'Top {x}% most exploitable worldwide', epssDet:'Chance of exploitation in the next 30 days (EPSS, FIRST): {p}% - higher than {pct}% of all known flaws.', wProb:'global chance of exploitation in the next 30 days', wTop:'higher than {pct}% of all known flaws', scVmatch:'In the tracked affected version range', scVsignal:'Signs of an affected technology - version check needed', scVpatched:'Already on a patched version', scVclear:'Outside the affected version range', scNeed:'Enter at least one fingerprint (server banner, generator tag, or the Next.js signal) and run the check.', scNone:'No signs of the tracked flaws found', scCount:'Checked {n} radar items (including rules auto-derived from NVD data) against the fingerprints you entered.', scFix:'Fix'}
+    due:'CISA due date', rw:'Ransomware', rwTip:'Malware that encrypts a victim\u2019s data for ransom - this flaw has been used in real ransomware campaigns.', empty:'No entries match this filter.', ph:'Search by CVE ID, vendor, or product...', since:'Tracked since', check:'Check your website', why:'Why it is listed: CISA has confirmed this flaw is exploited in the wild - not a theoretical issue.', src:'Full CVE record', cnt:'{n} newest flaws in CISA\u2019s {t}-entry catalog', dueT:'CISA due', urgNow:'Patch now', urgWeek:'Patch this week', urgDays:'{n} days left', listedAgo:'Listed {r}', detailTxt:'Details', novn:'No Vietnam scan data for this flaw yet - Zeront only publishes figures it has actually scanned and verified.', srcDesc:'Original CISA description (English)', denom:'of {t} scanned sites ({p}%)', yoursite:'Is your site affected? Free check', sevCrit:'Critical', legT:'affected sites in Vietnam', legK:'newly listed in KEV', affLab:'Affected:', epssTop:'Top {x}% most exploitable worldwide', epssDet:'Chance of exploitation in the next 30 days (EPSS, FIRST): {p}% - higher than {pct}% of all known flaws.', wProb:'global chance of exploitation in the next 30 days', wTop:'higher than {pct}% of all known flaws', scVmatch:'In the tracked affected version range', scVsignal:'Signs of an affected technology - version check needed', scVpatched:'Already on a patched version', scVclear:'Outside the affected version range', scNeed:'Enter at least one fingerprint (server banner, generator tag, or the Next.js signal) and run the check.', scNone:'No signs of the tracked flaws found', scCount:'Checked {n} radar items (including rules auto-derived from NVD data) against the fingerprints you entered.', scFix:'Fix'}
 };
 function renderStats(){
   document.getElementById('stats').innerHTML = T[lang].stats.map(function(s){
@@ -746,7 +751,7 @@ document.getElementById('rows').addEventListener('click', function(e){
 });
 function renderUpd(){
   var d = new Date(D.generated_at);
-  var g = isNaN(d) ? (D.generated_at || '') : d.toLocaleString(lang==='vi' ? 'vi-VN' : 'en-GB', { timeZone: 'Asia/Bangkok', hour: '2-digit', minute: '2-digit', day: '2-digit', month: '2-digit', year: 'numeric' });
+  var g = isNaN(d) ? (D.generated_at || '') : d.toLocaleString(lang==='vi' ? 'vi-VN' : 'en-GB', { timeZone: 'Asia/Bangkok', hour: '2-digit', minute: '2-digit', day: '2-digit', month: lang === 'en' ? 'short' : '2-digit', year: 'numeric' });
   document.getElementById('upd').textContent = T[lang].upd + ' ' + g + ' (' + (lang==='vi' ? 'giờ Việt Nam' : 'Vietnam time') + ') · CISA KEV + SecuScan';
   document.getElementById('q').placeholder = T[lang].ph;
 }
@@ -814,21 +819,6 @@ document.querySelectorAll('.chip').forEach(function(c){
   });
 });
 document.getElementById('q').addEventListener('input', function(e){ query=e.target.value.toLowerCase(); renderRows(); });
-function setLang(l){
-  lang=l;
-  document.getElementById('lv').classList.toggle('on', l==='vi');
-  document.getElementById('le').classList.toggle('on', l==='en');
-  document.querySelectorAll('[data-vi]').forEach(function(el){
-    el.innerHTML = l==='vi' ? el.dataset.vi : el.dataset.en;
-  });
-  document.querySelectorAll('[data-tip-vi]').forEach(function(el){
-    el.setAttribute('data-tip', l==='vi' ? el.getAttribute('data-tip-vi') : el.getAttribute('data-tip-en'));
-  });
-  document.documentElement.lang = l;
-  renderAll();
-}
-document.getElementById('lv').addEventListener('click', function(){ setLang('vi'); });
-document.getElementById('le').addEventListener('click', function(){ setLang('en'); });
 function setKevTab(mode){
   var watch = mode === 'watch';
   document.getElementById('kevView').hidden = watch;
@@ -840,7 +830,7 @@ function setKevTab(mode){
 }
 document.getElementById('tabKev').addEventListener('click', function(){ setKevTab('kev'); });
 document.getElementById('tabWatch').addEventListener('click', function(){ setKevTab('watch'); });
-document.querySelectorAll('[data-tip-vi]').forEach(function(el){ el.setAttribute('data-tip', el.getAttribute('data-tip-vi')); });
+document.querySelectorAll('[data-tip-vi]').forEach(function(el){ el.setAttribute('data-tip', el.getAttribute('data-tip-' + lang)); });
 renderAll();
 </script>
 </body>

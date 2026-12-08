@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://secuscan.dannyphan.me/radar/"><b>Live radar</b></a> ·
+  <a href="https://dankezo.github.io/zeront/en/"><b>English radar</b></a> · <a href="https://secuscan.dannyphan.me/radar/">Vietnamese radar</a> ·
   <a href="https://secuscan.dannyphan.me/radar/feed.json">feed.json</a> ·
   <a href="https://secuscan.dannyphan.me/radar/feed.xml">feed.xml (RSS)</a> ·
   <a href="https://secuscan.dannyphan.me/">SecuScan</a>
@@ -90,6 +90,19 @@ No AI tokens are spent per reader or per scan: matching is deterministic code ov
 python3 tools/build_feed.py   # regenerates feed.json, feed.xml, data.js
 python3 -m http.server        # open http://localhost:8000
 ```
+
+### Radar languages
+
+The Vietnamese radar remains at https://secuscan.dannyphan.me/radar/. GitHub Pages serves the English entry point at https://dankezo.github.io/zeront/en/ and the Vietnamese mirror at its existing project root; the JSON and RSS feeds are unchanged. GitHub Pages publishes from `main`; the custom-domain radar is hosted separately. When updating the custom-domain template, keep its canonical Vietnamese URL and add reciprocal `hreflang` links (VI: the custom-domain radar; EN: the English Pages URL). Do not use `/radar/en/` on the custom domain without configuring and verifying that route first.
+
+Edit bilingual copy and shared behavior in `index.html`, then regenerate and check the English output:
+
+```sh
+python tools/build_english_page.py
+python tools/build_english_page.py --check
+```
+
+To regenerate only the English social card, install Pillow locally, then run `python tools/make_assets.py --english-only`.
 
 ## Part of SecuScan
 

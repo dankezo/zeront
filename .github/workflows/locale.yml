@@ -1,0 +1,22 @@
+name: Check localized radar
+
+on:
+  pull_request:
+    paths:
+      - index.html
+      - en/**
+      - tools/build_english_page.py
+      - .github/workflows/locale.yml
+
+permissions:
+  contents: read
+
+jobs:
+  locale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tools/build_english_page.py --check
