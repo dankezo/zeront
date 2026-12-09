@@ -1,6 +1,6 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-08T11:53:46Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Updated: 2026-12-09T12:52:05Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
 Websites tracked in Vietnam: 61169. KEV catalog total: 1815. New KEV this week: 5. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
@@ -21,16 +21,16 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1815. New KEV this week: 
 
 | CVE | Flaw | Impact | CISA due | EPSS |
 |---|---|---|---|---|
-| [CVE-2026-145693](https://www.cve.org/CVERecord?id=CVE-2026-145693) | Microsoft Exchange Server - Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability | Cross-site scripting | 2026-12-10 | - |
-| [CVE-2026-139934](https://www.cve.org/CVERecord?id=CVE-2026-139934) | Microsoft Azure API Management (APIM) - Microsoft Azure API Management Incorrect Authorization Vulnerability | Actively exploited | 2026-12-07 | 3% |
-| [CVE-2026-80325](https://www.cve.org/CVERecord?id=CVE-2026-80325) | Ping Identity PingIDM - Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability | Actively exploited | 2026-12-07 | 3% |
+| [CVE-2026-145693](https://www.cve.org/CVERecord?id=CVE-2026-145693) | Microsoft Exchange Server - Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability | Cross-site scripting | 2026-12-10 | 3% |
+| [CVE-2026-139934](https://www.cve.org/CVERecord?id=CVE-2026-139934) | Microsoft Azure API Management (APIM) - Microsoft Azure API Management Incorrect Authorization Vulnerability | Actively exploited | 2026-12-07 | 4% |
+| [CVE-2026-80325](https://www.cve.org/CVERecord?id=CVE-2026-80325) | Ping Identity PingIDM - Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability | Actively exploited | 2026-12-07 | 32% |
 | [CVE-2026-80326](https://www.cve.org/CVERecord?id=CVE-2026-80326) | Ping Identity PingIDM - Ping Identity PingIDM Improper Preservation of Permissions Vulnerability | Actively exploited | 2026-12-07 | 3% |
 | [CVE-2026-87887](https://www.cve.org/CVERecord?id=CVE-2026-87887) | Acronis Acronis Backup - Acronis Acronis Backup Incorrect Authorization Vulnerability | Information disclosure | 2026-12-17 | 2% |
 | [CVE-2026-125160](https://www.cve.org/CVERecord?id=CVE-2026-125160) | TYPO3 TYPO3 CMS - TYPO3 CMS Information Disclosure Vulnerability | Cross-site scripting | 2026-12-14 | 1% |
 | [CVE-2026-61500](https://www.cve.org/CVERecord?id=CVE-2026-61500) | Rejetto HTTP File Server (HFS) - Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability | Remote code execution | 2026-12-03 | 55% |
 | [CVE-2026-120705](https://www.cve.org/CVERecord?id=CVE-2026-120705) | OSGeo GeoServer - OSGeo GeoServer XML Injection Vulnerability | Remote code execution | 2026-11-30 | 40% |
 | [CVE-2026-129243](https://www.cve.org/CVERecord?id=CVE-2026-129243) | OSGeo GeoServer - OSGeo GeoServer Incorrect Authorization Vulnerability | Remote code execution | 2026-11-30 | 39% |
-| [CVE-2026-136716](https://www.cve.org/CVERecord?id=CVE-2026-136716) | Drupal Core - Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability | Actively exploited | 2026-11-30 | 6% |
+| [CVE-2026-136716](https://www.cve.org/CVERecord?id=CVE-2026-136716) | Drupal Core - Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability | Actively exploited | 2026-11-30 | 55% |
 | [CVE-2026-103406](https://www.cve.org/CVERecord?id=CVE-2026-103406) | Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router - Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability | Remote code execution | 2026-11-28 | 2% |
 | [CVE-2026-133469](https://www.cve.org/CVERecord?id=CVE-2026-133469) | Vates Xen Orchestra - Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability | Actively exploited | 2026-11-28 | 33% |
 | [CVE-2025-41450](https://www.cve.org/CVERecord?id=CVE-2025-41450) | Danfoss AK-SM 800A Series - Danfoss AK-SM 800A Series Improper Authentication Vulnerability | Authentication bypass | 2026-12-09 | 5% |

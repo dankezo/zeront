@@ -1,9 +1,9 @@
 {
  "schema": "zeront-coverage-proposal/1",
- "generated_at": "2026-12-08T11:53:46Z",
+ "generated_at": "2026-12-09T12:52:05Z",
  "generator": "tools/gen_coverage.py (NVD CPE -> feed match rules)",
  "scope": "all",
- "examined": 1817,
+ "examined": 1818,
  "rules_generated": 25,
  "rules": [
   {
@@ -44439,6 +44439,29 @@
    },
    "reason": "no-banner-product",
    "reason_detail": "CPE products present but none are banner/generator visible: microsoft:azure_api_management"
+  },
+  {
+   "cve": "CVE-2026-145693",
+   "kev": {
+    "vendor": "Microsoft",
+    "product": "Exchange Server",
+    "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+    "added": "2026-12-07"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "microsoft:exchange_server",
+     "microsoft:exchange_server_subscription_edition"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
+    "cpe_products_seen_all_parts": [
+     "a:microsoft:exchange_server",
+     "a:microsoft:exchange_server_subscription_edition"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: microsoft:exchange_server, microsoft:exchange_server_subscription_edition"
   },
   {
    "cve": "CVE-2026-15409",
