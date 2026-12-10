@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Wed, 09 Dec 2026 12:52:05 +0000</lastBuildDate>
+ <lastBuildDate>Thu, 10 Dec 2026 15:26:04 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -25,6 +25,69 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-126187</guid>
    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
    <description>react-server-dom-webpack / parcel / turbopack on React 19.0.0 before fixes 19.0.9, 19.1.10, 19.2.9, 19.3.1 Fix: Upgrade the react-server-dom-* packages to the fixed release for your React branch. Confirmed affected sites in Vietnam (aggregate): 10.</description>
+  </item>
+  <item>
+   <title>CVE-2026-136858 - JetBrains TeamCity: JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-136858</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-136858</guid>
+   <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+   <description>JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Suc</description>
+  </item>
+  <item>
+   <title>CVE-2026-147577 - Fortinet FortiAnalyzer and FortiManager: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-147577</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-147577</guid>
+   <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.</description>
+  </item>
+  <item>
+   <title>CVE-2026-0342 - Palo Alto Networks PAN-OS: Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-0342</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-0342</guid>
+   <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthor</description>
+  </item>
+  <item>
+   <title>CVE-2026-23871 - Meta Platforms WhatsApp: Meta Platforms WhatsApp Improper Input Validation Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-23871</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-23871</guid>
+   <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad</description>
+  </item>
+  <item>
+   <title>CVE-2026-52910 - Linux Kernel: Linux Kernel BPF Reuseport Race Condition Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-52910</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-52910</guid>
+   <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corrupt</description>
+  </item>
+  <item>
+   <title>CVE-2026-142748 - Microsoft .NET Framework: Microsoft .NET Framework Code Injection Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-142748</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-142748</guid>
+   <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affecte</description>
+  </item>
+  <item>
+   <title>CVE-2026-145717 - F5 BIG-IP APM: F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-145717</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-145717</guid>
+   <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+   <description>F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated</description>
+  </item>
+  <item>
+   <title>CVE-2026-144435 - F5 AI Guardrails and Red Team: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-144435</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-144435</guid>
+   <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+   <description>F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrativ</description>
+  </item>
+  <item>
+   <title>CVE-2026-131530 - Cisco Secure Email Gateway: Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-131530</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-131530</guid>
+   <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can</description>
   </item>
   <item>
    <title>CVE-2026-145693 - Microsoft Exchange Server: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability</title>
@@ -137,69 +200,6 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-133324</guid>
    <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
    <description>Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.</description>
-  </item>
-  <item>
-   <title>CVE-2026-133275 - Mitel MiCollab: Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-133275</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-133275</guid>
-   <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to uploa</description>
-  </item>
-  <item>
-   <title>CVE-2026-133311 - Mitel MiCollab: Mitel MiCollab Weak Authentication Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-133311</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-133311</guid>
-   <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to access sensitive information using a specific system-generated random ident</description>
-  </item>
-  <item>
-   <title>CVE-2026-133303 - Mitel MiCollab: Mitel MiCollab XML Injection Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-133303</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-133303</guid>
-   <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.</description>
-  </item>
-  <item>
-   <title>CVE-2026-133323 - Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-133323</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-133323</guid>
-   <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to exec</description>
-  </item>
-  <item>
-   <title>CVE-2026-132224 - Optimizely Web Experimentation: Optimizely Web Experimentation External Control of Critical State Data Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-132224</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-132224</guid>
-   <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploi</description>
-  </item>
-  <item>
-   <title>CVE-2026-131914 - Idunno AntiCsrf: Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-131914</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-131914</guid>
-   <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-servi</description>
-  </item>
-  <item>
-   <title>CVE-2026-132165 - Drupal Core: Drupal Core Remote Code Execution Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-132165</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-132165</guid>
-   <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install</description>
-  </item>
-  <item>
-   <title>CVE-2026-133968 - Project MONAI MONAI Label: Project MONAI MONAI Label Path Traversal Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-133968</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-133968</guid>
-   <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution.</description>
-  </item>
-  <item>
-   <title>CVE-2026-134624 - N-able MailAssure: N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-134624</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-134624</guid>
-   <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-   <description>N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are re</description>
   </item>
   <item>
    <title>[Incident] Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems</title>
