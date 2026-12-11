@@ -83,7 +83,7 @@ async function main() {
           box.innerHTML = hits.map(function (e) {
             return '<div class="verdict ' + e.verdict + '"><div class="t">' + VERDICT_TEXT[e.verdict] + '</div>'
               + '<div class="e">' + esc((e.item.cves || [e.item.id]).join(', ')) + ' · ' + esc(e.evidence) + '</div>'
-              + '<div class="n">' + esc(e.item.match.note_vi) + ' <a href="https://secuscan.dannyphan.me/radar/" target="_blank" rel="noopener">Cách vá</a></div></div>';
+              + '<div class="n">' + esc(e.item.match.note_vi) + ' <a href="https://zeront.dannyphan.me/" target="_blank" rel="noopener">Cách vá</a></div></div>';
           }).join('');
         } else {
           box.innerHTML = '<div class="verdict ok"><div class="t">Chưa thấy dấu hiệu dính các lỗi đang theo dõi</div>'

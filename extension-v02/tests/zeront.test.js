@@ -263,3 +263,13 @@ test('verify panel tolerates incomplete gateway payload', () => {
   assert.doesNotThrow(() => s.zVerifyHtml('example.vn', { dns: { name: 'x', value: 'y' } }));
   assert.doesNotThrow(() => s.zVerifyHtml('example.vn', null));
 });
+
+test('canonical feed mirror is tried first and covered by host_permissions', () => {
+  const m = loadMatch();
+  assert.equal(m.ZERONT_FEEDS[0], 'https://zeront.dannyphan.me/feed.json');
+  const manifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'manifest.json'), 'utf8'));
+  for (const feed of m.ZERONT_FEEDS) {
+    const origin = new URL(feed).origin + '/*';
+    assert.ok(manifest.host_permissions.includes(origin), 'host permission covers ' + origin);
+  }
+});

@@ -1,6 +1,7 @@
 /* Zeront shared matching logic: deterministic, no AI, no network.
    Used by the popup (page context) and the background service worker. */
 var ZERONT_FEEDS = [
+  'https://zeront.dannyphan.me/feed.json',
   'https://secuscan.dannyphan.me/radar/feed.json',
   'https://dankezo.github.io/zeront/feed.json'
 ];

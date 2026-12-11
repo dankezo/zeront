@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bảng giá Zeront - Radar lỗ hổng bảo mật | SecuScan</title>
+<meta name="description" content="Gói Zeront từ 49.000đ/tháng: radar lỗ hổng đang bị khai thác, quét sâu deep scan và Tier R cho website của bạn. Rẻ hơn rõ rệt so với Wordfence, Sucuri, Detectify, Intruder.">
+<meta name="theme-color" content="#07120d">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07120d;--panel:#0d1d15;--panel2:#12261b;--line:#1f3a2b;--txt:#e8f0ea;--mut:#9db4a6;--dim:#7d9b88;--green:#2fbf71;--amber:#f5a623;--mono:ui-monospace,'SF Mono',Consolas,monospace}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background-color:var(--bg);background-image:radial-gradient(rgba(120,220,160,.06) 1px,transparent 1.3px);background-size:26px 26px;color:var(--txt);font-family:'Be Vietnam Pro',system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+header{border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 0}
+.brand{display:flex;align-items:center;gap:12px;color:var(--txt);font-weight:800;letter-spacing:.14em}
+.brand:hover{text-decoration:none}
+nav{display:flex;gap:20px;font-size:.92rem}
+nav a{color:var(--mut)}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;padding:52px 0 34px}
+.kicker{font-family:var(--mono);font-size:.78rem;letter-spacing:.18em;color:var(--green);text-transform:uppercase}
+h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.12;font-weight:800;margin:12px 0}
+h1 .g{color:var(--green)}
+.lede{color:var(--mut);font-size:1.05rem;max-width:34rem}
+.hero-side{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+.hero-side h2{font-size:.95rem;margin-bottom:10px}
+.hero-side table{width:100%;border-collapse:collapse;font-size:.9rem}
+.hero-side td{padding:7px 0;border-top:1px solid var(--line);color:var(--mut)}
+.hero-side td:last-child{text-align:right;color:var(--txt);font-family:var(--mono);white-space:nowrap}
+.hero-side .note{font-size:.8rem;color:var(--dim);margin-top:10px}
+.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin:18px 0 20px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.seg button{background:transparent;border:0;color:var(--mut);font:inherit;font-size:.9rem;padding:8px 16px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--green);color:#04150b;font-weight:700}
+.save{color:var(--green);font-size:.85rem;font-family:var(--mono)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column}
+.card.hot{border-color:var(--green);background:var(--panel2)}
+.tag{align-self:flex-start;font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--green);border:1px solid var(--line);border-radius:999px;padding:3px 10px;margin-bottom:14px}
+.card.hot .tag{background:var(--green);color:#04150b;font-weight:700}
+.card h3{font-size:1.15rem}
+.who{color:var(--mut);font-size:.9rem;min-height:2.8em;margin:6px 0 14px}
+.price{font-size:1.9rem;font-weight:800;line-height:1.1}
+.price small{font-size:.85rem;color:var(--mut);font-weight:500}
+.bill{color:var(--dim);font-size:.82rem;min-height:1.4em;margin:4px 0 16px}
+.card ul{list-style:none;font-size:.92rem;color:var(--mut);display:grid;gap:9px;margin-bottom:20px}
+.card li{padding-left:20px;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:.52em;width:8px;height:8px;border-radius:50%;border:2px solid var(--green)}
+.card li b{color:var(--txt);font-weight:600}
+.card li.soon{color:var(--dim)}
+.cta{margin-top:auto;display:block;text-align:center;border:1px solid var(--green);color:var(--green);border-radius:9px;padding:11px;font-weight:700}
+.cta:hover{text-decoration:none;background:rgba(47,191,113,.1)}
+.card.hot .cta{background:var(--green);color:#04150b}
+section{padding:44px 0}
+h2.sec{font-size:1.5rem;margin-bottom:8px}
+.sub{color:var(--mut);max-width:46rem;margin-bottom:20px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table.cmp{width:100%;border-collapse:collapse;font-size:.93rem;min-width:640px}
+.cmp th,.cmp td{padding:12px 16px;text-align:left;border-top:1px solid var(--line)}
+.cmp thead th{border-top:0;color:var(--mut);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
+.cmp td:last-child,.cmp th:last-child{text-align:right;font-family:var(--mono);white-space:nowrap}
+.cmp tr.me td{background:rgba(47,191,113,.08);font-weight:600}
+.src{font-size:.8rem;color:var(--dim);margin-top:10px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+.box h3{margin-bottom:8px;font-size:1rem}
+.box p,.box li{color:var(--mut);font-size:.93rem}
+.box ul{padding-left:18px;display:grid;gap:6px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--dim);font-size:.88rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}.hero{grid-template-columns:1fr}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.cols{grid-template-columns:1fr}nav{display:none}.hero{padding-top:34px}}
+</style>
+</head>
+<body>
+<header><div class="wrap hd">
+<a class="brand" href="./" aria-label="Zeront">
+<svg width="38" height="38" viewBox="0 0 48 48" role="img" aria-label="Zeront radar, chữ Z ngược">
+<circle cx="24" cy="24" r="21" fill="none" stroke="#2fbf71" stroke-width="2.5"/>
+<circle cx="24" cy="24" r="13.5" fill="none" stroke="#2fbf71" stroke-width="1" opacity=".45"/>
+<path d="M24 24 L39 9 A21 21 0 0 1 45 24 Z" fill="#2fbf71" opacity=".22"/>
+<path d="M33 15 H15 L33 33 H15" fill="none" stroke="#2fbf71" stroke-width="3.4" stroke-linecap="square"/>
+<circle cx="24" cy="24" r="2.4" fill="#2fbf71"/>
+</svg>ZERONT</a>
+<nav><a href="./">Radar</a><a href="extension.html">Extension</a><a href="privacy.html">Quyền riêng tư</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="hero">
+<div>
+<p class="kicker">Bảng giá - trả theo tháng, hủy bất cứ lúc nào</p>
+<h1>Quét sâu như công cụ quốc tế.<br><span class="g">Giá một ly cà phê mỗi tháng.</span></h1>
+<p class="lede">Radar lỗ hổng đang bị khai thác thật (CISA KEV + EPSS), đối chiếu với website của bạn mỗi ngày, kèm deep scan và Tier R khi cần kiểm chứng. Gói trả phí sắp mở bán - đăng ký sớm để giữ giá ra mắt.</p>
+</div>
+<aside class="hero-side" aria-label="So sánh nhanh giá thị trường">
+<h2>Thị trường đang thu bao nhiêu?</h2>
+<table>
+<tr><td>Wordfence Premium</td><td>$199/năm/site</td></tr>
+<tr><td>Sucuri Basic Platform</td><td>$229/năm/site</td></tr>
+<tr><td>Detectify App Scanning</td><td>từ €90/tháng/domain</td></tr>
+<tr><td>Intruder</td><td>từ $239/tháng</td></tr>
+<tr><td><b style="color:var(--green)">Zeront Pro</b></td><td><b style="color:var(--green)">49.000đ/tháng</b></td></tr>
+</table>
+<p class="note">Giá công khai của hãng, kiểm tra tháng 12/2026. Zeront không thay thế WAF hay dịch vụ dọn mã độc - Zeront là radar cảnh báo sớm + quét kiểm chứng.</p>
+</aside>
+</div>
+
+<div class="controls">
+<div class="seg" role="group" aria-label="Khu vực giá">
+<button id="reg-vn" aria-pressed="true">Việt Nam (VNĐ)</button>
+<button id="reg-intl" aria-pressed="false">Quốc tế (USD)</button>
+</div>
+<div style="display:flex;gap:12px;align-items:center">
+<span class="save" id="save-note">Trả năm: tặng 2 tháng</span>
+<div class="seg" role="group" aria-label="Kỳ thanh toán">
+<button id="per-m" aria-pressed="true">Theo tháng</button>
+<button id="per-y" aria-pressed="false">Theo năm</button>
+</div>
+</div>
+</div>
+
+<div class="grid" id="plans"></div>
+
+<section>
+<h2 class="sec">So sánh thẳng với thị trường</h2>
+<p class="sub">Cùng một nhu cầu "biết website của mình có đang dính lỗi bị khai thác hay không", các công cụ quốc tế thu theo site/domain và đắt hơn Zeront nhiều lần. Khác biệt phạm vi được ghi rõ để bạn không mua nhầm kỳ vọng.</p>
+<div class="tbl"><table class="cmp">
+<thead><tr><th>Công cụ</th><th>Phạm vi</th><th>Giá khởi điểm</th></tr></thead>
+<tbody>
+<tr><td>Wordfence Premium</td><td>Tường lửa + quét mã độc trong WordPress, theo site</td><td>$199/năm/site</td></tr>
+<tr><td>Sucuri Basic Platform</td><td>WAF đám mây + dọn mã độc không giới hạn, 1 site</td><td>$229/năm</td></tr>
+<tr><td>Detectify</td><td>Quét ứng dụng web + bề mặt tấn công, theo domain</td><td>từ €90/tháng/domain</td></tr>
+<tr><td>Intruder</td><td>Quét hạ tầng + web + cloud cho đội kỹ thuật</td><td>từ $239/tháng</td></tr>
+<tr><td>Cloudzone VM Security Monitoring (VN)</td><td>Giám sát lỗ hổng VPS của Cloudzone, theo VPS</td><td>50.000đ/tháng/VPS</td></tr>
+<tr class="me"><td>Zeront Pro</td><td>Radar KEV hằng ngày + deep scan/Tier R, tới 10 domain</td><td>49.000đ/tháng</td></tr>
+</tbody></table></div>
+<p class="src">Nguồn giá: trang giá của hãng qua các bản tổng hợp kiểm tra tháng 12/2026 (Wordfence tăng Premium lên $199 từ 03/12/2026; Sucuri Basic $229/năm; Detectify App Scanning từ €90/tháng/domain; Intruder Cloud từ $239/tháng; Cloudzone 50.000đ/VPS/tháng chưa VAT). Giá có thể thay đổi, kiểm tra lại trước khi mua.</p>
+</section>
+
+<section style="padding-top:0">
+<div class="cols">
+<div class="box">
+<h3>Trần lượt quét để làm gì?</h3>
+<ul>
+<li>Deep scan và Tier R chạy sandbox riêng cho mỗi lượt, trần tháng giúp giá rẻ bền vững và chống lạm dụng quét site không thuộc sở hữu.</li>
+<li>Quét sâu vẫn cần xác minh sở hữu domain (DNS TXT hoặc file well-known) ở mọi gói, kể cả Free.</li>
+<li>Vượt trần thì chờ kỳ sau hoặc nâng gói - không tự trừ tiền phát sinh.</li>
+</ul>
+</div>
+<div class="box">
+<h3>Thanh toán và trạng thái mở bán</h3>
+<p>Gói trả phí đang ở giai đoạn đăng ký sớm, chưa thu tiền. Khi mở bán: khách Việt Nam chuyển khoản ngân hàng hoặc PayPal; khách quốc tế thanh toán thẻ qua cổng merchant-of-record (Paddle/Polar - hỗ trợ người bán tại Việt Nam). Bấm "Đăng ký sớm" để giữ giá ra mắt, chúng tôi chỉ liên hệ khi cổng thanh toán sẵn sàng.</p>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap" style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;width:100%">
+<span>Zeront by SecuScan - radar lỗ hổng, không phải WAF, không hứa chặn tấn công.</span>
+<span><a href="./">Radar</a> · <a href="extension.html">Extension</a> · <a href="privacy.html">Quyền riêng tư</a></span>
+</div></footer>
+
+<script>
+var PLANS=[
+{name:"Free",tag:"Bắt đầu",who:"Chủ 1 website muốn biết mình có dính lỗi đang bị khai thác không.",
+ vn:[0,0],usd:[0,0],
+ feats:["<b>3 domain</b> theo dõi trên radar","Radar KEV + EPSS cập nhật hằng ngày","Passive scan <b>20 lượt/ngày</b>","Deep scan + Tier R: <b>10 + 10 lượt / 7 ngày</b>","Cảnh báo trong extension mỗi ngày"]},
+{name:"Pro",tag:"Phổ biến nhất",hot:true,who:"Chủ website, shop, blog cần quét sâu định kỳ với giá rẻ nhất thị trường.",
+ vn:[49000,490000],usd:[3.9,39],
+ feats:["<b>10 domain</b> theo dõi trên radar","Deep scan <b>60 lượt/tháng</b>","Tier R recon <b>60 lượt/tháng</b>","Passive scan <b>200 lượt/tháng</b>","Cảnh báo ưu tiên khi lỗi khớp stack của bạn","Lịch sử quét 90 ngày (sắp có)"]},
+{name:"Team",tag:"Đội nhỏ",who:"Startup, agency nhỏ quản lý nhiều website khách hàng.",
+ vn:[199000,1990000],usd:[9.9,99],
+ feats:["<b>50 domain</b> theo dõi trên radar","Deep scan <b>200 lượt/tháng</b>","Tier R recon <b>200 lượt/tháng</b>","Passive scan <b>1.000 lượt/tháng</b>","Cảnh báo ưu tiên + báo cáo chia sẻ được (sắp có)","Lịch sử quét 12 tháng (sắp có)"]},
+{name:"Agency",tag:"Nhiều site",who:"Agency, hosting, đơn vị chăm sóc website cho nhiều khách.",
+ vn:[499000,4990000],usd:[24.9,249],
+ feats:["<b>200 domain</b> theo dõi trên radar","Deep scan <b>600 lượt/tháng</b>","Tier R recon <b>600 lượt/tháng</b>","Passive scan <b>5.000 lượt/tháng</b>","Báo cáo theo từng khách (sắp có)","Hỗ trợ ưu tiên qua email"]}
+];
+var region="vn",period=0;
+function fmt(p){
+ var v=(region==="vn"?p.vn:p.usd)[period];
+ if(v===0)return region==="vn"?"0đ":"$0";
+ return region==="vn"?v.toLocaleString("vi-VN")+"đ":"$"+v;
+}
+function render(){
+ var el=document.getElementById("plans");el.innerHTML="";
+ PLANS.forEach(function(p){
+  var card=document.createElement("article");
+  card.className="card"+(p.hot?" hot":"");
+  var per=p.vn[0]===0?"mãi mãi":(period===0?"/tháng":"/năm");
+  var bill=p.vn[0]===0?"Không cần thẻ":(period===0?"Thanh toán hằng tháng, hủy bất cứ lúc nào":"Tương đương "+(region==="vn"?Math.round(p.vn[1]/12).toLocaleString("vi-VN")+"đ":"$"+(p.usd[1]/12).toFixed(2))+"/tháng, tặng 2 tháng");
+  var lis=p.feats.map(function(f){return '<li'+(f.indexOf("sắp có")>-1?' class="soon"':"")+">"+f+"</li>"}).join("");
+  var cta=p.vn[0]===0?'<a class="cta" href="extension.html">Dùng miễn phí</a>'
+   :'<a class="cta" href="mailto:dannyphan190@gmail.com?subject='+encodeURIComponent("Đăng ký sớm Zeront "+p.name)+'">Đăng ký sớm - giữ giá</a>';
+  card.innerHTML='<span class="tag">'+p.tag+'</span><h3>'+p.name+'</h3><p class="who">'+p.who+'</p>'
+   +'<p class="price">'+fmt(p)+' <small>'+per+'</small></p><p class="bill">'+bill+'</p><ul>'+lis+"</ul>"+cta;
+  el.appendChild(card);
+ });
+}
+function seg(id,on){document.getElementById(id).setAttribute("aria-pressed",on?"true":"false")}
+document.getElementById("reg-vn").onclick=function(){region="vn";seg("reg-vn",1);seg("reg-intl",0);render()};
+document.getElementById("reg-intl").onclick=function(){region="usd";seg("reg-vn",0);seg("reg-intl",1);render()};
+document.getElementById("per-m").onclick=function(){period=0;seg("per-m",1);seg("per-y",0);render()};
+document.getElementById("per-y").onclick=function(){period=1;seg("per-m",0);seg("per-y",1);render()};
+render();
+</script>
+</body>
+</html>

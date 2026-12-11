@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Zeront - Vulnerability Radar",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Radar lỗ hổng cho website của bạn: đối chiếu dấu vết công nghệ với lỗi đang bị khai thác, cảnh báo mỗi ngày, quét SecuScan.",
   "permissions": [
     "storage",
@@ -11,6 +11,7 @@
     "activeTab"
   ],
   "host_permissions": [
+    "https://zeront.dannyphan.me/*",
     "https://secuscan.dannyphan.me/*",
     "https://dankezo.github.io/*",
     "https://gateway.secuscan.dannyphan.me/*"

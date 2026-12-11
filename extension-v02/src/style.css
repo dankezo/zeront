@@ -1,7 +1,7 @@
 :root{
-  --bg:#0c1219; --panel:#14202b; --panel2:#182635; --line:#33465c;
-  --txt:#e9eff5; --mut:#9db2c6; --dim:#7d94ac;
-  --green:#2fbf71; --amber:#f5a623; --red:#e63946;
+  --bg:#07120d; --panel:#0d1d15; --panel2:#12261b; --line:#1f3a2b;
+  --txt:#e8f0ea; --mut:#9db4a6; --dim:#7d9b88;
+  --green:#2fbf71; --bright:#6ee7a8; --amber:#f5a623; --red:#e63946;
   --mono:ui-monospace,'SF Mono',Consolas,monospace;
 }
 *{margin:0;padding:0;box-sizing:border-box}
