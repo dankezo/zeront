@@ -12,10 +12,10 @@ body{width:384px;padding:16px}
 .hd .radar{margin-left:auto;font-family:var(--mono);font-size:.7rem;color:var(--dim);text-align:right}
 .sec{margin-top:14px}
 .sec h2{font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;color:var(--dim);margin-bottom:8px}
-.host{font-family:var(--mono);font-size:.92rem;color:#ffc65c;word-break:break-all}
-.verdict{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-top:8px;background:var(--panel)}
+.host{font-family:var(--mono);font-size:.92rem;color:#ffc65c;overflow-wrap:anywhere}
+.verdict{border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-top:8px;background:var(--panel)}
 .verdict .t{font-weight:700;font-size:.9rem}
-.verdict .e{font-family:var(--mono);font-size:.74rem;color:var(--mut);margin-top:2px;word-break:break-all}
+.verdict .e{font-family:var(--mono);font-size:.74rem;color:var(--mut);margin-top:2px;overflow-wrap:anywhere}
 .verdict .n{font-size:.8rem;color:var(--mut);margin-top:5px}
 .verdict.match{border-color:rgba(230,57,70,.55);background:rgba(230,57,70,.08)}
 .verdict.match .t{color:#ff8f98}
@@ -31,13 +31,12 @@ body{width:384px;padding:16px}
 .news .d{font-family:var(--mono);color:var(--dim);font-size:.72rem;flex:none}
 .news .c{font-family:var(--mono);color:#ffc65c;font-weight:700;flex:none}
 .scanbtns{display:flex;gap:8px}
-.sbtn{flex:1;padding:9px 6px;border-radius:9px;border:1px solid var(--line);background:var(--panel);color:var(--txt);font:inherit;font-size:.85rem;font-weight:600;cursor:pointer}
+.sbtn{flex:1;padding:10px 6px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--txt);font:inherit;font-size:.85rem;font-weight:600;cursor:pointer}
 .sbtn.primary{background:var(--green);color:#06281a;border-color:var(--green)}
 .sbtn:disabled{opacity:.55;cursor:wait}
 #scanBox .verdict{margin-top:8px}
 .foot{display:flex;gap:8px;margin-top:16px}
-.foot a{flex:1;text-align:center;padding:9px 6px;border:1px solid var(--line);border-radius:9px;color:var(--txt);font-size:.83rem;font-weight:600}
-.foot a.g{background:var(--green);color:#06281a;border-color:var(--green)}
+.foot a{flex:1;text-align:center;padding:10px 6px;border:1px solid var(--line);border-radius:8px;color:var(--txt);font-size:.83rem;font-weight:600}
 .dim{color:var(--dim);font-size:.78rem;margin-top:10px}
 </style>
 </head>
@@ -63,7 +62,7 @@ body{width:384px;padding:16px}
     <button class="sbtn" id="scanR">Quét R</button>
   </div>
   <div id="scanBox"></div>
-  <div class="dim">Quét nhanh: bản thụ động, không cần xác minh, 20 lượt mỗi ngày. Quét sâu và quét R: cần xác minh chủ tên miền, mỗi loại 10 lượt mỗi 7 ngày mỗi mạng.</div>
+  <div class="dim">Quét nhanh: không cần xác minh, 20 lượt/ngày. Quét sâu và quét R: cần xác minh chủ tên miền, 10 lượt mỗi loại mỗi 7 ngày mỗi mạng.</div>
 </div>
 
 <div class="sec">
@@ -72,10 +71,10 @@ body{width:384px;padding:16px}
 </div>
 
 <div class="foot">
-  <a class="g" href="https://secuscan.dannyphan.me/radar/" target="_blank" rel="noopener">Mở radar đầy đủ</a>
+  <a href="https://secuscan.dannyphan.me/radar/" target="_blank" rel="noopener">Mở radar đầy đủ</a>
   <a href="#" id="optLink">Web của bạn</a>
 </div>
-<div class="dim">Zeront chỉ đối chiếu dấu vết công khai của trang. Kết luận "trong dải phiên bản" chưa phải bằng chứng khai thác được - trang radar có hướng dẫn kiểm chứng.</div>
+<div class="dim">Chỉ đối chiếu dấu vết công khai. "Trong dải phiên bản" chưa phải bằng chứng khai thác được.</div>
 <script src="match.js"></script>
 <script src="scan.js"></script>
 <script src="popup.js"></script>

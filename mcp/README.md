@@ -20,7 +20,7 @@ and other MCP clients). Pure Python 3 standard library - no pip installs.
 | `zeront_verify_check` | Check whether the ownership proof is live; verified domains stay valid 90 days |
 
 Data comes from the public feed
-(`https://secuscan.dannyphan.me/radar/feed.json`, mirrored at
+(`https://zeront.dannyphan.me/feed.json`, mirrored at
 `https://dankezo.github.io/zeront/feed.json`). Override with the
 `ZERONT_FEED_URL` or `ZERONT_FEED_FILE` environment variables.
 

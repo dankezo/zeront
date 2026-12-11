@@ -15,6 +15,8 @@ match_rules array, and writes:
 Data policy: aggregates only. No individual website is ever named.
 Run: python3 tools/build_feed.py
 """
+import argparse
+import hashlib
 import json
 import sys
 import urllib.request
@@ -25,8 +27,16 @@ from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parent.parent
 KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
-RECENT_DAYS = 21
-MAX_RECENT = 25
+# kev_recent is the newest MAX_RECENT catalog entries by dateAdded.
+# No day cutoff: a fixed day window silently shrinks below the promised
+# count whenever KEV additions slow down (weekends, holidays).
+MAX_RECENT = 100
+# With --if-changed (the scheduled workflow), a run whose substantive
+# content matches the committed feed rewrites nothing and commits
+# nothing, unless the committed feed is at least this old. The heartbeat
+# bound keeps generated_at honest for the stale-feed watchdog while
+# hourly runs stay commit-free when the catalog has not moved.
+HEARTBEAT_HOURS = 20
 
 
 def fetch_kev():
@@ -54,15 +64,19 @@ def fetch_epss(cves):
     Returns {cve: (epss 0..1, percentile 0..100)}. Empty dict on failure."""
     if not cves:
         return {}
-    try:
-        data = _get_json(f"{EPSS_URL}?cve={','.join(cves)}&envelope=false")
-        out = {}
+    out = {}
+    # Chunked: 100 CVEs in one query string is needlessly close to URL
+    # and API batch limits; one failed chunk must not lose the rest.
+    for i in range(0, len(cves), 50):
+        chunk = cves[i:i + 50]
+        try:
+            data = _get_json(f"{EPSS_URL}?cve={','.join(chunk)}&envelope=false")
+        except Exception as e:
+            print(f"EPSS fetch failed ({e}); continuing without EPSS for {len(chunk)} CVEs", file=sys.stderr)
+            continue
         for row in data if isinstance(data, list) else []:
             out[row["cve"]] = (round(float(row["epss"]), 4), round(float(row["percentile"]) * 100, 1))
-        return out
-    except Exception as e:
-        print(f"EPSS fetch failed ({e}); continuing without EPSS", file=sys.stderr)
-        return {}
+    return out
 
 
 def fetch_watchlist(kev_ids, limit=6):
@@ -146,7 +160,47 @@ def impact_of(name, desc=""):
     return IMPACT_FALLBACK
 
 
+def select_recent(vulns, limit=MAX_RECENT):
+    """Newest `limit` catalog entries by dateAdded (CVE id breaks ties
+    so the window is deterministic between runs)."""
+    return sorted(vulns, key=lambda v: (v.get("dateAdded", ""), v.get("cveID", "")),
+                  reverse=True)[:limit]
+
+
+def substantive_fingerprint(feed):
+    """Hash of the feed content that justifies a commit. Deliberately
+    excludes generated_at, due_in_days and EPSS values, which drift on
+    every run even when nothing new was exploited; those refresh on the
+    next real change or on the heartbeat bound."""
+    core = {
+        "kev_source": feed.get("kev_source"),
+        "kev_catalog_released": feed.get("kev_catalog_released"),
+        "stats": {k: feed.get("stats", {}).get(k) for k in
+                  ("sites_tracked_vn", "warnings_sent", "replies_received",
+                   "kev_total", "kev_new_this_week", "aggregates_updated")},
+        "featured": feed.get("featured"),
+        "kev_recent": [(v.get("cve"), v.get("added"), v.get("due"),
+                        v.get("ransomware")) for v in feed.get("kev_recent", [])],
+        "incidents": [(i.get("date"), i.get("title_en")) for i in feed.get("incidents", [])],
+        "match_rules": feed.get("match_rules"),
+        "kev_match_attached": [(v.get("cve"), v.get("match"))
+                               for v in feed.get("kev_recent", []) if v.get("match")],
+        "watchlist": [w.get("cve") for w in feed.get("watchlist", [])],
+    }
+    blob = json.dumps(core, ensure_ascii=False, sort_keys=True).encode("utf-8")
+    return hashlib.sha256(blob).hexdigest()
+
+
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--strict", action="store_true",
+                    help="exit non-zero if the live KEV catalog cannot be "
+                         "fetched, instead of falling back to the seed")
+    ap.add_argument("--if-changed", action="store_true",
+                    help="write outputs only when substantive content "
+                         "changed or the committed feed is older than "
+                         f"{HEARTBEAT_HOURS}h (scheduled runs)")
+    args = ap.parse_args()
     now = datetime.now(timezone.utc)
     aggregates = json.loads((ROOT / "data" / "aggregates.json").read_text(encoding="utf-8"))
     featured = json.loads((ROOT / "data" / "featured.json").read_text(encoding="utf-8"))
@@ -157,6 +211,11 @@ def main():
         kev = fetch_kev()
         kev_source = "live"
     except Exception as e:  # fall back to the committed seed so the page never breaks
+        if args.strict:
+            # Scheduled runs must fail loudly: a seed fallback commits a
+            # fresh generated_at over stale data and hides the outage.
+            print(f"ERROR: KEV fetch failed ({e}); --strict, not publishing seed data", file=sys.stderr)
+            return 1
         print(f"KEV fetch failed ({e}); falling back to data/kev_seed.json", file=sys.stderr)
         kev = None
         kev_source = "seed"
@@ -168,10 +227,7 @@ def main():
         vulns = kev.get("vulnerabilities", [])
         kev_total = len(vulns)
         kev_released = kev.get("dateReleased")
-        cutoff = (now - timedelta(days=RECENT_DAYS)).strftime("%Y-%m-%d")
-        recent = [v for v in vulns if v.get("dateAdded", "") >= cutoff]
-        recent.sort(key=lambda v: v.get("dateAdded", ""), reverse=True)
-        for v in recent[:MAX_RECENT]:
+        for v in select_recent(vulns):
             imp_vi, imp_en = impact_of(v.get("vulnerabilityName", ""), v.get("shortDescription", ""))
             pv = plain.get(v["cveID"], {})
             try:
@@ -261,7 +317,11 @@ def main():
         incidents = incidents[:12]
 
     week_cutoff = (now - timedelta(days=7)).strftime("%Y-%m-%d")
-    kev_new_week = sum(1 for v in kev_recent if v["added"] >= week_cutoff)
+    if kev:
+        kev_new_week = sum(1 for v in kev.get("vulnerabilities", [])
+                           if v.get("dateAdded", "") >= week_cutoff)
+    else:
+        kev_new_week = sum(1 for v in kev_recent if v["added"] >= week_cutoff)
 
     feed = {
         "schema": "zeront-feed/2",
@@ -276,6 +336,9 @@ def main():
             "replies_received": aggregates["replies_received"],
             "kev_total": kev_total,
             "kev_new_this_week": kev_new_week,
+            "kev_recent_count": len(kev_recent),
+            "kev_recent_newest_added": kev_recent[0]["added"] if kev_recent else None,
+            "kev_recent_oldest_added": kev_recent[-1]["added"] if kev_recent else None,
             "aggregates_updated": aggregates["updated"],
         },
         "featured": featured,
@@ -290,6 +353,22 @@ def main():
             {"name": "SecuScan aggregate scan figures (Vietnam)", "url": "https://secuscan.dannyphan.me/"},
         ],
     }
+
+    if args.if_changed:
+        existing_path = ROOT / "feed.json"
+        if existing_path.exists():
+            try:
+                existing = json.loads(existing_path.read_text(encoding="utf-8"))
+                gen = datetime.strptime(existing["generated_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+                age_h = (now - gen).total_seconds() / 3600
+            except Exception:
+                existing, age_h = None, None
+            if (existing is not None and age_h is not None
+                    and age_h < HEARTBEAT_HOURS
+                    and substantive_fingerprint(existing) == substantive_fingerprint(feed)):
+                print(f"NO-OP: catalog unchanged, committed feed is {age_h:.1f}h old "
+                      f"(heartbeat at {HEARTBEAT_HOURS}h); outputs untouched")
+                return 0
 
     # Markdown rendering of the whole radar (feed.md) - for agents and
     # humans who prefer plain markdown over JSON.
@@ -308,7 +387,8 @@ def main():
         md.append(f"- {f['status_en']}")
         md.append(f"- Fix: {f['fix_en']}")
         md.append("")
-    md.append("## New in CISA KEV (last 21 days)")
+    md.append(f"## Newest {len(kev_recent)} in CISA KEV"
+              + (f" (added {kev_recent[-1]['added']} to {kev_recent[0]['added']})" if kev_recent else ""))
     md.append("")
     md.append("| CVE | Flaw | Impact | CISA due | EPSS |")
     md.append("|---|---|---|---|---|")
@@ -404,8 +484,9 @@ def main():
         + "\n</channel></rss>\n"
     )
     (ROOT / "feed.xml").write_text(rss, encoding="utf-8")
-    print(f"OK: featured={len(featured)} kev_recent={len(kev_recent)} kev_total={kev_total} source={kev_source} match_attached={len(attached)} match_rules={len(match_rules)} incidents={len(incidents)}")
+    print(f"OK: featured={len(featured)} kev_recent={len(kev_recent)} kev_total={kev_total} source={kev_source} match_attached={len(attached)} match_rules={len(match_rules)} incidents={len(incidents)} rss_items={len(rss_items)}")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

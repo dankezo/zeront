@@ -49,6 +49,9 @@ GATEWAY_URL = os.environ.get(
 
 FEED_URLS = [
     os.environ.get("ZERONT_FEED_URL", ""),
+    # Canonical site first (direct 200). The secuscan radar URL is a
+    # 302 redirect to the GitHub Pages mirror; keep both as fallbacks.
+    "https://zeront.dannyphan.me/feed.json",
     "https://secuscan.dannyphan.me/radar/feed.json",
     "https://dankezo.github.io/zeront/feed.json",
 ]
@@ -79,7 +82,11 @@ def t_summary(_args):
     f = load_feed()
     s = f["stats"]
     return {
+        "schema": f.get("schema"),
         "generated_at": f["generated_at"],
+        # Vietnam aggregates refresh per scan round, not daily - surface
+        # their date so agents do not present them as today's numbers.
+        "aggregates_updated": s.get("aggregates_updated"),
         "websites_tracked_vietnam": s["sites_tracked_vn"],
         "kev_total_worldwide": s["kev_total"],
         "kev_new_this_week": s["kev_new_this_week"],

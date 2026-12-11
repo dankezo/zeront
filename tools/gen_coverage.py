@@ -117,14 +117,27 @@ NOTE_SIG_VI = ("Chỉ phát hiện được dấu hiệu dùng công nghệ này
 # Fetching (cached)
 # ---------------------------------------------------------------------------
 
-def _get_json(url, cache_file, offline):
-    if cache_file.exists():
+def _get_json(url, cache_file, offline, refresh=False):
+    """Cached GET. With refresh=True the cache is bypassed (and then
+    overwritten): the KEV catalog and the current NVD window change
+    under a fixed cache filename, so serving them from cache forever
+    froze the examined set at whatever the first run saw. A failed
+    refresh falls back to the cached copy with a loud warning rather
+    than blocking the whole feed update on one source."""
+    if cache_file.exists() and not refresh:
         return json.loads(cache_file.read_text())
     if offline:
-        return None
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=90) as r:
-        data = json.load(r)
+        return json.loads(cache_file.read_text()) if cache_file.exists() else None
+    try:
+        req = urllib.request.Request(url, headers=UA)
+        with urllib.request.urlopen(req, timeout=90) as r:
+            data = json.load(r)
+    except Exception as e:
+        if cache_file.exists():
+            print(f"WARNING: refresh of {cache_file.name} failed ({e}); "
+                  "using cached copy", file=sys.stderr)
+            return json.loads(cache_file.read_text())
+        raise
     CACHE.mkdir(parents=True, exist_ok=True)
     cache_file.write_text(json.dumps(data))
     time.sleep(SLEEP_S)
@@ -132,7 +145,7 @@ def _get_json(url, cache_file, offline):
 
 
 def fetch_kev_catalog(offline):
-    return _get_json(KEV_URL, CACHE / "kev-catalog.json", offline)
+    return _get_json(KEV_URL, CACHE / "kev-catalog.json", offline, refresh=True)
 
 
 def fetch_cve(cve, offline):
@@ -153,7 +166,9 @@ def fetch_kev_windows(offline):
         name = f"nvd-kevwin-{start.isoformat()}.json"
         url = (f"{NVD_URL}?kevStartDate={start.isoformat()}T00:00:00.000"
                f"&kevEndDate={end.isoformat()}T23:59:59.999&resultsPerPage=2000")
-        data = _get_json(url, CACHE / name, offline)
+        # The window containing today keeps growing under the same
+        # filename; closed windows are immutable and stay cached.
+        data = _get_json(url, CACHE / name, offline, refresh=end >= date.today())
         if data:
             for v in data.get("vulnerabilities", []):
                 out[v["cve"]["id"]] = v["cve"]

@@ -15,7 +15,7 @@ var ZSEV_CLASS = { critical: 'match', high: 'match', medium: 'signal', low: '', 
 async function zGatewayBase() {
   try {
     var s = await chrome.storage.local.get(['gatewayUrl']);
-    if (s.gatewayUrl) return String(s.gatewayUrl).replace(/\/+$/, '');
+    if (s.gatewayUrl && /^https:\/\//i.test(String(s.gatewayUrl))) return String(s.gatewayUrl).replace(/\/+$/, '');
   } catch (e) {}
   return ZERONT_GATEWAY_DEFAULT;
 }
@@ -24,7 +24,11 @@ async function zScanHttp(method, path, body) {
   var base = await zGatewayBase();
   var opts = { method: method, headers: { 'Content-Type': 'application/json' } };
   if (body) opts.body = JSON.stringify(body);
-  var r = await fetch(base + path, opts);
+  var ctl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+  if (ctl) opts.signal = ctl.signal;
+  var timer = ctl ? setTimeout(function () { ctl.abort(); }, 20000) : null;
+  var r;
+  try { r = await fetch(base + path, opts); } finally { if (timer) clearTimeout(timer); }
   var data = {};
   try { data = await r.json(); } catch (e) {}
   data._status = r.status;
@@ -54,7 +58,7 @@ function zScanErrorText(data) {
    proof methods come from the gateway payload - nothing is invented
    client-side. The button calls /verify-check on the gateway. */
 function zVerifyHtml(target, verify) {
-  if (!verify) return '<div class="fp">Cần xác minh quyền sở hữu tên miền trước khi quét sâu hoặc quét R.</div>';
+  if (!verify || !verify.dns || !verify.file) return '<div class="fp">Cần xác minh quyền sở hữu tên miền trước khi quét sâu hoặc quét R.</div>';
   return '<div class="fp">Quét sâu và quét R cần xác minh bạn là chủ tên miền <b>' + esc(target) + '</b>. Chọn 1 trong 2 cách:</div>'
     + '<div class="verdict"><div class="t">Cách 1 - Thêm bản ghi DNS TXT</div>'
     + '<div class="n">Tên: <b>' + esc(verify.dns.name) + '</b><br>Giá trị: <b>' + esc(verify.dns.value) + '</b></div></div>'
@@ -93,13 +97,13 @@ function zScanSummaryHtml(result) {
   var c = result.counts || {};
   var parts = [];
   ['critical', 'high', 'medium', 'low'].forEach(function (k) {
-    if (c[k]) parts.push(ZSEV_LABEL[k] + ': <b>' + c[k] + '</b>');
+    if (c[k]) parts.push(ZSEV_LABEL[k] + ': <b>' + esc(c[k]) + '</b>');
   });
   var head = parts.length
     ? 'Kết quả: ' + parts.join(' · ')
     : 'Kết quả: không thấy vấn đề nào trong các hạng mục đã quét.';
   if (result.checks_total) {
-    head += ' Đạt ' + result.checks_passed + '/' + result.checks_total + ' hạng mục.';
+    head += ' Đạt ' + esc(result.checks_passed) + '/' + esc(result.checks_total) + ' hạng mục.';
   }
   var html = '<div class="fp">' + head + '</div>';
   (result.top_findings || []).forEach(function (f) {
@@ -125,7 +129,12 @@ async function zGetScanState(target, type) {
 
 /* Run one scan end to end inside a result box element. */
 async function zRunScan(type, target, box) {
-  if (!box) return;
+  if (!box || box.dataset.zBusy) return;
+  box.dataset.zBusy = '1';
+  try { await zRunScanInner(type, target, box); }
+  finally { delete box.dataset.zBusy; }
+}
+async function zRunScanInner(type, target, box) {
   box.innerHTML = '<div class="fp">Đang gửi yêu cầu quét...</div>';
   var data;
   try {
@@ -150,11 +159,12 @@ async function zRunScan(type, target, box) {
 async function zPollScan(type, target, box, jobId) {
   var label = type === 'deep' ? 'Quét sâu' : (type === 'tier-r' ? 'Quét R' : 'Quét nhanh');
   var deadline = Date.now() + 15 * 60 * 1000;
+  var badPolls = 0;
   while (Date.now() < deadline) {
     await new Promise(function (r) { setTimeout(r, 5000); });
     var data;
     try {
-      data = await zScanHttp('GET', '/scan-result/' + jobId);
+      data = await zScanHttp('GET', '/scan-result/' + encodeURIComponent(jobId));
     } catch (e) { continue; }
     if (data.status === 'done') {
       await zSaveScanState(target, type, { jobId: jobId, status: 'done', at: Date.now(), result: data.result });
@@ -166,6 +176,14 @@ async function zPollScan(type, target, box, jobId) {
       if (box) box.innerHTML = '<div class="fp">' + label + ' không chạy được: ' + esc(data.error || 'lỗi không rõ') + '</div>';
       return;
     }
+    if (data._status >= 400 || !data.status) {
+      if (++badPolls >= 3) {
+        if (box) box.innerHTML = '<div class="fp">' + label + ': gateway không còn giữ kết quả này. Bấm quét lại.</div>';
+        return;
+      }
+      continue;
+    }
+    badPolls = 0;
     if (box) box.innerHTML = '<div class="fp">' + label + ' đang chạy (' + esc(data.status) + ')... quét từ engine SecuScan, thường mất 1-5 phút.</div>';
   }
   if (box) box.innerHTML = '<div class="fp">' + label + ' chạy lâu hơn dự kiến. Mở lại sau ít phút để xem kết quả.</div>';

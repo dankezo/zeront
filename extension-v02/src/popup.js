@@ -29,18 +29,19 @@ var VERDICT_TEXT = {
 
 async function zGetFeed() {
   var store = await chrome.storage.local.get(['feed', 'feedAt']);
-  if (store.feed && store.feedAt && (Date.now() - store.feedAt) < 6 * 3600 * 1000) return store.feed;
+  if (zValidFeed(store.feed) && store.feedAt && (Date.now() - store.feedAt) < 6 * 3600 * 1000) return store.feed;
   for (var i = 0; i < ZERONT_FEEDS.length; i++) {
     try {
-      var r = await fetch(ZERONT_FEEDS[i], { cache: 'no-store' });
+      var r = await zFetchTimeout(ZERONT_FEEDS[i], { cache: 'no-store' }, 12000);
       if (r.ok) {
         var feed = await r.json();
+        if (!zValidFeed(feed)) continue;
         await chrome.storage.local.set({ feed: feed, feedAt: Date.now() });
         return feed;
       }
     } catch (e) {}
   }
-  return store.feed || null;
+  return zValidFeed(store.feed) ? store.feed : null;
 }
 
 function esc(s) {
@@ -52,7 +53,7 @@ function esc(s) {
 async function main() {
   var feed = await zGetFeed();
   var feedAtEl = document.getElementById('feedAt');
-  if (feed && feed.generated_at) feedAtEl.textContent = 'Radar ' + feed.generated_at.slice(0, 10);
+  if (feed && typeof feed.generated_at === 'string') feedAtEl.textContent = 'Radar ' + feed.generated_at.slice(0, 10);
   var tabs = await chrome.tabs.query({ active: true, currentWindow: true });
   var tab = tabs[0];
   var hostEl = document.getElementById('host');
@@ -81,22 +82,25 @@ async function main() {
         if (hits.length) {
           box.innerHTML = hits.map(function (e) {
             return '<div class="verdict ' + e.verdict + '"><div class="t">' + VERDICT_TEXT[e.verdict] + '</div>'
-              + '<div class="e">' + esc(e.item.cves.join(', ')) + ' · ' + esc(e.evidence) + '</div>'
+              + '<div class="e">' + esc((e.item.cves || [e.item.id]).join(', ')) + ' · ' + esc(e.evidence) + '</div>'
               + '<div class="n">' + esc(e.item.match.note_vi) + ' <a href="https://secuscan.dannyphan.me/radar/" target="_blank" rel="noopener">Cách vá</a></div></div>';
           }).join('');
         } else {
           box.innerHTML = '<div class="verdict ok"><div class="t">Chưa thấy dấu hiệu dính các lỗi đang theo dõi</div>'
             + '<div class="n">Đối chiếu ' + zFeedItems(feed).length + ' mục radar với dấu vết công khai của trang này.</div></div>';
         }
+      } else {
+        box.innerHTML = '<div class="verdict"><div class="t">Chưa tải được dữ liệu radar để đối chiếu.</div><div class="n">Kiểm tra mạng rồi mở lại Zeront.</div></div>';
       }
     } catch (e) {
       box.innerHTML = '<div class="verdict"><div class="t">Trang chặn việc đọc dấu vết (hoặc là trang hệ thống).</div><div class="n">Thử lại trên trang web thông thường.</div></div>';
     }
   }
   var news = document.getElementById('news');
-  if (feed && feed.kev_recent) {
+  if (feed && Array.isArray(feed.kev_recent) && feed.kev_recent.length) {
     news.innerHTML = feed.kev_recent.slice(0, 4).map(function (v) {
-      return '<a href="' + esc(v.link) + '" target="_blank" rel="noopener"><span class="d">' + esc(v.added.slice(5)) + '</span><span class="c">' + esc(v.cve) + '</span><span>' + esc(v.vendor + ' ' + v.product) + '</span></a>';
+      v = v || {};
+      return '<a href="' + esc(zSafeHttpsUrl(v.link)) + '" target="_blank" rel="noopener"><span class="d">' + esc(String(v.added || '').slice(5)) + '</span><span class="c">' + esc(v.cve) + '</span><span>' + esc(((v.vendor || '') + ' ' + (v.product || '')).trim()) + '</span></a>';
     }).join('');
   } else {
     news.innerHTML = '<span class="dim">Chưa tải được dữ liệu radar - kiểm tra mạng rồi mở lại.</span>';
@@ -139,9 +143,14 @@ async function zInitScanUi() {
   var last = states[0];
   if (last.st.status === 'done' && last.st.result) {
     box.innerHTML = zScanSummaryHtml(last.st.result);
+  } else if (last.st.status === 'error') {
+    box.innerHTML = '<div class="fp">Lần quét trước không chạy được: ' + esc(last.st.error || 'lỗi không rõ') + '</div>';
   } else if (last.st.jobId) {
     zPollScan(last.type, host, box, last.st.jobId);
   }
 }
 zInitScanUi();
-main();
+main().catch(function () {
+  var box = document.getElementById('verdicts');
+  if (box && !box.innerHTML) box.innerHTML = '<div class="verdict"><div class="t">Zeront gặp lỗi khi đọc trang này.</div><div class="n">Đóng popup rồi mở lại.</div></div>';
+});

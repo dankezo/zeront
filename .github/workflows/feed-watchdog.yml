@@ -1,0 +1,44 @@
+name: Feed freshness watchdog
+
+# Independent of update.yml on purpose: if the update workflow is
+# disabled, dropped by the scheduler, or fails silently, this one
+# still runs and turns a stale feed into a red workflow plus one
+# deduped GitHub issue. Free and GitHub-native; no external service.
+on:
+  schedule:
+    - cron: "41 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: feed-watchdog
+  cancel-in-progress: false
+
+jobs:
+  watchdog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check feed age
+        id: fresh
+        run: python3 tools/check_feed_fresh.py --max-age-hours 36
+      - name: Open or update stale-feed issue
+        if: failure() && steps.fresh.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Zeront feed is stale (generated_at older than 36h)"
+          body="The feed freshness watchdog failed: feed.json generated_at is older than 36h, missing, or not built from the live KEV catalog. Check the Update radar feed workflow runs, then run it manually (workflow_dispatch) or rebuild locally with: python3 tools/build_feed.py --strict. This issue was opened automatically by .github/workflows/feed-watchdog.yml; close it once the feed is fresh again."
+          existing=$(gh issue list --state open --search "in:title Zeront feed is stale" --json number --jq '.[0].number // empty')
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "Watchdog still failing at $(date -u +%Y-%m-%dT%H:%M:%SZ). $body"
+          else
+            gh issue create --title "$title" --body "$body"
+          fi

@@ -1,9 +1,9 @@
 {
  "schema": "zeront-coverage-proposal/1",
- "generated_at": "2026-12-11T01:15:30Z",
+ "generated_at": "2026-12-11T01:26:46Z",
  "generator": "tools/gen_coverage.py (NVD CPE -> feed match rules)",
  "scope": "all",
- "examined": 1827,
+ "examined": 1828,
  "rules_generated": 25,
  "rules": [
   {
@@ -43453,6 +43453,23 @@
    "reason_detail": "CPE products present but none are banner/generator visible: ivanti:standalone_sentry"
   },
   {
+   "cve": "CVE-2026-105519",
+   "kev": {
+    "vendor": "Microsoft",
+    "product": "Windows",
+    "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+    "added": "2026-12-10"
+   },
+   "derivation": {
+    "cpe_products_seen": [],
+    "dropped": [],
+    "nvd_description_excerpt": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+    "cpe_products_seen_all_parts": []
+   },
+   "reason": "no-configurations",
+   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
+  },
+  {
    "cve": "CVE-2026-106931",
    "kev": {
     "vendor": "EG Secure Solutions",
@@ -43630,7 +43647,7 @@
    },
    "derivation": {
     "cpe_products_seen": [
-     "7-zip:p7zip",
+     "7-zip-project:p7zip-zstd",
      "andybalholm:brotli",
      "anthropic:bun",
      "apache:arrow",
@@ -43693,7 +43710,7 @@
     "dropped": [],
     "nvd_description_excerpt": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execu",
     "cpe_products_seen_all_parts": [
-     "a:7-zip:p7zip",
+     "a:7-zip-project:p7zip-zstd",
      "a:andybalholm:brotli",
      "a:anthropic:bun",
      "a:apache:arrow",
@@ -43757,7 +43774,7 @@
     ]
    },
    "reason": "no-banner-product",
-   "reason_detail": "CPE products present but none are banner/generator visible: 7-zip:p7zip, andybalholm:brotli, anthropic:bun, apache:arrow, clickhouse:clickhouse, duckdb:duckdb"
+   "reason_detail": "CPE products present but none are banner/generator visible: 7-zip-project:p7zip-zstd, andybalholm:brotli, anthropic:bun, apache:arrow, clickhouse:clickhouse, duckdb:duckdb"
   },
   {
    "cve": "CVE-2026-111560",

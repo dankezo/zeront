@@ -1,42 +1,68 @@
 name: Update radar feed
 
+# Hourly attempts, commit only on substantive change (see
+# tools/build_feed.py --if-changed). GitHub scheduled runs are
+# best-effort: they can start late or be dropped under load, which is
+# exactly what happened to the old daily 01:17 UTC cron (commits landed
+# 7-14h late, drifting later each day, with nothing watching). Hourly
+# attempts bound the damage of a dropped run to about an hour, the
+# off-peak minute avoids the top-of-hour queue, and
+# feed-watchdog.yml fails loudly if generated_at still goes stale.
+# A guaranteed 30-minute cadence is not achievable on free scheduled
+# Actions; hourly-with-change-detection is the honest version.
 on:
   schedule:
-    - cron: "17 1 * * *"   # daily, 01:17 UTC (08:17 Vietnam)
+    - cron: "23 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: update-feed
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Cache key for today
+        id: cachekey
+        run: echo "day=$(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
       - name: Cache NVD/KEV source data for the coverage generator
         uses: actions/cache@v4
         with:
           path: tools/cache
-          key: coverage-cache-${{ github.run_id }}
+          key: coverage-cache-${{ steps.cachekey.outputs.day }}
           restore-keys: |
             coverage-cache-
       - name: Derive match rules from NVD CPE data
         run: python3 tools/gen_coverage.py --scope all
       - name: Rebuild feed from CISA KEV + aggregates
-        run: python3 tools/build_feed.py
+        # --strict: a KEV fetch failure fails the run instead of
+        # committing seed data under a fresh generated_at.
+        # --if-changed: no-op hours rewrite and commit nothing.
+        run: python3 tools/build_feed.py --strict --if-changed
       - name: Coverage regression gate
         run: python3 tools/test_coverage.py
+      - name: Feed pipeline tests
+        run: python3 tools/test_feed_pipeline.py
+      - name: Freshness gate
+        # 26h = 20h heartbeat bound in build_feed.py plus schedule slack.
+        run: python3 tools/check_feed_fresh.py --max-age-hours 26
       - name: Commit if changed
         run: |
           git config user.name "zeront-bot"
           git config user.email "zeront-bot@users.noreply.github.com"
           git add feed.json feed.xml feed.md data.js tools/coverage-proposal.json
           if git diff --cached --quiet; then
-            echo "No changes."
+            echo "No substantive change; nothing to commit."
           else
-            git commit -m "feed: daily radar update"
-            git push
+            git commit -m "feed: radar update"
+            git push || { git pull --rebase && git push; }
           fi
