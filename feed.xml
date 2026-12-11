@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Thu, 10 Dec 2026 15:26:04 +0000</lastBuildDate>
+ <lastBuildDate>Fri, 11 Dec 2026 01:15:31 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -46,6 +46,13 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-0342</guid>
    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
    <description>Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthor</description>
+  </item>
+  <item>
+   <title>CVE-2026-105519 - Microsoft Windows: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-105519</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-105519</guid>
+   <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected app</description>
   </item>
   <item>
    <title>CVE-2026-23871 - Meta Platforms WhatsApp: Meta Platforms WhatsApp Improper Input Validation Vulnerability</title>
@@ -193,13 +200,6 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2023-25915</guid>
    <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
    <description>Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.</description>
-  </item>
-  <item>
-   <title>CVE-2026-133324 - Mitel MiCollab: Mitel MiCollab Not Failing Securely Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-133324</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-133324</guid>
-   <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.</description>
   </item>
   <item>
    <title>[Incident] Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems</title>
