@@ -1,7 +1,7 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-11T18:32:39Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
-Websites tracked in Vietnam: 61169. KEV catalog total: 1825. New KEV this week: 14. Warnings sent: 808.
+Updated: 2026-12-12T10:11:49Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Websites tracked in Vietnam: 61169. KEV catalog total: 1826. New KEV this week: 12. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
 
@@ -17,10 +17,11 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1825. New KEV this week: 
 - Recorded in the 23 Nov 2026 morning scan. Exploitation conditions are narrow (only specific React Server Components data patterns) - each site needs individual checking.
 - Fix: Upgrade the react-server-dom-* packages to the fixed release for your React branch.
 
-## Newest 100 in CISA KEV (added 2026-09-25 to 2026-12-10)
+## Newest 100 in CISA KEV (added 2026-09-27 to 2026-12-11)
 
 | CVE | Flaw | Impact | CISA due | EPSS |
 |---|---|---|---|---|
+| [CVE-2026-140097](https://www.cve.org/CVERecord?id=CVE-2026-140097) | Vite Vite - Vite Improper Encoding or Escaping of Output Vulnerability | Remote code execution | 2026-12-14 | 2% |
 | [CVE-2026-147577](https://www.cve.org/CVERecord?id=CVE-2026-147577) | Fortinet FortiAnalyzer and FortiManager - Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability | Authentication bypass | 2026-12-13 | 4% |
 | [CVE-2026-136858](https://www.cve.org/CVERecord?id=CVE-2026-136858) | JetBrains TeamCity - JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability | Actively exploited | 2026-12-13 | 11% |
 | [CVE-2026-105519](https://www.cve.org/CVERecord?id=CVE-2026-105519) | Microsoft Windows - Microsoft Windows Improper Resolution of Path Equivalence Vulnerability | Actively exploited | 2026-12-13 | 9% |
@@ -120,11 +121,10 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1825. New KEV this week: 
 | [CVE-2026-86950](https://www.cve.org/CVERecord?id=CVE-2026-86950) | Apple Multiple Products - Apple Multiple Products Out-of-Bounds Write Vulnerability | Remote code execution | 2026-10-13 | 27% |
 | [CVE-2026-88772](https://www.cve.org/CVERecord?id=CVE-2026-88772) | Citrix NetScaler - Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability | Remote code execution | 2026-09-30 | 77% |
 | [CVE-2026-88771](https://www.cve.org/CVERecord?id=CVE-2026-88771) | Citrix NetScaler - Citrix NetScaler Improper Input Validation Vulnerability | Actively exploited | 2026-09-30 | 82% |
-| [CVE-2026-87902](https://www.cve.org/CVERecord?id=CVE-2026-87902) | WordPress Core - WordPress Core Remote File Inclusion Vulnerability | Remote code execution | 2026-09-28 | 93% |
 
 ## Auto-derived match rules (from NVD data)
 
-17 more KEV flaws carry machine match rules derived from NVD CPE data; rules for CVEs inside the recent window above are attached inline to those kev_recent entries instead. A version inside a rule's range fits the affected range - it is not by itself proof the flaw is exploitable. These rules carry no Vietnam affected count.
+18 more KEV flaws carry machine match rules derived from NVD CPE data; rules for CVEs inside the recent window above are attached inline to those kev_recent entries instead. A version inside a rule's range fits the affected range - it is not by itself proof the flaw is exploitable. These rules carry no Vietnam affected count.
 
 | CVE | Product | Affected range |
 |---|---|---|
@@ -144,6 +144,7 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1825. New KEV this week: 
 | CVE-2024-38475 | Apache | >=2.4.0 <2.4.60 |
 | CVE-2026-60137 | WordPress | >=6.8 <6.8.6; >=6.9 <6.9.5; >=7.0 <7.0.2 |
 | CVE-2026-63030 | WordPress | >=6.9 <6.9.5; >=7.0 <7.0.2 |
+| CVE-2026-87902 | WordPress | <4.7.37; >=4.8 <4.8.32; >=4.9 <4.9.33; >=5.0 <5.0.29; >=5.1 <5.1.26; >=5.2 <5.2.28; >=5.3 <5.3.25; >=5.4 <5.4.23; >=5.5 <5.5.22; >=5.6 <5.6.21; >=5.7 <5.7.19; >=5.8 <5.8.17; >=5.9 <5.9.18; >=6.0 <6.0.16; >=6.1 <6.1.14; >=6.2 <6.2.13; >=6.3 <6.3.12; >=6.4 <6.4.12; >=6.5 <6.5.12; >=6.6 <6.6.9; >=6.7 <6.7.9; >=6.8 <6.8.10; >=6.9 <6.9.9; >=7.0 <7.0.6; >=7.1 <7.1.2 |
 | CVE-2026-9082 | Drupal | >=8.9.0 <10.4.10; >=10.5.0 <10.5.10; >=10.6.0 <10.6.9; >=11.0.0 <11.1.10; >=11.2.0 <11.2.12; >=11.3.0 <11.3.10 |
 
 ## Watchlist - high exploitation probability, not in KEV yet

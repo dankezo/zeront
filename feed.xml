@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Fri, 11 Dec 2026 18:32:39 +0000</lastBuildDate>
+ <lastBuildDate>Sat, 12 Dec 2026 10:11:49 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -25,6 +25,13 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-126187</guid>
    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
    <description>react-server-dom-webpack / parcel / turbopack on React 19.0.0 before fixes 19.0.9, 19.1.10, 19.2.9, 19.3.1 Fix: Upgrade the react-server-dom-* packages to the fixed release for your React branch. Confirmed affected sites in Vietnam (aggregate): 10.</description>
+  </item>
+  <item>
+   <title>CVE-2026-140097 - Vite Vite: Vite Improper Encoding or Escaping of Output Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-140097</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-140097</guid>
+   <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.</description>
   </item>
   <item>
    <title>CVE-2026-147577 - Fortinet FortiAnalyzer and FortiManager: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability</title>
@@ -718,13 +725,6 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-88771</guid>
    <pubDate>Sun, 27 Sep 2026 00:00:00 +0000</pubDate>
    <description>Citrix NetScaler ADC and NetScaler Gateway contain an improper input validation vulnerability that could allow an unauthenticated attacker to execute arbitrary commands.</description>
-  </item>
-  <item>
-   <title>CVE-2026-87902 - WordPress Core: WordPress Core Remote File Inclusion Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-87902</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-87902</guid>
-   <pubDate>Fri, 25 Sep 2026 00:00:00 +0000</pubDate>
-   <description>WordPress Core contains a remote file inclusion vulnerability which could allow an unauthenticated attacker to make page-template resolution include a chosen readable local `.php` file outside the active theme directories, leading to remote</description>
   </item>
   <item>
    <title>[Incident] Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems</title>

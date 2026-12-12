@@ -1,9 +1,9 @@
 {
  "schema": "zeront-coverage-proposal/1",
- "generated_at": "2026-12-11T18:32:39Z",
+ "generated_at": "2026-12-12T10:11:49Z",
  "generator": "tools/gen_coverage.py (NVD CPE -> feed match rules)",
  "scope": "all",
- "examined": 1828,
+ "examined": 1829,
  "rules_generated": 25,
  "rules": [
   {
@@ -44518,6 +44518,23 @@
    },
    "reason": "no-banner-product",
    "reason_detail": "CPE products present but none are banner/generator visible: microsoft:azure_api_management"
+  },
+  {
+   "cve": "CVE-2026-140097",
+   "kev": {
+    "vendor": "Vite",
+    "product": "Vite",
+    "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+    "added": "2026-12-11"
+   },
+   "derivation": {
+    "cpe_products_seen": [],
+    "dropped": [],
+    "nvd_description_excerpt": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:<suffix> and __vite-optional-peer-dep:",
+    "cpe_products_seen_all_parts": []
+   },
+   "reason": "no-configurations",
+   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
   },
   {
    "cve": "CVE-2026-142748",
