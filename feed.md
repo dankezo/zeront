@@ -1,6 +1,6 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-12T10:11:49Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Updated: 2026-12-13T16:14:01Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
 Websites tracked in Vietnam: 61169. KEV catalog total: 1826. New KEV this week: 12. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
@@ -21,12 +21,12 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1826. New KEV this week: 
 
 | CVE | Flaw | Impact | CISA due | EPSS |
 |---|---|---|---|---|
-| [CVE-2026-140097](https://www.cve.org/CVERecord?id=CVE-2026-140097) | Vite Vite - Vite Improper Encoding or Escaping of Output Vulnerability | Remote code execution | 2026-12-14 | 2% |
+| [CVE-2026-140097](https://www.cve.org/CVERecord?id=CVE-2026-140097) | Vite Vite - Vite Improper Encoding or Escaping of Output Vulnerability | Remote code execution | 2026-12-14 | 4% |
 | [CVE-2026-147577](https://www.cve.org/CVERecord?id=CVE-2026-147577) | Fortinet FortiAnalyzer and FortiManager - Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability | Authentication bypass | 2026-12-13 | 4% |
 | [CVE-2026-136858](https://www.cve.org/CVERecord?id=CVE-2026-136858) | JetBrains TeamCity - JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability | Actively exploited | 2026-12-13 | 11% |
-| [CVE-2026-105519](https://www.cve.org/CVERecord?id=CVE-2026-105519) | Microsoft Windows - Microsoft Windows Improper Resolution of Path Equivalence Vulnerability | Actively exploited | 2026-12-13 | 9% |
+| [CVE-2026-105519](https://www.cve.org/CVERecord?id=CVE-2026-105519) | Microsoft Windows - Microsoft Windows Improper Resolution of Path Equivalence Vulnerability | Actively exploited | 2026-12-13 | 55% |
 | [CVE-2026-0342](https://www.cve.org/CVERecord?id=CVE-2026-0342) | Palo Alto Networks PAN-OS - Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability | Actively exploited | 2026-12-24 | 2% |
-| [CVE-2026-52910](https://www.cve.org/CVERecord?id=CVE-2026-52910) | Linux Kernel - Linux Kernel BPF Reuseport Race Condition Vulnerability | Remote code execution | 2026-12-12 | 0% |
+| [CVE-2026-52910](https://www.cve.org/CVERecord?id=CVE-2026-52910) | Linux Kernel - Linux Kernel BPF Reuseport Race Condition Vulnerability | Remote code execution | 2026-12-12 | 1% |
 | [CVE-2026-23871](https://www.cve.org/CVERecord?id=CVE-2026-23871) | Meta Platforms WhatsApp - Meta Platforms WhatsApp Improper Input Validation Vulnerability | Actively exploited | 2026-12-23 | 2% |
 | [CVE-2026-145717](https://www.cve.org/CVERecord?id=CVE-2026-145717) | F5 BIG-IP APM - F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability | Actively exploited | 2026-12-12 | 12% |
 | [CVE-2026-144435](https://www.cve.org/CVERecord?id=CVE-2026-144435) | F5 AI Guardrails and Red Team - F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability | Server-side request forgery | 2026-12-23 | 2% |
@@ -59,7 +59,7 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1826. New KEV this week: 
 | [CVE-2026-133968](https://www.cve.org/CVERecord?id=CVE-2026-133968) | Project MONAI MONAI Label - Project MONAI MONAI Label Path Traversal Vulnerability | Remote code execution | 2026-11-26 | 78% |
 | [CVE-2026-76466](https://www.cve.org/CVERecord?id=CVE-2026-76466) | Cisco Expressway Series - Cisco Expressway Series Use of Hard-coded Credentials Vulnerability | Hard-coded credentials | 2026-11-23 | 3% |
 | [CVE-2026-129448](https://www.cve.org/CVERecord?id=CVE-2026-129448) | Apache Roller - Apache Roller Deserialization of Untrusted Data Vulnerability | Remote code execution | 2026-11-23 | 52% |
-| [CVE-2026-123890](https://www.cve.org/CVERecord?id=CVE-2026-123890) | Broadcom VMware vCenter - VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2026-11-23 | 5% |
+| [CVE-2026-123890](https://www.cve.org/CVERecord?id=CVE-2026-123890) | Broadcom VMware vCenter - VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2026-11-23 | 14% |
 | [CVE-2025-42884](https://www.cve.org/CVERecord?id=CVE-2025-42884) | SAP NetWeaver - SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability | Query injection | 2026-11-23 | 1% |
 | [CVE-2026-90817](https://www.cve.org/CVERecord?id=CVE-2026-90817) | Vanderbilt University Research Electronic Data Capture (REDCap) - Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability | Remote code execution | 2026-11-21 | 34% |
 | [CVE-2026-90436](https://www.cve.org/CVERecord?id=CVE-2026-90436) | Apache Axis - Apache Axis Unsafe Reflection Vulnerability | Remote code execution | 2026-11-21 | 68% |
@@ -153,7 +153,7 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1826. New KEV this week: 
 |---|---|---|
 | [CVE-2025-53771](https://www.cve.org/CVERecord?id=CVE-2025-53771) | Microsoft Microsoft SharePoint Enterprise Server 2016 - Microsoft SharePoint Server Spoofing Vulnerability | 100% |
 | [CVE-2026-43284](https://www.cve.org/CVERecord?id=CVE-2026-43284) | Linux Linux - xfrm: esp: avoid in-place decrypt on shared skb frags | 99% |
-| [CVE-2025-59528](https://www.cve.org/CVERecord?id=CVE-2025-59528) | FlowiseAI Flowise - Flowise has Remote Code Execution vulnerability | 93% |
+| [CVE-2025-59528](https://www.cve.org/CVERecord?id=CVE-2025-59528) | FlowiseAI Flowise - Flowise has Remote Code Execution vulnerability | 94% |
 | [CVE-2026-43500](https://www.cve.org/CVERecord?id=CVE-2026-43500) | Linux Linux - rxrpc: Also unshare DATA/RESPONSE packets when paged frags are present | 93% |
 
 ## Notable incidents & breaches (curated)
