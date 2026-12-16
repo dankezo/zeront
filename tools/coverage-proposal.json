@@ -1,10 +1,10 @@
 {
  "schema": "zeront-coverage-proposal/1",
- "generated_at": "2026-12-16T12:34:02Z",
+ "generated_at": "2026-12-16T21:53:50Z",
  "generator": "tools/gen_coverage.py (NVD CPE -> feed match rules)",
  "scope": "all",
- "examined": 1831,
- "rules_generated": 25,
+ "examined": 1853,
+ "rules_generated": 26,
  "rules": [
   {
    "cve": "CVE-2016-10033",
@@ -675,6 +675,39 @@
     "note_vi": "Tự suy ra từ dữ liệu CPE của NVD. Phiên bản trên banner nằm trong dải này chỉ có nghĩa là khớp dải bị ảnh hưởng - chưa đủ kết luận lỗi khai thác được tại trang này; cần đối chiếu thông báo của hãng về điều kiện kèm theo và bản vá.",
     "note_en": "Auto-derived from NVD CPE data. A banner version inside this range fits the affected range - it does not by itself prove the flaw is exploitable on this site; check the vendor advisory for preconditions and the fixed release.",
     "source_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2021-42013"
+   }
+  },
+  {
+   "cve": "CVE-2024-38474",
+   "kev": {
+    "vendor": "Apache",
+    "product": "HTTP Server",
+    "name": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "apache:http_server"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "Substitution encoding issue in mod_rewrite in Apache HTTP Server 2.4.59 and earlier allows attacker to execute scripts in\ndirectories permitted by the configuration but not directly reachable by any URL or source disclosure of scripts meant to only to be executed as CGI.\n\nUsers are recommended to up",
+    "cpe_products_seen_all_parts": [
+     "a:apache:http_server",
+     "o:netapp:clustered_data_ontap"
+    ],
+    "fixed_from_nvd": [
+     "2.4.60"
+    ],
+    "cpe_product_used": "apache:http_server"
+   },
+   "match": {
+    "type": "server-version",
+    "product": "Apache",
+    "affected_range": ">=2.4.0 <2.4.60",
+    "certainty": "version-match",
+    "note_vi": "Tự suy ra từ dữ liệu CPE của NVD. Phiên bản trên banner nằm trong dải này chỉ có nghĩa là khớp dải bị ảnh hưởng - chưa đủ kết luận lỗi khai thác được tại trang này; cần đối chiếu thông báo của hãng về điều kiện kèm theo và bản vá.",
+    "note_en": "Auto-derived from NVD CPE data. A banner version inside this range fits the affected range - it does not by itself prove the flaw is exploitable on this site; check the vendor advisory for preconditions and the fixed release.",
+    "source_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474"
    }
   },
   {
@@ -25922,6 +25955,47 @@
    "reason_detail": "CPEs are OS/hardware parts only, no application CPE: o:linux:linux_kernel, o:netapp:h300e_firmware, o:netapp:h300s_firmware, o:netapp:h410c_firmware, o:netapp:h410s_firmware, o:netapp:h500e_firmware"
   },
   {
+   "cve": "CVE-2022-0342",
+   "kev": {
+    "vendor": "Zyxel",
+    "product": "Multiple Firewalls",
+    "name": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [],
+    "dropped": [],
+    "nvd_description_excerpt": "An authentication bypass vulnerability in the CGI program of Zyxel USG/ZyWALL series firmware versions 4.20 through 4.70, USG FLEX series firmware versions 4.50 through 5.20, ATP series firmware versions 4.32 through 5.20, VPN series firmware versions 4.30 through 5.20, and NSG series firmware versi",
+    "cpe_products_seen_all_parts": [
+     "o:zyxel:atp100_firmware",
+     "o:zyxel:atp100w_firmware",
+     "o:zyxel:atp200_firmware",
+     "o:zyxel:atp500_firmware",
+     "o:zyxel:atp700_firmware",
+     "o:zyxel:atp800_firmware",
+     "o:zyxel:nsg300_firmware",
+     "o:zyxel:usg40_firmware",
+     "o:zyxel:usg40w_firmware",
+     "o:zyxel:usg60_firmware",
+     "o:zyxel:usg60w_firmware",
+     "o:zyxel:usg_flex_100_firmware",
+     "o:zyxel:usg_flex_100w_firmware",
+     "o:zyxel:usg_flex_200_firmware",
+     "o:zyxel:usg_flex_500_firmware",
+     "o:zyxel:usg_flex_700_firmware",
+     "o:zyxel:vpn1000_firmware",
+     "o:zyxel:vpn100_firmware",
+     "o:zyxel:vpn300_firmware",
+     "o:zyxel:vpn50_firmware",
+     "o:zyxel:zywall_1100_firmware",
+     "o:zyxel:zywall_110_firmware",
+     "o:zyxel:zywall_310_firmware"
+    ]
+   },
+   "reason": "no-application-cpe",
+   "reason_detail": "CPEs are OS/hardware parts only, no application CPE: o:zyxel:atp100_firmware, o:zyxel:atp100w_firmware, o:zyxel:atp200_firmware, o:zyxel:atp500_firmware, o:zyxel:atp700_firmware, o:zyxel:atp800_firmware"
+  },
+  {
    "cve": "CVE-2022-0492",
    "kev": {
     "vendor": "Linux",
@@ -27699,6 +27773,28 @@
    "reason_detail": "CPE products present but none are banner/generator visible: veeam:veeam_backup_&_replication"
   },
   {
+   "cve": "CVE-2022-26771",
+   "kev": {
+    "vendor": "Apple",
+    "product": "Multiple Products",
+    "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [],
+    "dropped": [],
+    "nvd_description_excerpt": "A memory corruption issue was addressed with improved state management. This issue is fixed in watchOS 8.6, tvOS 15.5, iOS 15.5 and iPadOS 15.5. A malicious application may be able to execute arbitrary code with kernel privileges.",
+    "cpe_products_seen_all_parts": [
+     "o:apple:ipados",
+     "o:apple:iphone_os",
+     "o:apple:tvos",
+     "o:apple:watchos"
+    ]
+   },
+   "reason": "no-application-cpe",
+   "reason_detail": "CPEs are OS/hardware parts only, no application CPE: o:apple:ipados, o:apple:iphone_os, o:apple:tvos, o:apple:watchos"
+  },
+  {
    "cve": "CVE-2022-26871",
    "kev": {
     "vendor": "Trend Micro",
@@ -28220,6 +28316,30 @@
    },
    "reason": "no-banner-product",
    "reason_detail": "CPE products present but none are banner/generator visible: sophos:firewall"
+  },
+  {
+   "cve": "CVE-2022-32793",
+   "kev": {
+    "vendor": "Apple",
+    "product": "Multiple Products",
+    "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [],
+    "dropped": [],
+    "nvd_description_excerpt": "Multiple out-of-bounds write issues were addressed with improved bounds checking. This issue is fixed in macOS Monterey 12.5, watchOS 8.7, tvOS 15.6, iOS 15.6 and iPadOS 15.6. An app may be able to disclose kernel memory.",
+    "cpe_products_seen_all_parts": [
+     "o:apple:ipados",
+     "o:apple:iphone_os",
+     "o:apple:macos",
+     "o:apple:tvos",
+     "o:apple:watchos",
+     "o:fedoraproject:fedora"
+    ]
+   },
+   "reason": "no-application-cpe",
+   "reason_detail": "CPEs are OS/hardware parts only, no application CPE: o:apple:ipados, o:apple:iphone_os, o:apple:macos, o:apple:tvos, o:apple:watchos, o:fedoraproject:fedora"
   },
   {
    "cve": "CVE-2022-32893",
@@ -33690,6 +33810,33 @@
    "reason_detail": "CPE products present but none are banner/generator visible: acronis:cyber_infrastructure"
   },
   {
+   "cve": "CVE-2023-45648",
+   "kev": {
+    "vendor": "Apache",
+    "product": "Tomcat",
+    "name": "Apache Tomcat Improper Input Validation Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "apache:tomcat",
+     "netapp:brocade_san_navigator",
+     "netapp:ontap_tools"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "Improper Input Validation vulnerability in Apache Tomcat.Tomcat from 11.0.0-M1 through 11.0.0-M11, from 10.1.0-M1 through 10.1.13, from 9.0.0-M1 through 9.0.81 and from 8.5.0 through 8.5.93 did not correctly parse HTTP trailer headers. A specially \ncrafted, invalid trailer header could cause Tomcat ",
+    "cpe_products_seen_all_parts": [
+     "a:apache:tomcat",
+     "a:netapp:brocade_san_navigator",
+     "a:netapp:ontap_tools",
+     "o:debian:debian_linux",
+     "o:netapp:bootstrap_os"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: apache:tomcat, netapp:brocade_san_navigator, netapp:ontap_tools"
+  },
+  {
    "cve": "CVE-2023-45727",
    "kev": {
     "vendor": "North Grid",
@@ -35440,6 +35587,29 @@
    "reason_detail": "CPE products present but none are banner/generator visible: checkpoint:cloudguard_network_security"
   },
   {
+   "cve": "CVE-2024-25608",
+   "kev": {
+    "vendor": "Liferay",
+    "product": "Portal and DXP",
+    "name": "Liferay Portal and DXP Open Redirect Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "liferay:digital_experience_platform",
+     "liferay:liferay_portal"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "HtmlUtil.escapeRedirect in Liferay Portal 7.2.0 through 7.4.3.18, and older unsupported versions, and Liferay DXP 7.4 before update 19, 7.3 before update 4, 7.2 before fix pack 19, and older unsupported versions can be circumvented by using the 'REPLACEMENT CHARACTER' (U+FFFD), which allows remote a",
+    "cpe_products_seen_all_parts": [
+     "a:liferay:digital_experience_platform",
+     "a:liferay:liferay_portal"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: liferay:digital_experience_platform, liferay:liferay_portal"
+  },
+  {
    "cve": "CVE-2024-26169",
    "kev": {
     "vendor": "Microsoft",
@@ -35846,6 +36016,28 @@
    "reason_detail": "CPEs are OS/hardware parts only, no application CPE: o:microsoft:windows_10_1507, o:microsoft:windows_10_1607, o:microsoft:windows_10_1809, o:microsoft:windows_10_21h2, o:microsoft:windows_10_22h2, o:microsoft:windows_11_21h2"
   },
   {
+   "cve": "CVE-2024-3157",
+   "kev": {
+    "vendor": "Google",
+    "product": "Chromium",
+    "name": "Google Chromium Out-of-Bounds Write Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "google:chrome"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "Out of bounds memory access in Compositing in Google Chrome prior to 123.0.6312.122 allowed a remote attacker who had compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. (Chromium security severity: High)",
+    "cpe_products_seen_all_parts": [
+     "a:google:chrome",
+     "o:fedoraproject:fedora"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: google:chrome"
+  },
+  {
    "cve": "CVE-2024-32113",
    "kev": {
     "vendor": "Apache",
@@ -36146,6 +36338,27 @@
    },
    "reason": "no-banner-product",
    "reason_detail": "CPE products present but none are banner/generator visible: vmware:cloud_foundation"
+  },
+  {
+   "cve": "CVE-2024-37152",
+   "kev": {
+    "vendor": "Argo Project",
+    "product": "Argo CD",
+    "name": "Argo Project Argo CD Improper Authentication Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "argoproj:argo_cd"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "Argo CD is a declarative, GitOps continuous delivery tool for Kubernetes. The vulnerability allows unauthorized access to the sensitive settings exposed by  /api/v1/settings endpoint without authentication. All sensitive settings are hidden except passwordPattern. This vulnerability is fixed in 2.11",
+    "cpe_products_seen_all_parts": [
+     "a:argoproj:argo_cd"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: argoproj:argo_cd"
   },
   {
    "cve": "CVE-2024-37383",
@@ -40333,6 +40546,27 @@
    "reason_detail": "CPEs are OS/hardware parts only, no application CPE: o:microsoft:windows_10_1507, o:microsoft:windows_10_1607, o:microsoft:windows_10_1809, o:microsoft:windows_10_21h2, o:microsoft:windows_10_22h2, o:microsoft:windows_11_22h2"
   },
   {
+   "cve": "CVE-2025-29927",
+   "kev": {
+    "vendor": "Vercel",
+    "product": "Next.js",
+    "name": "Vercel Next.js Improper Authorization Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "vercel:next.js"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "Next.js is a React framework for building full-stack web applications. Starting in version 1.11.4 and prior to versions 12.3.5, 13.5.9, 14.2.25, and 15.2.3, it is possible to bypass authorization checks within a Next.js application, if the authorization check occurs in middleware. If patching to a s",
+    "cpe_products_seen_all_parts": [
+     "a:vercel:next.js"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: vercel:next.js"
+  },
+  {
    "cve": "CVE-2025-30066",
    "kev": {
     "vendor": "tj-actions",
@@ -41249,6 +41483,27 @@
    "reason_detail": "CPE products present but none are banner/generator visible: sonicwall:sma8200v"
   },
   {
+   "cve": "CVE-2025-4123",
+   "kev": {
+    "vendor": "Grafana",
+    "product": "Grafana",
+    "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "grafana:grafana"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "A cross-site scripting (XSS) vulnerability exists in Grafana caused by combining a client path traversal and open redirect. This allows attackers to redirect users to a website that hosts a frontend plugin that will execute arbitrary JavaScript. This vulnerability does not require editor permissions",
+    "cpe_products_seen_all_parts": [
+     "a:grafana:grafana"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: grafana:grafana"
+  },
+  {
    "cve": "CVE-2025-41244",
    "kev": {
     "vendor": "Broadcom",
@@ -41484,6 +41739,29 @@
    "reason_detail": "CPE products present but none are banner/generator visible: apple:safari"
   },
   {
+   "cve": "CVE-2025-4388",
+   "kev": {
+    "vendor": "Liferay",
+    "product": "Portal and DXP",
+    "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "liferay:digital_experience_platform",
+     "liferay:liferay_portal"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "A reflected cross-site scripting (XSS) vulnerability in the Liferay Portal 7.4.0 through 7.4.3.131, and Liferay DXP 2024.Q4.0 through 2024.Q4.5, 2024.Q3.1 through 2024.Q3.13, 2024.Q2.0 through 2024.Q2.13, 2024.Q1.1 through 2024.Q1.12, 7.4 GA through update 92 allows an remote non-authenticated attac",
+    "cpe_products_seen_all_parts": [
+     "a:liferay:digital_experience_platform",
+     "a:liferay:liferay_portal"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: liferay:digital_experience_platform, liferay:liferay_portal"
+  },
+  {
    "cve": "CVE-2025-4427",
    "kev": {
     "vendor": "Ivanti",
@@ -41526,6 +41804,29 @@
    "reason_detail": "CPE products present but none are banner/generator visible: ivanti:endpoint_manager_mobile"
   },
   {
+   "cve": "CVE-2025-4576",
+   "kev": {
+    "vendor": "Liferay",
+    "product": "Portal and DXP",
+    "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "liferay:digital_experience_platform",
+     "liferay:liferay_portal"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "A reflected cross-site scripting (XSS) vulnerability in the Liferay Portal 7.4.0 through 7.4.3.133, and Liferay DXP 2025.Q1.0 through 2025.Q1.4 ,2024.Q4.0 through 2024.Q4.7, 2024.Q3.1 through 2024.Q3.13, 2024.Q2.0 through 2024.Q2.13, 2024.Q1.1 through 2024.Q1.15, 7.4 GA through update 92 allows an r",
+    "cpe_products_seen_all_parts": [
+     "a:liferay:digital_experience_platform",
+     "a:liferay:liferay_portal"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: liferay:digital_experience_platform, liferay:liferay_portal"
+  },
+  {
    "cve": "CVE-2025-4632",
    "kev": {
     "vendor": "Samsung",
@@ -41545,6 +41846,28 @@
    },
    "reason": "no-banner-product",
    "reason_detail": "CPE products present but none are banner/generator visible: samsung:magicinfo_9_server"
+  },
+  {
+   "cve": "CVE-2025-46337",
+   "kev": {
+    "vendor": "ADOdb",
+    "product": "ADOdb",
+    "name": "ADOdb SQL Injection Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "adodb_project:adodb"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "ADOdb is a PHP database class library that provides abstractions for performing queries and managing databases. Prior to version 5.22.9, improper escaping of a query parameter may allow an attacker to execute arbitrary SQL statements when the code using ADOdb connects to a PostgreSQL database and ca",
+    "cpe_products_seen_all_parts": [
+     "a:adodb_project:adodb",
+     "o:debian:debian_linux"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: adodb_project:adodb"
   },
   {
    "cve": "CVE-2025-47729",
@@ -42072,6 +42395,27 @@
    },
    "reason": "no-banner-product",
    "reason_detail": "CPE products present but none are banner/generator visible: adobe:commerce, adobe:commerce_b2b, adobe:magento"
+  },
+  {
+   "cve": "CVE-2025-54249",
+   "kev": {
+    "vendor": "Adobe",
+    "product": "Experience Manager",
+    "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "adobe:experience_manager"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "Adobe Experience Manager versions 6.5.23.0 and earlier are affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in a Security feature bypass. A low-privileged attacker could leverage this vulnerability to manipulate server-side requests and bypass security controls allowi",
+    "cpe_products_seen_all_parts": [
+     "a:adobe:experience_manager"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: adobe:experience_manager"
   },
   {
    "cve": "CVE-2025-54253",
@@ -43978,6 +44322,27 @@
    "reason_detail": "CPE products present but none are banner/generator visible: ivanti:connect_secure"
   },
   {
+   "cve": "CVE-2026-120017",
+   "kev": {
+    "vendor": "SAP",
+    "product": "NetWeaver AS ABAP and ABAP Platform",
+    "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "sap:netweaver_application_server_abap"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts",
+    "cpe_products_seen_all_parts": [
+     "a:sap:netweaver_application_server_abap"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: sap:netweaver_application_server_abap"
+  },
+  {
    "cve": "CVE-2026-120705",
    "kev": {
     "vendor": "OSGeo",
@@ -44251,6 +44616,28 @@
    },
    "reason": "no-banner-product",
    "reason_detail": "CPE products present but none are banner/generator visible: apache:roller"
+  },
+  {
+   "cve": "CVE-2026-131524",
+   "kev": {
+    "vendor": "Cisco",
+    "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+    "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "cisco:secure_firewall_threat_defense"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper ",
+    "cpe_products_seen_all_parts": [
+     "a:cisco:secure_firewall_threat_defense",
+     "o:cisco:adaptive_security_appliance_software"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: cisco:secure_firewall_threat_defense"
   },
   {
    "cve": "CVE-2026-131530",
@@ -44585,6 +44972,27 @@
    "reason_detail": "CPE products present but none are banner/generator visible: onlyoffice:onlyoffice"
   },
   {
+   "cve": "CVE-2026-142383",
+   "kev": {
+    "vendor": "Fortinet",
+    "product": "FortiWeb",
+    "name": "Fortinet FortiWeb Path Traversal Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "fortinet:fortiweb"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute",
+    "cpe_products_seen_all_parts": [
+     "a:fortinet:fortiweb"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: fortinet:fortiweb"
+  },
+  {
    "cve": "CVE-2026-142748",
    "kev": {
     "vendor": "Microsoft",
@@ -44650,6 +45058,21 @@
    },
    "reason": "no-banner-product",
    "reason_detail": "CPE products present but none are banner/generator visible: microsoft:exchange_server, microsoft:exchange_server_subscription_edition"
+  },
+  {
+   "cve": "CVE-2026-145705",
+   "kev": {
+    "vendor": "Microsoft",
+    "product": "Windows",
+    "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [],
+    "dropped": []
+   },
+   "reason": "no-nvd-record",
+   "reason_detail": "NVD API returned no record"
   },
   {
    "cve": "CVE-2026-145717",
@@ -46827,6 +47250,67 @@
    "reason_detail": "CPE products present but none are banner/generator visible: microsoft:malware_protection_engine"
   },
   {
+   "cve": "CVE-2026-41225",
+   "kev": {
+    "vendor": "F5",
+    "product": "BIG-IP",
+    "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "f5:big-ip_access_policy_manager",
+     "f5:big-ip_advanced_firewall_manager",
+     "f5:big-ip_advanced_web_application_firewall",
+     "f5:big-ip_analytics",
+     "f5:big-ip_application_acceleration_manager",
+     "f5:big-ip_application_security_manager",
+     "f5:big-ip_application_visibility_and_reporting",
+     "f5:big-ip_automation_toolchain",
+     "f5:big-ip_carrier-grade_nat",
+     "f5:big-ip_container_ingress_services",
+     "f5:big-ip_ddos_hybrid_defender",
+     "f5:big-ip_domain_name_system",
+     "f5:big-ip_edge_gateway",
+     "f5:big-ip_fraud_protection_service",
+     "f5:big-ip_global_traffic_manager",
+     "f5:big-ip_link_controller",
+     "f5:big-ip_local_traffic_manager",
+     "f5:big-ip_policy_enforcement_manager",
+     "f5:big-ip_ssl_orchestrator",
+     "f5:big-ip_webaccelerator",
+     "f5:big-ip_websafe"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "A vulnerability exists in iControl REST where a highly privileged, authenticated attacker with at least the Manager role can create configuration objects that allow running arbitrary commands.\n\n Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+    "cpe_products_seen_all_parts": [
+     "a:f5:big-ip_access_policy_manager",
+     "a:f5:big-ip_advanced_firewall_manager",
+     "a:f5:big-ip_advanced_web_application_firewall",
+     "a:f5:big-ip_analytics",
+     "a:f5:big-ip_application_acceleration_manager",
+     "a:f5:big-ip_application_security_manager",
+     "a:f5:big-ip_application_visibility_and_reporting",
+     "a:f5:big-ip_automation_toolchain",
+     "a:f5:big-ip_carrier-grade_nat",
+     "a:f5:big-ip_container_ingress_services",
+     "a:f5:big-ip_ddos_hybrid_defender",
+     "a:f5:big-ip_domain_name_system",
+     "a:f5:big-ip_edge_gateway",
+     "a:f5:big-ip_fraud_protection_service",
+     "a:f5:big-ip_global_traffic_manager",
+     "a:f5:big-ip_link_controller",
+     "a:f5:big-ip_local_traffic_manager",
+     "a:f5:big-ip_policy_enforcement_manager",
+     "a:f5:big-ip_ssl_orchestrator",
+     "a:f5:big-ip_webaccelerator",
+     "a:f5:big-ip_websafe"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: f5:big-ip_access_policy_manager, f5:big-ip_advanced_firewall_manager, f5:big-ip_advanced_web_application_firewall, f5:big-ip_analytics, f5:big-ip_application_acceleration_manager, f5:big-ip_application_security_manager"
+  },
+  {
    "cve": "CVE-2026-41709",
    "kev": {
     "vendor": "Broadcom",
@@ -47988,6 +48472,48 @@
    "reason_detail": "CPE products present but none are banner/generator visible: balbooa:forms"
   },
   {
+   "cve": "CVE-2026-58072",
+   "kev": {
+    "vendor": "Veeam",
+    "product": "Service Provider Console",
+    "name": "Veeam Service Provider Console Path Traversal Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "veeam:veeam_service_provider_console"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.",
+    "cpe_products_seen_all_parts": [
+     "a:veeam:veeam_service_provider_console"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: veeam:veeam_service_provider_console"
+  },
+  {
+   "cve": "CVE-2026-58073",
+   "kev": {
+    "vendor": "Veeam",
+    "product": "Service Provider Console",
+    "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "veeam:veeam_service_provider_console"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to impersonate a managed agent andobtain that agent's credentials.",
+    "cpe_products_seen_all_parts": [
+     "a:veeam:veeam_service_provider_console"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: veeam:veeam_service_provider_console"
+  },
+  {
    "cve": "CVE-2026-58644",
    "kev": {
     "vendor": "Microsoft",
@@ -49008,6 +49534,27 @@
    },
    "reason": "no-banner-product",
    "reason_detail": "CPE products present but none are banner/generator visible: n-able:n-central"
+  },
+  {
+   "cve": "CVE-2026-86934",
+   "kev": {
+    "vendor": "Claris",
+    "product": "FileMaker Server",
+    "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+    "added": "2026-12-16"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "claris:filemaker_server"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "An authorization bypass vulnerability in the FileMaker Server Web Publishing Engine allowed requests containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface. This vulnerability is addressed in FileMaker Server ",
+    "cpe_products_seen_all_parts": [
+     "a:claris:filemaker_server"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: claris:filemaker_server"
   },
   {
    "cve": "CVE-2026-86950",

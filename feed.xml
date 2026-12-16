@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Wed, 16 Dec 2026 19:43:57 +0000</lastBuildDate>
+ <lastBuildDate>Wed, 16 Dec 2026 21:53:51 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -53,6 +53,13 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-41225</guid>
    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
    <description>F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.</description>
+  </item>
+  <item>
+   <title>CVE-2026-145705 - Microsoft Windows: Microsoft Windows Out-of-bounds Read Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-145705</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-145705</guid>
+   <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.</description>
   </item>
   <item>
    <title>CVE-2026-142383 - Fortinet FortiWeb: Fortinet FortiWeb Path Traversal Vulnerability</title>
@@ -720,13 +727,6 @@
    <description>Plex Media Server contains a server-side request forgery (SSRF) vulnerability which could allow an attacker using any X-Plex-Token value to include a full URL in the 'protocol' parameter and force the Plex server to POST to the attacker's c</description>
   </item>
   <item>
-   <title>CVE-2026-110936 - Siemens Software Center: Siemens Software Center Uncontrolled Search Path Element Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-110936</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-110936</guid>
-   <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-   <description>Siemens Software Center contains an uncontrolled search path element vulnerability that could allow an authenticated local attacker to place a specially crafted DLL in a directory that the application searches, leading to arbitrary code exe</description>
-  </item>
-  <item>
    <title>[Incident] Cisco Secure Firewall Adaptive Security Appliance (ASA)... (CVE-2026-131524): exploitation in the wild reported</title>
    <link>https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html</link>
    <guid>https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html</guid>
@@ -769,6 +769,13 @@
    <description>2 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-140097 (Vite Improper Encoding or Escaping of Output Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
+   <title>[Incident] Microsoft Windows (CVE-2026-145705): exploitation in the wild reported</title>
+   <link>https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html</link>
+   <guid>https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html</guid>
+   <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-145705 (Microsoft Windows Out-of-bounds Read Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+  </item>
+  <item>
    <title>[Incident] Microsoft Windows (CVE-2026-105519): exploitation in the wild reported</title>
    <link>https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html</link>
    <guid>https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html</guid>
@@ -802,12 +809,5 @@
    <guid>https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/</guid>
    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
    <description>Attackers gained unauthorised access to the Australian supermarket giant's customer database: names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers. Credit card details, bank data and passwords were not affected, per the company.</description>
-  </item>
-  <item>
-   <title>[Incident] G.SKILL website hacked, software downloads push a Windows backdoor</title>
-   <link>https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</link>
-   <guid>https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</guid>
-   <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-   <description>Download links on the official gskill.com were altered to point to a lookalike domain, gskill.cfd (registered Dec 1), serving installers disguised as Trident Z Lighting Control with a Windows backdoor. Avoid downloading G.SKILL software until the company confirms the links are safe.</description>
   </item>
 </channel></rss>
