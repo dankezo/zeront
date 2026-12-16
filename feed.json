@@ -1,19 +1,19 @@
 {
  "schema": "zeront-feed/2",
- "generated_at": "2026-12-15T03:51:01Z",
+ "generated_at": "2026-12-16T00:33:18Z",
  "generator": "zeront (by SecuScan)",
  "kev_source": "live",
- "kev_catalog_released": "2026-12-11T20:18:40.5654Z",
+ "kev_catalog_released": "2026-12-15T17:48:53.3599Z",
  "data_policy": "Aggregates only. Individual websites are never named or scored in public data.",
  "stats": {
   "sites_tracked_vn": 61169,
   "warnings_sent": 808,
   "replies_received": 76,
-  "kev_total": 1826,
-  "kev_new_this_week": 11,
+  "kev_total": 1828,
+  "kev_new_this_week": 13,
   "kev_recent_count": 100,
-  "kev_recent_newest_added": "2026-12-11",
-  "kev_recent_oldest_added": "2026-09-27",
+  "kev_recent_newest_added": "2026-12-15",
+  "kev_recent_oldest_added": "2026-09-29",
   "aggregates_updated": "2026-11-23"
  },
  "featured": [
@@ -85,21 +85,55 @@
  ],
  "kev_recent": [
   {
+   "cve": "CVE-2026-142119",
+   "vendor": "ONLYOFFICE",
+   "product": "Workspace",
+   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "added": "2026-12-15",
+   "due": "2026-12-18",
+   "due_in_days": 2,
+   "ransomware": "Unknown",
+   "desc": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthentica",
+   "impact_vi": "Đang bị khai thác thật",
+   "impact_en": "Actively exploited",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-142119",
+   "epss": 0.0586,
+   "epss_pct": 93.5
+  },
+  {
+   "cve": "CVE-2026-123903",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter Server",
+   "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "added": "2026-12-15",
+   "due": "2026-12-18",
+   "due_in_days": 2,
+   "ransomware": "Unknown",
+   "desc": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unaut",
+   "impact_vi": "Vượt qua đăng nhập",
+   "impact_en": "Authentication bypass",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-123903",
+   "epss": 0.2071,
+   "epss_pct": 97.6
+  },
+  {
    "cve": "CVE-2026-140097",
    "vendor": "Vite",
    "product": "Vite",
    "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
    "added": "2026-12-11",
    "due": "2026-12-14",
-   "due_in_days": -1,
+   "due_in_days": -2,
    "ransomware": "Unknown",
    "desc": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-140097",
-   "epss": 0.0426,
-   "epss_pct": 91.6
+   "epss": 0.0478,
+   "epss_pct": 92.3
   },
   {
    "cve": "CVE-2026-147577",
@@ -108,7 +142,7 @@
    "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
    "added": "2026-12-10",
    "due": "2026-12-13",
-   "due_in_days": -2,
+   "due_in_days": -3,
    "ransomware": "Unknown",
    "desc": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
    "impact_vi": "Vượt qua đăng nhập",
@@ -116,7 +150,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-147577",
    "epss": 0.04,
-   "epss_pct": 91.1
+   "epss_pct": 91.0
   },
   {
    "cve": "CVE-2026-136858",
@@ -125,15 +159,15 @@
    "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
    "added": "2026-12-10",
    "due": "2026-12-13",
-   "due_in_days": -2,
+   "due_in_days": -3,
    "ransomware": "Unknown",
    "desc": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Suc",
    "impact_vi": "Đang bị khai thác thật",
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-136858",
-   "epss": 0.1079,
-   "epss_pct": 96.1
+   "epss": 0.685,
+   "epss_pct": 99.4
   },
   {
    "cve": "CVE-2026-105519",
@@ -142,15 +176,15 @@
    "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
    "added": "2026-12-10",
    "due": "2026-12-13",
-   "due_in_days": -2,
+   "due_in_days": -3,
    "ransomware": "Unknown",
    "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected app",
    "impact_vi": "Đang bị khai thác thật",
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-105519",
-   "epss": 0.5547,
-   "epss_pct": 99.1
+   "epss": 0.8794,
+   "epss_pct": 99.8
   },
   {
    "cve": "CVE-2026-0342",
@@ -159,7 +193,7 @@
    "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
    "added": "2026-12-10",
    "due": "2026-12-24",
-   "due_in_days": 9,
+   "due_in_days": 8,
    "ransomware": "Unknown",
    "desc": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthor",
    "impact_vi": "Đang bị khai thác thật",
@@ -167,7 +201,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-0342",
    "epss": 0.0161,
-   "epss_pct": 77.2
+   "epss_pct": 77.1
   },
   {
    "cve": "CVE-2026-52910",
@@ -176,7 +210,7 @@
    "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
    "added": "2026-12-09",
    "due": "2026-12-12",
-   "due_in_days": -3,
+   "due_in_days": -4,
    "ransomware": "Unknown",
    "desc": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corrupt",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -184,7 +218,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-52910",
    "epss": 0.0066,
-   "epss_pct": 53.5
+   "epss_pct": 53.4
   },
   {
    "cve": "CVE-2026-23871",
@@ -193,15 +227,15 @@
    "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
    "added": "2026-12-09",
    "due": "2026-12-23",
-   "due_in_days": 8,
+   "due_in_days": 7,
    "ransomware": "Unknown",
    "desc": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad",
    "impact_vi": "Đang bị khai thác thật",
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-23871",
-   "epss": 0.0159,
-   "epss_pct": 76.9
+   "epss": 0.0266,
+   "epss_pct": 86.4
   },
   {
    "cve": "CVE-2026-145717",
@@ -210,7 +244,7 @@
    "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
    "added": "2026-12-09",
    "due": "2026-12-12",
-   "due_in_days": -3,
+   "due_in_days": -4,
    "ransomware": "Unknown",
    "desc": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated",
    "impact_vi": "Đang bị khai thác thật",
@@ -218,7 +252,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-145717",
    "epss": 0.1246,
-   "epss_pct": 96.5
+   "epss_pct": 96.4
   },
   {
    "cve": "CVE-2026-144435",
@@ -227,15 +261,15 @@
    "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
    "added": "2026-12-09",
    "due": "2026-12-23",
-   "due_in_days": 8,
+   "due_in_days": 7,
    "ransomware": "Unknown",
    "desc": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrativ",
    "impact_vi": "Lừa máy chủ gọi vào mạng nội bộ",
    "impact_en": "Server-side request forgery",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-144435",
-   "epss": 0.0249,
-   "epss_pct": 85.5
+   "epss": 0.051,
+   "epss_pct": 92.7
   },
   {
    "cve": "CVE-2026-142748",
@@ -244,7 +278,7 @@
    "name": "Microsoft .NET Framework Code Injection Vulnerability",
    "added": "2026-12-09",
    "due": "2026-12-12",
-   "due_in_days": -3,
+   "due_in_days": -4,
    "ransomware": "Known",
    "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affecte",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -261,7 +295,7 @@
    "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
    "added": "2026-12-09",
    "due": "2026-12-12",
-   "due_in_days": -3,
+   "due_in_days": -4,
    "ransomware": "Unknown",
    "desc": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can",
    "impact_vi": "Đang bị khai thác thật",
@@ -269,7 +303,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-131530",
    "epss": 0.0997,
-   "epss_pct": 95.9
+   "epss_pct": 95.8
   },
   {
    "cve": "CVE-2026-145693",
@@ -278,7 +312,7 @@
    "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
    "added": "2026-12-07",
    "due": "2026-12-10",
-   "due_in_days": -5,
+   "due_in_days": -6,
    "ransomware": "Unknown",
    "desc": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can ex",
    "impact_vi": "Chèn mã độc vào trang web",
@@ -295,7 +329,7 @@
    "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
    "added": "2026-12-04",
    "due": "2026-12-07",
-   "due_in_days": -8,
+   "due_in_days": -9,
    "ransomware": "Unknown",
    "desc": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privil",
    "impact_vi": "Đang bị khai thác thật",
@@ -303,7 +337,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-80326",
    "epss": 0.0253,
-   "epss_pct": 85.7
+   "epss_pct": 85.6
   },
   {
    "cve": "CVE-2026-80325",
@@ -312,7 +346,7 @@
    "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
    "added": "2026-12-04",
    "due": "2026-12-07",
-   "due_in_days": -8,
+   "due_in_days": -9,
    "ransomware": "Unknown",
    "desc": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user ",
    "impact_vi": "Đang bị khai thác thật",
@@ -329,15 +363,15 @@
    "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
    "added": "2026-12-04",
    "due": "2026-12-07",
-   "due_in_days": -8,
+   "due_in_days": -9,
    "ransomware": "Unknown",
    "desc": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative op",
    "impact_vi": "Đang bị khai thác thật",
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-139934",
-   "epss": 0.0973,
-   "epss_pct": 95.8
+   "epss": 0.1168,
+   "epss_pct": 96.2
   },
   {
    "cve": "CVE-2026-87887",
@@ -346,7 +380,7 @@
    "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
    "added": "2026-12-03",
    "due": "2026-12-17",
-   "due_in_days": 2,
+   "due_in_days": 1,
    "ransomware": "Unknown",
    "desc": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
    "impact_vi": "Lộ thông tin nhạy cảm",
@@ -363,7 +397,7 @@
    "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
    "added": "2026-11-30",
    "due": "2026-12-03",
-   "due_in_days": -12,
+   "due_in_days": -13,
    "ransomware": "Unknown",
    "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login r",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -371,7 +405,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-61500",
    "epss": 0.5325,
-   "epss_pct": 99.1
+   "epss_pct": 99.0
   },
   {
    "cve": "CVE-2026-125160",
@@ -380,7 +414,7 @@
    "name": "TYPO3 CMS Information Disclosure Vulnerability",
    "added": "2026-11-30",
    "due": "2026-12-14",
-   "due_in_days": -1,
+   "due_in_days": -2,
    "ransomware": "Unknown",
    "desc": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, po",
    "impact_vi": "Chèn mã độc vào trang web",
@@ -397,7 +431,7 @@
    "name": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
    "added": "2026-11-27",
    "due": "2026-11-30",
-   "due_in_days": -15,
+   "due_in_days": -16,
    "ransomware": "Unknown",
    "desc": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual o",
    "impact_vi": "Đang bị khai thác thật",
@@ -428,14 +462,14 @@
    "name": "OSGeo GeoServer Incorrect Authorization Vulnerability",
    "added": "2026-11-27",
    "due": "2026-11-30",
-   "due_in_days": -15,
+   "due_in_days": -16,
    "ransomware": "Unknown",
    "desc": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service para",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-129243",
-   "epss": 0.3674,
+   "epss": 0.3851,
    "epss_pct": 98.6
   },
   {
@@ -445,7 +479,7 @@
    "name": "OSGeo GeoServer XML Injection Vulnerability",
    "added": "2026-11-27",
    "due": "2026-11-30",
-   "due_in_days": -15,
+   "due_in_days": -16,
    "ransomware": "Unknown",
    "desc": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a cra",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -462,7 +496,7 @@
    "name": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
    "added": "2026-11-25",
    "due": "2026-11-28",
-   "due_in_days": -17,
+   "due_in_days": -18,
    "ransomware": "Unknown",
    "desc": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted au",
    "impact_vi": "Đang bị khai thác thật",
@@ -470,7 +504,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-133469",
    "epss": 0.3332,
-   "epss_pct": 98.5
+   "epss_pct": 98.4
   },
   {
    "cve": "CVE-2026-133324",
@@ -479,7 +513,7 @@
    "name": "Mitel MiCollab Not Failing Securely Vulnerability",
    "added": "2026-11-25",
    "due": "2026-11-28",
-   "due_in_days": -17,
+   "due_in_days": -18,
    "ransomware": "Unknown",
    "desc": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.",
    "impact_vi": "Đang bị khai thác thật",
@@ -496,7 +530,7 @@
    "name": "Mitel MiCollab OS Command Injection Vulnerability",
    "added": "2026-11-25",
    "due": "2026-11-28",
-   "due_in_days": -17,
+   "due_in_days": -18,
    "ransomware": "Unknown",
    "desc": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to exec",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -513,7 +547,7 @@
    "name": "Mitel MiCollab Weak Authentication Vulnerability",
    "added": "2026-11-25",
    "due": "2026-12-09",
-   "due_in_days": -6,
+   "due_in_days": -7,
    "ransomware": "Unknown",
    "desc": "Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to access sensitive information using a specific system-generated random ident",
    "impact_vi": "Lộ thông tin nhạy cảm",
@@ -530,7 +564,7 @@
    "name": "Mitel MiCollab XML Injection Vulnerability",
    "added": "2026-11-25",
    "due": "2026-11-28",
-   "due_in_days": -17,
+   "due_in_days": -18,
    "ransomware": "Unknown",
    "desc": "Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.",
    "impact_vi": "Đang bị khai thác thật",
@@ -538,7 +572,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-133303",
    "epss": 0.0155,
-   "epss_pct": 76.4
+   "epss_pct": 76.3
   },
   {
    "cve": "CVE-2026-133275",
@@ -547,7 +581,7 @@
    "name": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
    "added": "2026-11-25",
    "due": "2026-11-28",
-   "due_in_days": -17,
+   "due_in_days": -18,
    "ransomware": "Unknown",
    "desc": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to uploa",
    "impact_vi": "Đang bị khai thác thật",
@@ -564,7 +598,7 @@
    "name": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
    "added": "2026-11-25",
    "due": "2026-11-28",
-   "due_in_days": -17,
+   "due_in_days": -18,
    "ransomware": "Unknown",
    "desc": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt mi",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -572,7 +606,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-103406",
    "epss": 0.0182,
-   "epss_pct": 79.9
+   "epss_pct": 79.8
   },
   {
    "cve": "CVE-2025-41450",
@@ -581,7 +615,7 @@
    "name": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
    "added": "2026-11-25",
    "due": "2026-12-09",
-   "due_in_days": -6,
+   "due_in_days": -7,
    "ransomware": "Unknown",
    "desc": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names.",
    "impact_vi": "Vượt qua đăng nhập",
@@ -589,7 +623,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2025-41450",
    "epss": 0.0509,
-   "epss_pct": 92.8
+   "epss_pct": 92.7
   },
   {
    "cve": "CVE-2023-25915",
@@ -598,7 +632,7 @@
    "name": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
    "added": "2026-11-25",
    "due": "2026-11-28",
-   "due_in_days": -17,
+   "due_in_days": -18,
    "ransomware": "Unknown",
    "desc": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.",
    "impact_vi": "Đang bị khai thác thật",
@@ -615,7 +649,7 @@
    "name": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
    "added": "2026-11-25",
    "due": "2026-11-28",
-   "due_in_days": -17,
+   "due_in_days": -18,
    "ransomware": "Unknown",
    "desc": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.",
    "impact_vi": "Đọc file ngoài ý muốn",
@@ -632,7 +666,7 @@
    "name": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
    "added": "2026-11-24",
    "due": "2026-11-27",
-   "due_in_days": -18,
+   "due_in_days": -19,
    "ransomware": "Unknown",
    "desc": "Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploi",
    "impact_vi": "Đang bị khai thác thật",
@@ -640,7 +674,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-132224",
    "epss": 0.0112,
-   "epss_pct": 67.8
+   "epss_pct": 67.7
   },
   {
    "cve": "CVE-2026-132165",
@@ -649,7 +683,7 @@
    "name": "Drupal Core Remote Code Execution Vulnerability",
    "added": "2026-11-24",
    "due": "2026-11-27",
-   "due_in_days": -18,
+   "due_in_days": -19,
    "ransomware": "Unknown",
    "desc": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -680,7 +714,7 @@
    "name": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
    "added": "2026-11-24",
    "due": "2026-11-27",
-   "due_in_days": -18,
+   "due_in_days": -19,
    "ransomware": "Unknown",
    "desc": "Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-servi",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -688,7 +722,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-131914",
    "epss": 0.0424,
-   "epss_pct": 91.5
+   "epss_pct": 91.4
   },
   {
    "cve": "CVE-2026-134624",
@@ -697,7 +731,7 @@
    "name": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
    "added": "2026-11-23",
    "due": "2026-11-26",
-   "due_in_days": -19,
+   "due_in_days": -20,
    "ransomware": "Unknown",
    "desc": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are re",
    "impact_vi": "Lừa máy chủ gọi vào mạng nội bộ",
@@ -705,7 +739,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-134624",
    "epss": 0.0186,
-   "epss_pct": 80.3
+   "epss_pct": 80.2
   },
   {
    "cve": "CVE-2026-133968",
@@ -714,7 +748,7 @@
    "name": "Project MONAI MONAI Label Path Traversal Vulnerability",
    "added": "2026-11-23",
    "due": "2026-11-26",
-   "due_in_days": -19,
+   "due_in_days": -20,
    "ransomware": "Unknown",
    "desc": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution.",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -731,7 +765,7 @@
    "name": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
    "added": "2026-11-20",
    "due": "2026-11-23",
-   "due_in_days": -22,
+   "due_in_days": -23,
    "ransomware": "Unknown",
    "desc": "Cisco Expressway Series contains a use of hard-coded credentials vulnerability that allows an unauthenticated, remote attacker with persistent cookies and network access to execute commands as root on a clustered device via the database ser",
    "impact_vi": "Lấy quyền cao nhất thiết bị",
@@ -739,7 +773,7 @@
    "plain_vi": "Thiết bị Cisco Expressway (dùng cho họp và gọi video) bị cài sẵn một thông tin đăng nhập cố định không thay được. Kẻ xấu biết thông tin này và kết nối được vào mạng là chạy được lệnh với quyền cao nhất (root) trên thiết bị trong cụm.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-76466",
    "epss": 0.027,
-   "epss_pct": 86.7
+   "epss_pct": 86.6
   },
   {
    "cve": "CVE-2026-129448",
@@ -748,7 +782,7 @@
    "name": "Apache Roller Deserialization of Untrusted Data Vulnerability",
    "added": "2026-11-20",
    "due": "2026-11-23",
-   "due_in_days": -22,
+   "due_in_days": -23,
    "ransomware": "Unknown",
    "desc": "Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authent",
    "impact_vi": "Chiếm quyền điều khiển máy chủ",
@@ -765,7 +799,7 @@
    "name": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
    "added": "2026-11-20",
    "due": "2026-11-23",
-   "due_in_days": -22,
+   "due_in_days": -23,
    "ransomware": "Unknown",
    "desc": "Broadcom VMware vCenter contains an authentication bypass using an alternate path or channel vulnerability in the VMware Directory Service that allows an unauthenticated attacker with network access to vCenter to bypass authentication and g",
    "impact_vi": "Vượt qua màn hình đăng nhập",
@@ -782,7 +816,7 @@
    "name": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
    "added": "2026-11-20",
    "due": "2026-11-23",
-   "due_in_days": -22,
+   "due_in_days": -23,
    "ransomware": "Unknown",
    "desc": "SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected JNDI environment propert",
    "impact_vi": "Đọc, sửa dữ liệu máy chủ",
@@ -790,7 +824,7 @@
    "plain_vi": "Lỗ hổng nằm ở SAP NetWeaver (phần mềm quản lý doanh nghiệp), ở khâu xử lý câu truy vấn dữ liệu. Kẻ xấu không cần đăng nhập, chèn dữ liệu giả vào câu truy vấn là xem được hoặc sửa đổi thông tin trên máy chủ.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2025-42884",
    "epss": 0.011,
-   "epss_pct": 67.3
+   "epss_pct": 67.2
   },
   {
    "cve": "CVE-2026-90817",
@@ -799,15 +833,15 @@
    "name": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
    "added": "2026-11-18",
    "due": "2026-11-21",
-   "due_in_days": -24,
+   "due_in_days": -25,
    "ransomware": "Unknown",
    "desc": "Vanderbilt University Research Electronic Data Capture (REDCap) contains a code injection vulnerability which could allow an unauthenticated attacker to execute arbitrary code on the server. An attacker could exploit this via crafted HTTP r",
    "impact_vi": "Thực thi mã trên máy chủ",
    "impact_en": "Remote code execution",
    "plain_vi": "Lỗ hổng nằm ở REDCap (phần mềm thu thập dữ liệu nghiên cứu). Kẻ xấu không cần đăng nhập, chỉ cần gửi yêu cầu web được chế sẵn là chèn và chạy được lệnh tùy ý trên máy chủ.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-90817",
-   "epss": 0.3432,
-   "epss_pct": 98.5
+   "epss": 0.3758,
+   "epss_pct": 98.6
   },
   {
    "cve": "CVE-2026-90436",
@@ -816,14 +850,14 @@
    "name": "Apache Axis Unsafe Reflection Vulnerability",
    "added": "2026-11-18",
    "due": "2026-11-21",
-   "due_in_days": -24,
+   "due_in_days": -25,
    "ransomware": "Unknown",
    "desc": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when",
    "impact_vi": "Chạy mã độc từ xa",
    "impact_en": "Remote code execution",
    "plain_vi": "Lỗ hổng nằm ở Apache Axis (thư viện dùng để các hệ thống trao đổi dữ liệu với nhau). Kẻ xấu không cần đăng nhập, gửi một tin nhắn lỗi giả mạo là bắt hệ thống nạp và chạy mã theo ý mình.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-90436",
-   "epss": 0.6795,
+   "epss": 0.7186,
    "epss_pct": 99.4
   },
   {
@@ -833,7 +867,7 @@
    "name": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
    "added": "2026-11-18",
    "due": "2026-12-02",
-   "due_in_days": -13,
+   "due_in_days": -14,
    "ransomware": "Unknown",
    "desc": "BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.",
    "impact_vi": "Thực thi lệnh trên máy chủ",
@@ -850,7 +884,7 @@
    "name": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
    "added": "2026-11-18",
    "due": "2026-11-21",
-   "due_in_days": -24,
+   "due_in_days": -25,
    "ransomware": "Known",
    "desc": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
    "impact_vi": "Chạy lệnh từ xa trên máy",
@@ -858,7 +892,7 @@
    "plain_vi": "Lỗ hổng nằm trong phần mềm quản lý ổ lưu trữ mạng Synology, ở một tiến trình chạy nền của hệ thống. Kẻ xấu từ xa gửi dữ liệu giả mạo là chạy được lệnh tùy ý trên thiết bị lưu trữ.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2024-10441",
    "epss": 0.0309,
-   "epss_pct": 88.4
+   "epss_pct": 88.3
   },
   {
    "cve": "CVE-2026-115731",
@@ -867,7 +901,7 @@
    "name": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
    "added": "2026-11-17",
    "due": "2026-12-01",
-   "due_in_days": -14,
+   "due_in_days": -15,
    "ransomware": "Unknown",
    "desc": "Perforce Puppet Enterprise contains a deserialization of untrusted data vulnerability in Puppet’s report-processing code that allows a client with any CA-signed agent certificate to execute arbitrary code on the Puppet Server as the service",
    "impact_vi": "Chiếm máy chủ quản lý chính",
@@ -875,7 +909,7 @@
    "plain_vi": "Lỗ hổng nằm ở Puppet Enterprise (phần mềm quản lý cấu hình cho nhiều máy chủ), ở khâu xử lý báo cáo từ các máy con. Một máy con có chứng chỉ hợp lệ gửi dữ liệu giả mạo là chạy được lệnh trên máy chủ quản lý trung tâm.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-115731",
    "epss": 0.1258,
-   "epss_pct": 96.5
+   "epss_pct": 96.4
   },
   {
    "cve": "CVE-2026-123039",
@@ -884,7 +918,7 @@
    "name": "Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability",
    "added": "2026-11-13",
    "due": "2026-11-16",
-   "due_in_days": -29,
+   "due_in_days": -30,
    "ransomware": "Unknown",
    "desc": "Check Point Firewall, Multi-Domain Security Management Server, Scalable Platforms, Security Gateway, and Security Management Server contain an incorrect permissions assignment for critical resources vulnerability when the Gaia OS DynamicCLI",
    "impact_vi": "Vào phần không được phép",
@@ -901,7 +935,7 @@
    "name": "UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
    "added": "2026-11-13",
    "due": "2026-11-16",
-   "due_in_days": -29,
+   "due_in_days": -30,
    "ransomware": "Unknown",
    "desc": "UnrealIRCd UnrealIRCd contains an improper neutralization of delimiters vulnerability that allows any user on a network with two or more linked servers to inject server-to-server commands that are executed with server authority.",
    "impact_vi": "Chèn lệnh với quyền máy chủ",
@@ -918,15 +952,15 @@
    "name": "Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
    "added": "2026-11-10",
    "due": "2026-11-24",
-   "due_in_days": -21,
+   "due_in_days": -22,
    "ransomware": "Unknown",
    "desc": "Cisco BroadWorks contains an improper restriction of XML external entity reference vulnerability that could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system.",
    "impact_vi": "Đọc trộm thông tin cấu hình",
    "impact_en": "Actively exploited",
    "plain_vi": "Lỗ hổng nằm ở Cisco BroadWorks (hệ thống tổng đài điện thoại qua mạng), ở khâu đọc dữ liệu XML. Kẻ xấu không cần đăng nhập, gửi file XML giả mạo là đọc được thông tin cấu hình nhạy cảm của hệ thống.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-20320",
-   "epss": 0.0233,
-   "epss_pct": 84.4
+   "epss": 0.0268,
+   "epss_pct": 86.5
   },
   {
    "cve": "CVE-2026-125350",
@@ -935,7 +969,7 @@
    "name": "Google Chromium Use-After-Free Vulnerability",
    "added": "2026-11-10",
    "due": "2026-11-24",
-   "due_in_days": -21,
+   "due_in_days": -22,
    "ransomware": "Unknown",
    "desc": "Google Chromium contains a use-after-free vulnerability in the XML component that could allow a remote attacker to execute arbitrary code inside the sandbox via a specially crafted webpage. This vulnerability could affect multiple web brows",
    "impact_vi": "Chạy mã độc qua trang web",
@@ -952,7 +986,7 @@
    "name": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
    "added": "2026-11-10",
    "due": "2026-11-24",
-   "due_in_days": -21,
+   "due_in_days": -22,
    "ransomware": "Unknown",
    "desc": "Microsoft Office Outlook contains a missing user interaction for potentially unsafe action vulnerability that allows an unauthorized attacker to perform spoofing over a network.",
    "impact_vi": "Giả mạo danh tính qua mạng",
@@ -969,7 +1003,7 @@
    "name": "Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
    "added": "2026-11-10",
    "due": "2026-11-13",
-   "due_in_days": -32,
+   "due_in_days": -33,
    "ransomware": "Unknown",
    "desc": "Barracuda Networks Email Security Gateway (ESG) contains an authentication bypass using an alternate path or channel that could allow an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compat",
    "impact_vi": "Qua mặt đăng nhập trái phép",
@@ -986,7 +1020,7 @@
    "name": "Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability",
    "added": "2026-11-10",
    "due": "2026-11-24",
-   "due_in_days": -21,
+   "due_in_days": -22,
    "ransomware": "Unknown",
    "desc": "Openwave Messaging Limited Webtop Media Transcoder contains an incorrect resource transfer between spheres vulnerability that may allow an authenticated user to process and convert unintended document types if bypassing the Webmail experien",
    "impact_vi": "Chuyển đổi loại tài liệu cấm",
@@ -1003,7 +1037,7 @@
    "name": "Barracuda Networks Multiple Products OS Command Injection Vulnerability",
    "added": "2026-11-10",
    "due": "2026-11-13",
-   "due_in_days": -32,
+   "due_in_days": -33,
    "ransomware": "Unknown",
    "desc": "Barracuda Networks Email Security Gateway (ESG), Load Balancer, Application Delivery Controller (ADC), Message Archiver (BMA), WAF Control Center (WCC), Web Application Firewall (WAF), and Web Security Gateway (WSG) contain an OS command in",
    "impact_vi": "Chèn và chạy lệnh hệ thống",
@@ -1020,7 +1054,7 @@
    "name": "IBM Aspera Faspex Incorrect Authorization Vulnerability",
    "added": "2026-11-09",
    "due": "2026-11-12",
-   "due_in_days": -33,
+   "due_in_days": -34,
    "ransomware": "Unknown",
    "desc": "IBM Aspera Faspex contains an incorrect authorization vulnerability that could allow an authenticated user to craft a specific message to bypass authorization, causing privilege escalations.",
    "impact_vi": "Leo thang đặc quyền trái phép",
@@ -1028,7 +1062,7 @@
    "plain_vi": "Lỗ hổng nằm ở IBM Aspera Faspex (phần mềm truyền file tốc độ cao), ở khâu phân quyền người dùng. Người dùng đã đăng nhập gửi một tin nhắn được chế sẵn là vượt qua được bước kiểm tra quyền, tự nâng quyền của mình lên cao hơn mức được phép.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-123218",
    "epss": 0.0101,
-   "epss_pct": 64.9
+   "epss_pct": 64.8
   },
   {
    "cve": "CVE-2026-123158",
@@ -1037,7 +1071,7 @@
    "name": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
    "added": "2026-11-09",
    "due": "2026-11-12",
-   "due_in_days": -33,
+   "due_in_days": -34,
    "ransomware": "Unknown",
    "desc": "OpenBSD OpenSSH on Linux contains an unexpected status code or return value vulnerability that could allow for authentication bypass.",
    "impact_vi": "Vượt qua kiểm tra đăng nhập",
@@ -1063,7 +1097,7 @@
    "name": "SignalWire FreeSwitch Code Injection Vulnerability",
    "added": "2026-11-09",
    "due": "2026-11-12",
-   "due_in_days": -33,
+   "due_in_days": -34,
    "ransomware": "Unknown",
    "desc": "SignalWire FreeSwitch contains a code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution.",
    "impact_vi": "Chèn mã, điều khiển cuộc gọi",
@@ -1080,7 +1114,7 @@
    "name": "GPUStack Improper Authentication Vulnerability",
    "added": "2026-11-09",
    "due": "2026-11-12",
-   "due_in_days": -33,
+   "due_in_days": -34,
    "ransomware": "Unknown",
    "desc": "GPUStack contains an improper authentication vulnerability which could allow unauthenticated administrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker and cloud-provider secrets",
    "impact_vi": "Lấy quyền quản trị trái phép",
@@ -1097,7 +1131,7 @@
    "name": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
    "added": "2026-11-06",
    "due": "2026-11-20",
-   "due_in_days": -25,
+   "due_in_days": -26,
    "ransomware": "Unknown",
    "desc": "SonicWall SonicOS SSLVPN contains a use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may al",
    "impact_vi": "Vòng qua kiểm soát đăng nhập",
@@ -1105,7 +1139,7 @@
    "plain_vi": "Lỗ hổng nằm ở SonicOS SSLVPN (cổng kết nối làm việc từ xa của tường lửa SonicWall): hệ thống chỉ kiểm tra một lớp xác thực duy nhất. Người có thông tin đăng nhập của một cách đăng nhập khác có thể vòng qua lớp kiểm soát đăng nhập tập trung (SAML) của công ty.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-19868",
    "epss": 0.0804,
-   "epss_pct": 95.1
+   "epss_pct": 95.0
   },
   {
    "cve": "CVE-2024-27834",
@@ -1114,7 +1148,7 @@
    "name": "Apple Multiple Products Improper Authentication Vulnerability",
    "added": "2026-11-04",
    "due": "2026-11-18",
-   "due_in_days": -27,
+   "due_in_days": -28,
    "ransomware": "Unknown",
    "desc": "Apple iOS, iPadOS, macOS, Safari, tvOS and watchOS 10.5 contain an improper authentication vulnerability which could allow an attacker with arbitrary read and write capability to bypass pointer authentication.",
    "impact_vi": "Vượt khóa bảo vệ hệ thống",
@@ -1131,15 +1165,15 @@
    "name": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
    "added": "2026-11-03",
    "due": "2026-11-06",
-   "due_in_days": -39,
+   "due_in_days": -40,
    "ransomware": "Unknown",
    "desc": "WordPress WordPress Core contains a time-of-check time-of-use (TOCTOU) race condition vulnerability that could allow unauthenticated attackers to execute code on the server during the upgrade window. This is due to predictable, web-accessib",
    "impact_vi": "Chạy mã trên máy chủ web",
    "impact_en": "Actively exploited",
    "plain_vi": "Lỗ hổng nằm ở nhân WordPress (phần mềm làm website rất phổ biến), xuất hiện trong lúc trang web đang tự nâng cấp. Kẻ xấu không cần đăng nhập, tranh thủ đúng khoảng thời gian ngắn lúc nâng cấp và đoán trước được vị trí file tạm là chạy được mã trên máy chủ.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-119977",
-   "epss": 0.4882,
-   "epss_pct": 99.0,
+   "epss": 0.5707,
+   "epss_pct": 99.1,
    "match": {
     "type": "server-version",
     "product": "WordPress",
@@ -1184,7 +1218,7 @@
    "name": "Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
    "added": "2026-10-30",
    "due": "2026-11-13",
-   "due_in_days": -32,
+   "due_in_days": -33,
    "ransomware": "Unknown",
    "desc": "Ivanti Connect Secure contains a generation of predictable numbers or identifiers vulnerability that allows a remote authenticated attacker to upload files with attacker-controlled content to a known location on disk. This vulnerability can",
    "impact_vi": "Đang bị khai thác thật",
@@ -1201,7 +1235,7 @@
    "name": "Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
    "added": "2026-10-30",
    "due": "2026-11-02",
-   "due_in_days": -43,
+   "due_in_days": -44,
    "ransomware": "Unknown",
    "desc": "Ivanti Connect Secure contains a missing authentication for critical function vulnerability that could allow a local authenticated attacker to escalate their privileges. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-11",
    "impact_vi": "Vượt qua đăng nhập",
@@ -1218,15 +1252,15 @@
    "name": "GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
    "added": "2026-10-29",
    "due": "2026-11-01",
-   "due_in_days": -44,
+   "due_in_days": -45,
    "ransomware": "Unknown",
    "desc": "GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability that could allow an unauthenticated user to execute arbitrary code on the GitLab server via a specially crafted regular expression in a C",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-97229",
-   "epss": 0.734,
-   "epss_pct": 99.5
+   "epss": 0.7645,
+   "epss_pct": 99.6
   },
   {
    "cve": "CVE-2026-76418",
@@ -1235,7 +1269,7 @@
    "name": "Cisco Secure Firewall ASA Software and Cisco Secure FTD Software Unchecked Return Value to NULL Pointer Dereference Vulnerability",
    "added": "2026-10-29",
    "due": "2026-11-01",
-   "due_in_days": -44,
+   "due_in_days": -45,
    "ransomware": "Unknown",
    "desc": "Cisco Secure Firewall ASA Software and Cisco Secure FTD Software contains an unchecked return value to NULL pointer dereference vulnerability that could allow an unauthenticated, remote attacker to cause the device to reload unexpectedly, r",
    "impact_vi": "Đang bị khai thác thật",
@@ -1252,15 +1286,15 @@
    "name": "Linux Kernel Missing Initialization of a Variable Vulnerability",
    "added": "2026-10-28",
    "due": "2026-10-31",
-   "due_in_days": -45,
+   "due_in_days": -46,
    "ransomware": "Unknown",
    "desc": "Linux Kernel contains a missing initialization of a variable vulnerability that could allow for unintended modification of page-cache-backed data via failure to preserve the shared-fragment marker during socket buffer coalescing, causing ES",
    "impact_vi": "Đang bị khai thác thật",
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-46300",
-   "epss": 0.2054,
-   "epss_pct": 97.7
+   "epss": 0.2356,
+   "epss_pct": 97.9
   },
   {
    "cve": "CVE-2026-41709",
@@ -1269,7 +1303,7 @@
    "name": "Broadcom VMWare ESX Insufficient Logging Vulnerability",
    "added": "2026-10-28",
    "due": "2026-11-11",
-   "due_in_days": -34,
+   "due_in_days": -35,
    "ransomware": "Unknown",
    "desc": "Broadcom VMWare ESX contains an insufficient logging vulnerability that could allow a malicious actor with admin access to perform certain operations without being logged.",
    "impact_vi": "Đang bị khai thác thật",
@@ -1277,7 +1311,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-41709",
    "epss": 0.009,
-   "epss_pct": 61.4
+   "epss_pct": 61.3
   },
   {
    "cve": "CVE-2026-48356",
@@ -1286,7 +1320,7 @@
    "name": "Adobe Commerce and Magento Unrestricted Upload of File with Dangerous Type Vulnerability",
    "added": "2026-10-27",
    "due": "2026-11-10",
-   "due_in_days": -35,
+   "due_in_days": -36,
    "ransomware": "Unknown",
    "desc": "Adobe Commerce and Magento contain an unrestricted upload of file with dangerous type vulnerability that could result in arbitrary code execution in the context of the current user, potentially gaining elevated access or control over the vi",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -1294,7 +1328,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-48356",
    "epss": 0.759,
-   "epss_pct": 99.6
+   "epss_pct": 99.5
   },
   {
    "cve": "CVE-2026-111497",
@@ -1303,14 +1337,14 @@
    "name": "Google Brotli Unchecked Return Value Vulnerability",
    "added": "2026-10-27",
    "due": "2026-11-10",
-   "due_in_days": -35,
+   "due_in_days": -36,
    "ransomware": "Unknown",
    "desc": "Google Brotli contains an unchecked return value vulnerability that allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arb",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-111497",
-   "epss": 0.9999,
+   "epss": 1.0,
    "epss_pct": 100.0
   },
   {
@@ -1320,7 +1354,7 @@
    "name": "PHP Stale Internal Request-State Vulnerability",
    "added": "2026-10-26",
    "due": "2026-10-29",
-   "due_in_days": -47,
+   "due_in_days": -48,
    "ransomware": "Unknown",
    "desc": "PHP contains a stale internal request-state vulnerability that allows for unauthenticated remote code execution.",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -1337,7 +1371,7 @@
    "name": "PHP Memory Corruption Vulnerability",
    "added": "2026-10-26",
    "due": "2026-10-29",
-   "due_in_days": -47,
+   "due_in_days": -48,
    "ransomware": "Unknown",
    "desc": "PHP contains an out-of-memory corruption vulnerability that allows for unauthenticated remote code execution.",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -1354,7 +1388,7 @@
    "name": "Arista VeloCloud Orchestrator SQL Injection Vulnerability",
    "added": "2026-10-23",
    "due": "2026-10-26",
-   "due_in_days": -50,
+   "due_in_days": -51,
    "ransomware": "Unknown",
    "desc": "Arista VeloCloud Orchestrator on-prem contains a SQL injection vulnerability that may allow a remote attacker to access privileged internal functionality and impact the VCO host. Successful exploitation may compromise the confidentiality, i",
    "impact_vi": "Chèn mã vào truy vấn dữ liệu",
@@ -1371,7 +1405,7 @@
    "name": "Collabora Online – Built-in CODE Server OS Command Injection Vulnerability",
    "added": "2026-10-23",
    "due": "2026-10-26",
-   "due_in_days": -50,
+   "due_in_days": -51,
    "ransomware": "Unknown",
    "desc": "Collabora Collabora Online – Built-in CODE Server when used within the NextCloud platform contains an OS command injection vulnerability that allows for remote code execution when the CODE server isn't running.",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -1388,7 +1422,7 @@
    "name": "Plex Media Server External Control of File Name or Path Vulnerability",
    "added": "2026-10-20",
    "due": "2026-10-23",
-   "due_in_days": -53,
+   "due_in_days": -54,
    "ransomware": "Unknown",
    "desc": "Plex Media Server contains an external control of file name or path vulnerability which can allow an admin user to write arbitrary files that may be executed on load. This vulnerability can be chained with CVE-2026-96652, CVE-2026-96654, an",
    "impact_vi": "Đang bị khai thác thật",
@@ -1405,7 +1439,7 @@
    "name": "Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability",
    "added": "2026-10-20",
    "due": "2026-11-03",
-   "due_in_days": -42,
+   "due_in_days": -43,
    "ransomware": "Unknown",
    "desc": "Plex Media Server contains a server-side request forgery (SSRF) vulnerability that could allow an authenticated user to request arbitrary internal or external addresses via the '/video/:/transcode/universal' path parameter. This vulnerabili",
    "impact_vi": "Lừa máy chủ gọi vào mạng nội bộ",
@@ -1413,7 +1447,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-96655",
    "epss": 0.158,
-   "epss_pct": 97.1
+   "epss_pct": 97.0
   },
   {
    "cve": "CVE-2026-96654",
@@ -1422,7 +1456,7 @@
    "name": "Plex Media Server Improper Neutralization of Encoded URI Schemes in a Web Page Vulnerability",
    "added": "2026-10-20",
    "due": "2026-10-23",
-   "due_in_days": -53,
+   "due_in_days": -54,
    "ransomware": "Unknown",
    "desc": "Plex Media Server contains an improper neutralization of encoded URI schemes in a web page vulnerability that could allow an attacker to call other plugins' functions and supply their own parameters. This vulnerability can be chained with C",
    "impact_vi": "Đang bị khai thác thật",
@@ -1439,7 +1473,7 @@
    "name": "Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability",
    "added": "2026-10-20",
    "due": "2026-11-03",
-   "due_in_days": -42,
+   "due_in_days": -43,
    "ransomware": "Unknown",
    "desc": "Plex Media Server contains a server-side request forgery (SSRF) vulnerability which could allow an attacker using any X-Plex-Token value to include a full URL in the 'protocol' parameter and force the Plex server to POST to the attacker's c",
    "impact_vi": "Lừa máy chủ gọi vào mạng nội bộ",
@@ -1447,7 +1481,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-96652",
    "epss": 0.2063,
-   "epss_pct": 97.7
+   "epss_pct": 97.6
   },
   {
    "cve": "CVE-2026-110936",
@@ -1456,7 +1490,7 @@
    "name": "Siemens Software Center Uncontrolled Search Path Element Vulnerability",
    "added": "2026-10-20",
    "due": "2026-11-03",
-   "due_in_days": -42,
+   "due_in_days": -43,
    "ransomware": "Unknown",
    "desc": "Siemens Software Center contains an uncontrolled search path element vulnerability that could allow an authenticated local attacker to place a specially crafted DLL in a directory that the application searches, leading to arbitrary code exe",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -1473,7 +1507,7 @@
    "name": "EG Secure Solutions SiteGuard Server Edition OS Command Injection Vulnerability",
    "added": "2026-10-20",
    "due": "2026-10-23",
-   "due_in_days": -53,
+   "due_in_days": -54,
    "ransomware": "Unknown",
    "desc": "EG Secure Solutions SiteGuard Server Edition contains an OS command injection vulnerability which may allow an attacker to execute arbitrary OS commands with root or SYSTEM privileges on the system running the affected product.",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -1481,7 +1515,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-106931",
    "epss": 0.0253,
-   "epss_pct": 85.7
+   "epss_pct": 85.6
   },
   {
    "cve": "CVE-2026-102764",
@@ -1490,7 +1524,7 @@
    "name": "BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability",
    "added": "2026-10-16",
    "due": "2026-10-19",
-   "due_in_days": -57,
+   "due_in_days": -58,
    "ransomware": "Unknown",
    "desc": "BeyondTrust Remote Support contains an authentication bypass by spoofing vulnerability that could allow a remote attacker to perform file operations on the appliance.",
    "impact_vi": "Vượt qua đăng nhập",
@@ -1507,7 +1541,7 @@
    "name": "Fortinet Multiple Products Path Traversal Vulnerability",
    "added": "2026-10-16",
    "due": "2026-10-19",
-   "due_in_days": -57,
+   "due_in_days": -58,
    "ransomware": "Unknown",
    "desc": "FortiOS, FortiPAM, FortiProxy, and FortiSwitchManager contain a path traversal vulnerability that may allow an authenticated attacker with admin profile and at least read-write permissions to write or delete arbitrary files via specific CLI",
    "impact_vi": "Đọc file ngoài ý muốn",
@@ -1524,14 +1558,14 @@
    "name": "Atlassian Multiple Products Files or Directories Accessible to External Parties Vulnerability",
    "added": "2026-10-15",
    "due": "2026-10-18",
-   "due_in_days": -58,
+   "due_in_days": -59,
    "ransomware": "Unknown",
    "desc": "Multiple Atlassian products (Bitbucket Data Center ,Confluence Data Center, Jira Service Management Data Center, Jira Software Data Center, Bamboo Data Center, Crowd Data Center, Crucible and Fisheye) contain a files or directories accessib",
    "impact_vi": "Đang bị khai thác thật",
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-21589",
-   "epss": 0.8776,
+   "epss": 0.9095,
    "epss_pct": 99.8
   },
   {
@@ -1541,7 +1575,7 @@
    "name": "Cisco Secure Email Gateway Relative Path Traversal Vulnerability",
    "added": "2026-10-14",
    "due": "2026-10-17",
-   "due_in_days": -59,
+   "due_in_days": -60,
    "ransomware": "Unknown",
    "desc": "Cisco Secure Email Gateway contains a relative path traversal vulnerability that could allow an unauthenticated, remote attacker to write arbitrary files on the underlying operating system.",
    "impact_vi": "Đọc file ngoài ý muốn",
@@ -1549,7 +1583,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-76519",
    "epss": 0.0662,
-   "epss_pct": 94.2
+   "epss_pct": 94.1
   },
   {
    "cve": "CVE-2026-105134",
@@ -1558,7 +1592,7 @@
    "name": "Ahsay AhsayCBS Command Injection Vulnerability",
    "added": "2026-10-14",
    "due": "2026-10-17",
-   "due_in_days": -59,
+   "due_in_days": -60,
    "ransomware": "Unknown",
    "desc": "Ahsay AhsayCBS contains a command injection vulnerability that could allow a remote attacker to execute operating system commands via manipulation of the random parameter in the Replication Receiver component’s /rps/api/json/UpdateReceivers",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -1575,7 +1609,7 @@
    "name": "Ahsay AhsayCBS Improper Authentication Vulnerability",
    "added": "2026-10-14",
    "due": "2026-10-17",
-   "due_in_days": -59,
+   "due_in_days": -60,
    "ransomware": "Unknown",
    "desc": "Ahsay AhsayCBS contains an improper authentication vulnerability that could allow a remote attacker to bypass authentication via manipulation of the random parameter in the API component’s checkSysPwd function. This vulnerability can be cha",
    "impact_vi": "Vượt qua đăng nhập",
@@ -1592,7 +1626,7 @@
    "name": "Palo Alto Networks PAN-OS Code Injection Vulnerability",
    "added": "2026-10-14",
    "due": "2026-10-17",
-   "due_in_days": -59,
+   "due_in_days": -60,
    "ransomware": "Unknown",
    "desc": "Palo Alto Networks PAN-OS contains a code injection vulnerability that could allow an authenticated attacker with network access to execute arbitrary code with root privileges on the firewall.",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -1609,7 +1643,7 @@
    "name": "Microsoft Windows Command Injection Vulnerability",
    "added": "2026-10-13",
    "due": "2026-10-16",
-   "due_in_days": -60,
+   "due_in_days": -61,
    "ransomware": "Unknown",
    "desc": "Microsoft Windows Shell contains a command injection vulnerability that allows an unauthorized attacker to bypass a security feature over a network.",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -1617,7 +1651,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-96951",
    "epss": 0.1309,
-   "epss_pct": 96.6
+   "epss_pct": 96.5
   },
   {
    "cve": "CVE-2026-104935",
@@ -1626,7 +1660,7 @@
    "name": "Ivanti Connect Secure Authentication Bypass by Spoofing Vulnerability",
    "added": "2026-10-13",
    "due": "2026-10-16",
-   "due_in_days": -60,
+   "due_in_days": -61,
    "ransomware": "Unknown",
    "desc": "Ivanti Connect Secure contains an authentication bypass by spoofing vulnerability that allows a remote unauthenticated attacker to execute arbitrary commands.",
    "impact_vi": "Vượt qua đăng nhập",
@@ -1634,7 +1668,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-104935",
    "epss": 0.931,
-   "epss_pct": 99.9
+   "epss_pct": 99.8
   },
   {
    "cve": "CVE-2023-22894",
@@ -1643,15 +1677,15 @@
    "name": "Strapi Cleartext Storage of Sensitive Information Vulnerability",
    "added": "2026-10-08",
    "due": "2026-10-11",
-   "due_in_days": -65,
+   "due_in_days": -66,
    "ransomware": "Unknown",
    "desc": "Strapi contains a cleartext storage of sensitive information vulnerability that could allow attackers with access to the admin panel to discover sensitive user details via the query filter. The impacted product(s) could be end-of-life (EoL)",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2023-22894",
-   "epss": 0.0319,
-   "epss_pct": 88.8
+   "epss": 0.0375,
+   "epss_pct": 90.4
   },
   {
    "cve": "CVE-2021-3199",
@@ -1660,7 +1694,7 @@
    "name": "ONLYOFFICE Docs Server Path Traversal Vulnerability",
    "added": "2026-10-08",
    "due": "2026-10-11",
-   "due_in_days": -65,
+   "due_in_days": -66,
    "ransomware": "Unknown",
    "desc": "ONLYOFFICE Docs contains a path traversal vulnerability that can occur when JWT is used, via a /.. sequence in an image upload parameter and could allow for remote code execution.",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -1677,7 +1711,7 @@
    "name": "Apache Struts Command Injection Vulnerability",
    "added": "2026-10-08",
    "due": "2026-10-11",
-   "due_in_days": -65,
+   "due_in_days": -66,
    "ransomware": "Unknown",
    "desc": "Apache Struts contains a command injection vulnerability that could allow remote attackers to execute arbitrary code via method:prefix when Dynamic Method Invocation is enabled.",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -1694,15 +1728,15 @@
    "name": "ISC BIND Data Processing Errors Vulnerability",
    "added": "2026-10-08",
    "due": "2026-10-11",
-   "due_in_days": -65,
+   "due_in_days": -66,
    "ransomware": "Unknown",
    "desc": "ISC BIND contains a data processing errors vulnerability that could allow remote attackers to cause a denial of service via TKEY queries.",
    "impact_vi": "Đang bị khai thác thật",
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2015-5477",
-   "epss": 0.9959,
-   "epss_pct": 100.0
+   "epss": 0.9958,
+   "epss_pct": 99.9
   },
   {
    "cve": "CVE-2015-3306",
@@ -1711,14 +1745,14 @@
    "name": "ProFTPD Improper Access Control Vulnerability",
    "added": "2026-10-08",
    "due": "2026-10-11",
-   "due_in_days": -65,
+   "due_in_days": -66,
    "ransomware": "Unknown",
    "desc": "ProFTPD contains an improper access control vulnerability that could allow remote attackers to read and write to arbitrary files via the site cpfr and site cpto commands.",
    "impact_vi": "Truy cập trái phép dữ liệu/tính năng",
    "impact_en": "Broken access control",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2015-3306",
-   "epss": 0.9895,
+   "epss": 0.995,
    "epss_pct": 99.9
   },
   {
@@ -1728,7 +1762,7 @@
    "name": "Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability",
    "added": "2026-10-04",
    "due": "2026-10-07",
-   "due_in_days": -69,
+   "due_in_days": -70,
    "ransomware": "Unknown",
    "desc": "Citrix NetScaler ADC (formerly Citrix ADC) and Citrix NetScaler Gateway (formerly Citrix Gateway) contain an improper restriction of operations within the bounds of a memory buffer vulnerability that could allow for a denial of service.",
    "impact_vi": "Đang bị khai thác thật",
@@ -1745,7 +1779,7 @@
    "name": "Zammad GmbH Zammad Improper Privilege Management Vulnerability",
    "added": "2026-10-02",
    "due": "2026-10-05",
-   "due_in_days": -71,
+   "due_in_days": -72,
    "ransomware": "Unknown",
    "desc": "Zammad GmbH Zammad contains an improper privilege management vulnerability that can allow the local zammad user to escalate privileges to root. This vulnerability can be chained with CVE-2026-102489.",
    "impact_vi": "Leo thang đặc quyền",
@@ -1762,7 +1796,7 @@
    "name": "Zammad GmbH Zammad Session Fixation Vulnerability",
    "added": "2026-10-02",
    "due": "2026-10-05",
-   "due_in_days": -71,
+   "due_in_days": -72,
    "ransomware": "Unknown",
    "desc": "Zammad GmbH Zammad contains a session fixation vulnerability that can lead to remote code execution as the zammad user. This vulnerability can be chained with CVE-2026-102490.",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -1770,7 +1804,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-102489",
    "epss": 0.4991,
-   "epss_pct": 99.0
+   "epss_pct": 98.9
   },
   {
    "cve": "CVE-2026-104286",
@@ -1779,7 +1813,7 @@
    "name": "Fortinet FortiMail Path Traversal Vulnerability",
    "added": "2026-10-01",
    "due": "2026-10-04",
-   "due_in_days": -72,
+   "due_in_days": -73,
    "ransomware": "Unknown",
    "desc": "Fortinet FortiMail contains a path traversal and an improper neutralization of NULL byte or NULL character vulnerability that may allow an unauthenticated attacker to write arbitrary files on the underlying system via crafted HTTP or HTTPS ",
    "impact_vi": "Đọc file ngoài ý muốn",
@@ -1796,15 +1830,15 @@
    "name": "Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability",
    "added": "2026-09-30",
    "due": "2026-10-03",
-   "due_in_days": -73,
+   "due_in_days": -74,
    "ransomware": "Unknown",
    "desc": "Cisco Catalyst SD-WAN Manager contains a hex encoding vulnerability that could allow an unauthenticated, remote attacker to access an affected system with privileges of the admin user due to improper handling of URI encoding in an HTTP requ",
    "impact_vi": "Đang bị khai thác thật",
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-76504",
-   "epss": 0.6083,
-   "epss_pct": 99.2
+   "epss": 0.6399,
+   "epss_pct": 99.3
   },
   {
    "cve": "CVE-2026-86950",
@@ -1813,7 +1847,7 @@
    "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
    "added": "2026-09-29",
    "due": "2026-10-13",
-   "due_in_days": -63,
+   "due_in_days": -64,
    "ransomware": "Unknown",
    "desc": "Apple iOS, macOS, and iPadOS contain an out-of-bounds write vulnerability in CoreGraphics that may lead to arbitrary code execution.",
    "impact_vi": "Chiếm quyền chạy mã từ xa",
@@ -1821,41 +1855,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-86950",
    "epss": 0.2737,
-   "epss_pct": 98.2
-  },
-  {
-   "cve": "CVE-2026-88772",
-   "vendor": "Citrix",
-   "product": "NetScaler",
-   "name": "Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability",
-   "added": "2026-09-27",
-   "due": "2026-09-30",
-   "due_in_days": -76,
-   "ransomware": "Unknown",
-   "desc": "Citrix NetScaler ADC and NetScaler Gateway contain an improper restriction of operations within the bounds of a memory buffer vulnerability that could allow for remote code execution or denial of service",
-   "impact_vi": "Chiếm quyền chạy mã từ xa",
-   "impact_en": "Remote code execution",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-88772",
-   "epss": 0.7657,
-   "epss_pct": 99.6
-  },
-  {
-   "cve": "CVE-2026-88771",
-   "vendor": "Citrix",
-   "product": "NetScaler",
-   "name": "Citrix NetScaler Improper Input Validation Vulnerability",
-   "added": "2026-09-27",
-   "due": "2026-09-30",
-   "due_in_days": -76,
-   "ransomware": "Unknown",
-   "desc": "Citrix NetScaler ADC and NetScaler Gateway contain an improper input validation vulnerability that could allow an unauthenticated attacker to execute arbitrary commands.",
-   "impact_vi": "Đang bị khai thác thật",
-   "impact_en": "Actively exploited",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-88771",
-   "epss": 0.8185,
-   "epss_pct": 99.7
+   "epss_pct": 98.1
   }
  ],
  "incidents": [
@@ -2209,26 +2209,26 @@
  ],
  "watchlist": [
   {
-   "cve": "CVE-2025-53771",
-   "title": "Microsoft SharePoint Server Spoofing Vulnerability",
-   "desc": "Improper authentication in Microsoft Office SharePoint allows an unauthorized attacker to perform spoofing over a network.",
-   "vendor": "Microsoft",
-   "product": "Microsoft SharePoint Enterprise Server 2016",
-   "published": "2025-07-20",
-   "epss": 0.9982,
-   "epss_pct": 100.0,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2025-53771"
-  },
-  {
    "cve": "CVE-2026-43284",
    "title": "xfrm: esp: avoid in-place decrypt on shared skb frags",
    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nxfrm: esp: avoid in-place decrypt on shared skb frags\n\nMSG_SPLICE_PAGES can attach pages from a pipe directly to an skb. TCP\nmarks such skbs with SKBFL",
    "vendor": "Linux",
    "product": "Linux",
    "published": "2026-05-08",
-   "epss": 0.9895,
+   "epss": 0.9927,
    "epss_pct": 99.9,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-43284"
+  },
+  {
+   "cve": "CVE-2026-43500",
+   "title": "rxrpc: Also unshare DATA/RESPONSE packets when paged frags are present",
+   "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nrxrpc: Also unshare DATA/RESPONSE packets when paged frags are present\n\nThe DATA-packet handler in rxrpc_input_call_event() and the RESPONSE\nhandler in",
+   "vendor": "Linux",
+   "product": "Linux",
+   "published": "2026-05-11",
+   "epss": 0.943,
+   "epss_pct": 99.9,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-43500"
   },
   {
    "cve": "CVE-2025-59528",
@@ -2238,19 +2238,8 @@
    "product": "Flowise",
    "published": "2025-09-22",
    "epss": 0.9364,
-   "epss_pct": 99.9,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2025-59528"
-  },
-  {
-   "cve": "CVE-2026-43500",
-   "title": "rxrpc: Also unshare DATA/RESPONSE packets when paged frags are present",
-   "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nrxrpc: Also unshare DATA/RESPONSE packets when paged frags are present\n\nThe DATA-packet handler in rxrpc_input_call_event() and the RESPONSE\nhandler in",
-   "vendor": "Linux",
-   "product": "Linux",
-   "published": "2026-05-11",
-   "epss": 0.9305,
    "epss_pct": 99.8,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-43500"
+   "link": "https://www.cve.org/CVERecord?id=CVE-2025-59528"
   }
  ],
  "sources": [

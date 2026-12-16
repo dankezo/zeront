@@ -1,9 +1,9 @@
 {
  "schema": "zeront-coverage-proposal/1",
- "generated_at": "2026-12-15T03:51:01Z",
+ "generated_at": "2026-12-16T00:33:17Z",
  "generator": "tools/gen_coverage.py (NVD CPE -> feed match rules)",
  "scope": "all",
- "examined": 1829,
+ "examined": 1831,
  "rules_generated": 25,
  "rules": [
   {
@@ -44073,6 +44073,33 @@
    "reason_detail": "CPE products present but none are banner/generator visible: vmware:cloud_foundation, vmware:telco_cloud_infrastructure, vmware:telco_cloud_platform, vmware:vcenter_server"
   },
   {
+   "cve": "CVE-2026-123903",
+   "kev": {
+    "vendor": "Broadcom",
+    "product": "VMware vCenter Server",
+    "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+    "added": "2026-12-15"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "vmware:cloud_foundation",
+     "vmware:telco_cloud_infrastructure",
+     "vmware:telco_cloud_platform",
+     "vmware:vcenter_server"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.\nAffected versions:\nVMware vCenter Server 9.1.x.x: fixed in 9.1.2\nVMware vCen",
+    "cpe_products_seen_all_parts": [
+     "a:vmware:cloud_foundation",
+     "a:vmware:telco_cloud_infrastructure",
+     "a:vmware:telco_cloud_platform",
+     "a:vmware:vcenter_server"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: vmware:cloud_foundation, vmware:telco_cloud_infrastructure, vmware:telco_cloud_platform, vmware:vcenter_server"
+  },
+  {
    "cve": "CVE-2026-124194",
    "kev": {
     "vendor": "Microsoft",
@@ -44535,6 +44562,27 @@
    },
    "reason": "no-configurations",
    "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
+  },
+  {
+   "cve": "CVE-2026-142119",
+   "kev": {
+    "vendor": "ONLYOFFICE",
+    "product": "Workspace",
+    "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+    "added": "2026-12-15"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "onlyoffice:onlyoffice"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+    "cpe_products_seen_all_parts": [
+     "a:onlyoffice:onlyoffice"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: onlyoffice:onlyoffice"
   },
   {
    "cve": "CVE-2026-142748",
