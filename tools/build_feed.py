@@ -196,6 +196,9 @@ def main():
     ap.add_argument("--strict", action="store_true",
                     help="exit non-zero if the live KEV catalog cannot be "
                          "fetched, instead of falling back to the seed")
+    ap.add_argument("--no-incident-scan", action="store_true",
+                    help="skip the automated RSS incident scan "
+                         "(seed incidents only; offline runs)")
     ap.add_argument("--if-changed", action="store_true",
                     help="write outputs only when substantive content "
                          "changed or the committed feed is older than "
@@ -306,15 +309,38 @@ def main():
         kev_ids = {v["cve"] for v in kev_recent}
     watchlist = fetch_watchlist(kev_ids)
 
-    # Curated major incidents & breaches (hand-picked from the security
-    # watch; these are public incidents, not CVEs, so they live outside
-    # the KEV pipeline). Source file: data/incidents.json.
+    # Major incidents & breaches: hand-curated seed (data/incidents.json)
+    # merged with automated clusters from security-news RSS
+    # (tools/incident_scan.py) - only items naming a tracked CVE, deduped
+    # by CVE cluster, 14-day window, EN/VI template summaries. A scan
+    # failure degrades to seed-only, never to a failed build.
     incidents_path = ROOT / "data" / "incidents.json"
-    incidents = []
+    seed_incidents = []
     if incidents_path.exists():
-        incidents = json.loads(incidents_path.read_text(encoding="utf-8"))
-        incidents.sort(key=lambda x: x.get("date", ""), reverse=True)
-        incidents = incidents[:12]
+        seed_incidents = json.loads(incidents_path.read_text(encoding="utf-8"))
+    auto_incidents = []
+    if not args.no_incident_scan:
+        try:
+            sys.path.insert(0, str(ROOT / "tools"))
+            from incident_scan import merge_incidents, scan_incidents
+            tracked = {v["cve"]: {"vendor": v.get("vendor", ""),
+                                  "product": v.get("product", ""),
+                                  "name": v.get("name", "")}
+                       for v in kev_recent}
+            for f in featured:
+                for c in f.get("cves", []):
+                    tracked.setdefault(c, {"vendor": "", "product": "",
+                                           "name": f.get("title_en", c)})
+            auto_incidents = scan_incidents(tracked, now=now)
+            incidents = merge_incidents(seed_incidents, auto_incidents, cap=12)
+        except Exception as e:
+            print(f"incident scan failed ({e}); seed incidents only",
+                  file=sys.stderr)
+            incidents = sorted(seed_incidents,
+                               key=lambda x: x.get("date", ""), reverse=True)[:12]
+    else:
+        incidents = sorted(seed_incidents,
+                           key=lambda x: x.get("date", ""), reverse=True)[:12]
 
     week_cutoff = (now - timedelta(days=7)).strftime("%Y-%m-%d")
     if kev:
@@ -351,6 +377,7 @@ def main():
             {"name": "NVD - National Vulnerability Database", "url": "https://nvd.nist.gov/"},
             {"name": "FIRST EPSS - global exploitation probability", "url": "https://www.first.org/epss/"},
             {"name": "SecuScan aggregate scan figures (Vietnam)", "url": "https://secuscan.dannyphan.me/"},
+            {"name": "Security press RSS (incident clusters for tracked CVEs)", "url": "https://www.bleepingcomputer.com/"},
         ],
     }
 

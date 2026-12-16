@@ -1,19 +1,19 @@
 {
  "schema": "zeront-feed/2",
- "generated_at": "2026-12-16T00:33:18Z",
+ "generated_at": "2026-12-16T19:43:57Z",
  "generator": "zeront (by SecuScan)",
  "kev_source": "live",
- "kev_catalog_released": "2026-12-15T17:48:53.3599Z",
+ "kev_catalog_released": "2026-12-16T17:50:52.8355Z",
  "data_policy": "Aggregates only. Individual websites are never named or scored in public data.",
  "stats": {
   "sites_tracked_vn": 61169,
   "warnings_sent": 808,
   "replies_received": 76,
-  "kev_total": 1828,
-  "kev_new_this_week": 13,
+  "kev_total": 1849,
+  "kev_new_this_week": 34,
   "kev_recent_count": 100,
-  "kev_recent_newest_added": "2026-12-15",
-  "kev_recent_oldest_added": "2026-09-29",
+  "kev_recent_newest_added": "2026-12-16",
+  "kev_recent_oldest_added": "2026-10-20",
   "aggregates_updated": "2026-11-23"
  },
  "featured": [
@@ -85,6 +85,363 @@
  ],
  "kev_recent": [
   {
+   "cve": "CVE-2026-86934",
+   "vendor": "Claris",
+   "product": "FileMaker Server",
+   "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interf",
+   "impact_vi": "Đang bị khai thác thật",
+   "impact_en": "Actively exploited",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-86934",
+   "epss": 0.0032,
+   "epss_pct": 26.1
+  },
+  {
+   "cve": "CVE-2026-58073",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
+   "impact_vi": "Vượt qua đăng nhập",
+   "impact_en": "Authentication bypass",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-58073",
+   "epss": 0.0032,
+   "epss_pct": 26.3
+  },
+  {
+   "cve": "CVE-2026-58072",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "name": "Veeam Service Provider Console Path Traversal Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+   "impact_vi": "Chiếm quyền chạy mã từ xa",
+   "impact_en": "Remote code execution",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-58072",
+   "epss": 0.0047,
+   "epss_pct": 42.5
+  },
+  {
+   "cve": "CVE-2026-41225",
+   "vendor": "F5",
+   "product": "BIG-IP",
+   "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+   "impact_vi": "Đang bị khai thác thật",
+   "impact_en": "Actively exploited",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-41225",
+   "epss": 0.0037,
+   "epss_pct": 32.4
+  },
+  {
+   "cve": "CVE-2026-142383",
+   "vendor": "Fortinet",
+   "product": "FortiWeb",
+   "name": "Fortinet FortiWeb Path Traversal Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+   "impact_vi": "Đọc file ngoài ý muốn",
+   "impact_en": "Path traversal",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-142383",
+   "epss": 0.0247,
+   "epss_pct": 85.3
+  },
+  {
+   "cve": "CVE-2026-131524",
+   "vendor": "Cisco",
+   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+   "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+   "impact_vi": "Chiếm quyền chạy mã từ xa",
+   "impact_en": "Remote code execution",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-131524",
+   "epss": null,
+   "epss_pct": null
+  },
+  {
+   "cve": "CVE-2026-120017",
+   "vendor": "SAP",
+   "product": "NetWeaver AS ABAP and ABAP Platform",
+   "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, in",
+   "impact_vi": "Đang bị khai thác thật",
+   "impact_en": "Actively exploited",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-120017",
+   "epss": 0.0044,
+   "epss_pct": 39.9
+  },
+  {
+   "cve": "CVE-2025-54249",
+   "vendor": "Adobe",
+   "product": "Experience Manager",
+   "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-30",
+   "due_in_days": 14,
+   "ransomware": "Unknown",
+   "desc": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+   "impact_vi": "Lừa máy chủ gọi vào mạng nội bộ",
+   "impact_en": "Server-side request forgery",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2025-54249",
+   "epss": 0.0225,
+   "epss_pct": 83.8
+  },
+  {
+   "cve": "CVE-2025-46337",
+   "vendor": "ADOdb",
+   "product": "ADOdb",
+   "name": "ADOdb SQL Injection Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+   "impact_vi": "Chèn mã vào truy vấn dữ liệu",
+   "impact_en": "Query injection",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2025-46337",
+   "epss": 0.0077,
+   "epss_pct": 57.4
+  },
+  {
+   "cve": "CVE-2025-4576",
+   "vendor": "Liferay",
+   "product": "Portal and DXP",
+   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could ",
+   "impact_vi": "Chèn mã độc vào trang web",
+   "impact_en": "Cross-site scripting",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2025-4576",
+   "epss": 0.0065,
+   "epss_pct": 52.7
+  },
+  {
+   "cve": "CVE-2025-4388",
+   "vendor": "Liferay",
+   "product": "Portal and DXP",
+   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+   "impact_vi": "Chèn mã độc vào trang web",
+   "impact_en": "Cross-site scripting",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2025-4388",
+   "epss": 0.0389,
+   "epss_pct": 90.7
+  },
+  {
+   "cve": "CVE-2025-4123",
+   "vendor": "Grafana",
+   "product": "Grafana",
+   "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-30",
+   "due_in_days": 14,
+   "ransomware": "Unknown",
+   "desc": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript executi",
+   "impact_vi": "Chèn mã độc vào trang web",
+   "impact_en": "Cross-site scripting",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2025-4123",
+   "epss": 0.974,
+   "epss_pct": 99.9
+  },
+  {
+   "cve": "CVE-2025-29927",
+   "vendor": "Vercel",
+   "product": "Next.js",
+   "name": "Vercel Next.js Improper Authorization Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected",
+   "impact_vi": "Truy cập trái phép dữ liệu/tính năng",
+   "impact_en": "Broken access control",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2025-29927",
+   "epss": 0.9922,
+   "epss_pct": 99.9
+  },
+  {
+   "cve": "CVE-2024-38474",
+   "vendor": "Apache",
+   "product": "HTTP Server",
+   "name": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or",
+   "impact_vi": "Chèn nội dung độc hại vào đầu ra",
+   "impact_en": "Improper output encoding",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2024-38474",
+   "epss": 0.0246,
+   "epss_pct": 85.2
+  },
+  {
+   "cve": "CVE-2024-37152",
+   "vendor": "Argo Project",
+   "product": "Argo CD",
+   "name": "Argo Project Argo CD Improper Authentication Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPa",
+   "impact_vi": "Vượt qua đăng nhập",
+   "impact_en": "Authentication bypass",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2024-37152",
+   "epss": 0.0235,
+   "epss_pct": 84.5
+  },
+  {
+   "cve": "CVE-2024-3157",
+   "vendor": "Google",
+   "product": "Chromium",
+   "name": "Google Chromium Out-of-Bounds Write Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-30",
+   "due_in_days": 14,
+   "ransomware": "Unknown",
+   "desc": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerabi",
+   "impact_vi": "Chiếm quyền chạy mã từ xa",
+   "impact_en": "Remote code execution",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2024-3157",
+   "epss": 0.0086,
+   "epss_pct": 60.1
+  },
+  {
+   "cve": "CVE-2024-25608",
+   "vendor": "Liferay",
+   "product": "Portal and DXP",
+   "name": "Liferay Portal and DXP Open Redirect Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-30",
+   "due_in_days": 14,
+   "ransomware": "Unknown",
+   "desc": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+   "impact_vi": "Đang bị khai thác thật",
+   "impact_en": "Actively exploited",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2024-25608",
+   "epss": 0.0097,
+   "epss_pct": 63.5
+  },
+  {
+   "cve": "CVE-2023-45648",
+   "vendor": "Apache",
+   "product": "Tomcat",
+   "name": "Apache Tomcat Improper Input Validation Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single reque",
+   "impact_vi": "Đang bị khai thác thật",
+   "impact_en": "Actively exploited",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2023-45648",
+   "epss": 0.0588,
+   "epss_pct": 93.5
+  },
+  {
+   "cve": "CVE-2022-32793",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+   "impact_vi": "Chiếm quyền chạy mã từ xa",
+   "impact_en": "Remote code execution",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2022-32793",
+   "epss": 0.0119,
+   "epss_pct": 69.5
+  },
+  {
+   "cve": "CVE-2022-26771",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+   "impact_vi": "Chiếm quyền chạy mã từ xa",
+   "impact_en": "Remote code execution",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2022-26771",
+   "epss": 0.011,
+   "epss_pct": 67.4
+  },
+  {
+   "cve": "CVE-2022-0342",
+   "vendor": "Zyxel",
+   "product": "Multiple Firewalls",
+   "name": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vul",
+   "impact_vi": "Vượt qua đăng nhập",
+   "impact_en": "Authentication bypass",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2022-0342",
+   "epss": 0.9487,
+   "epss_pct": 99.9
+  },
+  {
    "cve": "CVE-2026-142119",
    "vendor": "ONLYOFFICE",
    "product": "Workspace",
@@ -98,8 +455,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-142119",
-   "epss": 0.0586,
-   "epss_pct": 93.5
+   "epss": 0.2646,
+   "epss_pct": 98.1
   },
   {
    "cve": "CVE-2026-123903",
@@ -115,8 +472,8 @@
    "impact_en": "Authentication bypass",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-123903",
-   "epss": 0.2071,
-   "epss_pct": 97.6
+   "epss": 0.8524,
+   "epss_pct": 99.7
   },
   {
    "cve": "CVE-2026-140097",
@@ -132,8 +489,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-140097",
-   "epss": 0.0478,
-   "epss_pct": 92.3
+   "epss": 0.5638,
+   "epss_pct": 99.1
   },
   {
    "cve": "CVE-2026-147577",
@@ -183,8 +540,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-105519",
-   "epss": 0.8794,
-   "epss_pct": 99.8
+   "epss": 0.9576,
+   "epss_pct": 99.9
   },
   {
    "cve": "CVE-2026-0342",
@@ -200,8 +557,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-0342",
-   "epss": 0.0161,
-   "epss_pct": 77.1
+   "epss": 0.0432,
+   "epss_pct": 91.6
   },
   {
    "cve": "CVE-2026-52910",
@@ -217,8 +574,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-52910",
-   "epss": 0.0066,
-   "epss_pct": 53.4
+   "epss": 0.0067,
+   "epss_pct": 53.6
   },
   {
    "cve": "CVE-2026-23871",
@@ -319,8 +676,8 @@
    "impact_en": "Cross-site scripting",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-145693",
-   "epss": 0.2379,
-   "epss_pct": 97.9
+   "epss": 0.3028,
+   "epss_pct": 98.3
   },
   {
    "cve": "CVE-2026-80326",
@@ -337,7 +694,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-80326",
    "epss": 0.0253,
-   "epss_pct": 85.6
+   "epss_pct": 85.7
   },
   {
    "cve": "CVE-2026-80325",
@@ -353,8 +710,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-80325",
-   "epss": 0.3244,
-   "epss_pct": 98.4
+   "epss": 0.3715,
+   "epss_pct": 98.6
   },
   {
    "cve": "CVE-2026-139934",
@@ -404,8 +761,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-61500",
-   "epss": 0.5325,
-   "epss_pct": 99.0
+   "epss": 0.5559,
+   "epss_pct": 99.1
   },
   {
    "cve": "CVE-2026-125160",
@@ -422,7 +779,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-125160",
    "epss": 0.0092,
-   "epss_pct": 61.9
+   "epss_pct": 62.0
   },
   {
    "cve": "CVE-2026-136716",
@@ -469,8 +826,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-129243",
-   "epss": 0.3851,
-   "epss_pct": 98.6
+   "epss": 0.3958,
+   "epss_pct": 98.7
   },
   {
    "cve": "CVE-2026-120705",
@@ -486,7 +843,7 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-120705",
-   "epss": 0.4019,
+   "epss": 0.3969,
    "epss_pct": 98.7
   },
   {
@@ -572,7 +929,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-133303",
    "epss": 0.0155,
-   "epss_pct": 76.3
+   "epss_pct": 76.4
   },
   {
    "cve": "CVE-2026-133275",
@@ -589,7 +946,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-133275",
    "epss": 0.009,
-   "epss_pct": 61.4
+   "epss_pct": 61.5
   },
   {
    "cve": "CVE-2026-103406",
@@ -606,7 +963,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-103406",
    "epss": 0.0182,
-   "epss_pct": 79.8
+   "epss_pct": 79.9
   },
   {
    "cve": "CVE-2025-41450",
@@ -674,7 +1031,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-132224",
    "epss": 0.0112,
-   "epss_pct": 67.7
+   "epss_pct": 67.8
   },
   {
    "cve": "CVE-2026-132165",
@@ -722,7 +1079,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-131914",
    "epss": 0.0424,
-   "epss_pct": 91.4
+   "epss_pct": 91.5
   },
   {
    "cve": "CVE-2026-134624",
@@ -739,7 +1096,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-134624",
    "epss": 0.0186,
-   "epss_pct": 80.2
+   "epss_pct": 80.3
   },
   {
    "cve": "CVE-2026-133968",
@@ -773,7 +1130,7 @@
    "plain_vi": "Thiết bị Cisco Expressway (dùng cho họp và gọi video) bị cài sẵn một thông tin đăng nhập cố định không thay được. Kẻ xấu biết thông tin này và kết nối được vào mạng là chạy được lệnh với quyền cao nhất (root) trên thiết bị trong cụm.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-76466",
    "epss": 0.027,
-   "epss_pct": 86.6
+   "epss_pct": 86.7
   },
   {
    "cve": "CVE-2026-129448",
@@ -824,7 +1181,7 @@
    "plain_vi": "Lỗ hổng nằm ở SAP NetWeaver (phần mềm quản lý doanh nghiệp), ở khâu xử lý câu truy vấn dữ liệu. Kẻ xấu không cần đăng nhập, chèn dữ liệu giả vào câu truy vấn là xem được hoặc sửa đổi thông tin trên máy chủ.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2025-42884",
    "epss": 0.011,
-   "epss_pct": 67.2
+   "epss_pct": 67.3
   },
   {
    "cve": "CVE-2026-90817",
@@ -908,7 +1265,7 @@
    "impact_en": "Remote code execution",
    "plain_vi": "Lỗ hổng nằm ở Puppet Enterprise (phần mềm quản lý cấu hình cho nhiều máy chủ), ở khâu xử lý báo cáo từ các máy con. Một máy con có chứng chỉ hợp lệ gửi dữ liệu giả mạo là chạy được lệnh trên máy chủ quản lý trung tâm.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-115731",
-   "epss": 0.1258,
+   "epss": 0.1227,
    "epss_pct": 96.4
   },
   {
@@ -960,7 +1317,7 @@
    "plain_vi": "Lỗ hổng nằm ở Cisco BroadWorks (hệ thống tổng đài điện thoại qua mạng), ở khâu đọc dữ liệu XML. Kẻ xấu không cần đăng nhập, gửi file XML giả mạo là đọc được thông tin cấu hình nhạy cảm của hệ thống.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-20320",
    "epss": 0.0268,
-   "epss_pct": 86.5
+   "epss_pct": 86.6
   },
   {
    "cve": "CVE-2026-125350",
@@ -976,7 +1333,7 @@
    "impact_en": "Remote code execution",
    "plain_vi": "Lỗ hổng nằm ở nhân trình duyệt Chromium (nền của Chrome và nhiều trình duyệt khác), ở phần xử lý XML. Kẻ xấu tạo một trang web được chế sẵn, ai mở trang đó có thể bị chạy mã độc ngay bên trong trình duyệt.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-125350",
-   "epss": 0.068,
+   "epss": 0.0683,
    "epss_pct": 94.3
   },
   {
@@ -1062,7 +1419,7 @@
    "plain_vi": "Lỗ hổng nằm ở IBM Aspera Faspex (phần mềm truyền file tốc độ cao), ở khâu phân quyền người dùng. Người dùng đã đăng nhập gửi một tin nhắn được chế sẵn là vượt qua được bước kiểm tra quyền, tự nâng quyền của mình lên cao hơn mức được phép.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-123218",
    "epss": 0.0101,
-   "epss_pct": 64.8
+   "epss_pct": 64.9
   },
   {
    "cve": "CVE-2026-123158",
@@ -1156,7 +1513,7 @@
    "plain_vi": "Lỗ hổng nằm ở cơ chế xác thực của các hệ điều hành Apple (iOS, macOS, Safari, tvOS, watchOS). Kẻ xấu đã đọc và ghi được dữ liệu trong máy có thể vượt qua một lớp khóa bảo vệ quan trọng của hệ thống (pointer authentication, cơ chế chống giả mạo địa chỉ trong bộ nhớ).",
    "link": "https://www.cve.org/CVERecord?id=CVE-2024-27834",
    "epss": 0.0103,
-   "epss_pct": 65.3
+   "epss_pct": 65.4
   },
   {
    "cve": "CVE-2026-119977",
@@ -1311,7 +1668,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-41709",
    "epss": 0.009,
-   "epss_pct": 61.3
+   "epss_pct": 61.4
   },
   {
    "cve": "CVE-2026-48356",
@@ -1498,367 +1855,143 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-110936",
    "epss": 0.0046,
-   "epss_pct": 41.5
-  },
-  {
-   "cve": "CVE-2026-106931",
-   "vendor": "EG Secure Solutions",
-   "product": "SiteGuard Server Edition",
-   "name": "EG Secure Solutions SiteGuard Server Edition OS Command Injection Vulnerability",
-   "added": "2026-10-20",
-   "due": "2026-10-23",
-   "due_in_days": -54,
-   "ransomware": "Unknown",
-   "desc": "EG Secure Solutions SiteGuard Server Edition contains an OS command injection vulnerability which may allow an attacker to execute arbitrary OS commands with root or SYSTEM privileges on the system running the affected product.",
-   "impact_vi": "Chiếm quyền chạy mã từ xa",
-   "impact_en": "Remote code execution",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-106931",
-   "epss": 0.0253,
-   "epss_pct": 85.6
-  },
-  {
-   "cve": "CVE-2026-102764",
-   "vendor": "BeyondTrust",
-   "product": "Remote Support",
-   "name": "BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability",
-   "added": "2026-10-16",
-   "due": "2026-10-19",
-   "due_in_days": -58,
-   "ransomware": "Unknown",
-   "desc": "BeyondTrust Remote Support contains an authentication bypass by spoofing vulnerability that could allow a remote attacker to perform file operations on the appliance.",
-   "impact_vi": "Vượt qua đăng nhập",
-   "impact_en": "Authentication bypass",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-102764",
-   "epss": 0.6066,
-   "epss_pct": 99.2
-  },
-  {
-   "cve": "CVE-2025-61624",
-   "vendor": "Fortinet",
-   "product": "Multiple Products",
-   "name": "Fortinet Multiple Products Path Traversal Vulnerability",
-   "added": "2026-10-16",
-   "due": "2026-10-19",
-   "due_in_days": -58,
-   "ransomware": "Unknown",
-   "desc": "FortiOS, FortiPAM, FortiProxy, and FortiSwitchManager contain a path traversal vulnerability that may allow an authenticated attacker with admin profile and at least read-write permissions to write or delete arbitrary files via specific CLI",
-   "impact_vi": "Đọc file ngoài ý muốn",
-   "impact_en": "Path traversal",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2025-61624",
-   "epss": 0.0137,
-   "epss_pct": 73.2
-  },
-  {
-   "cve": "CVE-2026-21589",
-   "vendor": "Atlassian",
-   "product": "Multiple Products",
-   "name": "Atlassian Multiple Products Files or Directories Accessible to External Parties Vulnerability",
-   "added": "2026-10-15",
-   "due": "2026-10-18",
-   "due_in_days": -59,
-   "ransomware": "Unknown",
-   "desc": "Multiple Atlassian products (Bitbucket Data Center ,Confluence Data Center, Jira Service Management Data Center, Jira Software Data Center, Bamboo Data Center, Crowd Data Center, Crucible and Fisheye) contain a files or directories accessib",
-   "impact_vi": "Đang bị khai thác thật",
-   "impact_en": "Actively exploited",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-21589",
-   "epss": 0.9095,
-   "epss_pct": 99.8
-  },
-  {
-   "cve": "CVE-2026-76519",
-   "vendor": "Cisco",
-   "product": "Secure Email Gateway",
-   "name": "Cisco Secure Email Gateway Relative Path Traversal Vulnerability",
-   "added": "2026-10-14",
-   "due": "2026-10-17",
-   "due_in_days": -60,
-   "ransomware": "Unknown",
-   "desc": "Cisco Secure Email Gateway contains a relative path traversal vulnerability that could allow an unauthenticated, remote attacker to write arbitrary files on the underlying operating system.",
-   "impact_vi": "Đọc file ngoài ý muốn",
-   "impact_en": "Path traversal",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-76519",
-   "epss": 0.0662,
-   "epss_pct": 94.1
-  },
-  {
-   "cve": "CVE-2026-105134",
-   "vendor": "Ahsay",
-   "product": "AhsayCBS",
-   "name": "Ahsay AhsayCBS Command Injection Vulnerability",
-   "added": "2026-10-14",
-   "due": "2026-10-17",
-   "due_in_days": -60,
-   "ransomware": "Unknown",
-   "desc": "Ahsay AhsayCBS contains a command injection vulnerability that could allow a remote attacker to execute operating system commands via manipulation of the random parameter in the Replication Receiver component’s /rps/api/json/UpdateReceivers",
-   "impact_vi": "Chiếm quyền chạy mã từ xa",
-   "impact_en": "Remote code execution",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-105134",
-   "epss": 0.8744,
-   "epss_pct": 99.8
-  },
-  {
-   "cve": "CVE-2026-105133",
-   "vendor": "Ahsay",
-   "product": "AhsayCBS",
-   "name": "Ahsay AhsayCBS Improper Authentication Vulnerability",
-   "added": "2026-10-14",
-   "due": "2026-10-17",
-   "due_in_days": -60,
-   "ransomware": "Unknown",
-   "desc": "Ahsay AhsayCBS contains an improper authentication vulnerability that could allow a remote attacker to bypass authentication via manipulation of the random parameter in the API component’s checkSysPwd function. This vulnerability can be cha",
-   "impact_vi": "Vượt qua đăng nhập",
-   "impact_en": "Authentication bypass",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-105133",
-   "epss": 0.8448,
-   "epss_pct": 99.7
-  },
-  {
-   "cve": "CVE-2026-0322",
-   "vendor": "Palo Alto Networks",
-   "product": "PAN-OS",
-   "name": "Palo Alto Networks PAN-OS Code Injection Vulnerability",
-   "added": "2026-10-14",
-   "due": "2026-10-17",
-   "due_in_days": -60,
-   "ransomware": "Unknown",
-   "desc": "Palo Alto Networks PAN-OS contains a code injection vulnerability that could allow an authenticated attacker with network access to execute arbitrary code with root privileges on the firewall.",
-   "impact_vi": "Chiếm quyền chạy mã từ xa",
-   "impact_en": "Remote code execution",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-0322",
-   "epss": 0.0237,
-   "epss_pct": 84.6
-  },
-  {
-   "cve": "CVE-2026-96951",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "name": "Microsoft Windows Command Injection Vulnerability",
-   "added": "2026-10-13",
-   "due": "2026-10-16",
-   "due_in_days": -61,
-   "ransomware": "Unknown",
-   "desc": "Microsoft Windows Shell contains a command injection vulnerability that allows an unauthorized attacker to bypass a security feature over a network.",
-   "impact_vi": "Chiếm quyền chạy mã từ xa",
-   "impact_en": "Remote code execution",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-96951",
-   "epss": 0.1309,
-   "epss_pct": 96.5
-  },
-  {
-   "cve": "CVE-2026-104935",
-   "vendor": "Ivanti",
-   "product": "Connect Secure",
-   "name": "Ivanti Connect Secure Authentication Bypass by Spoofing Vulnerability",
-   "added": "2026-10-13",
-   "due": "2026-10-16",
-   "due_in_days": -61,
-   "ransomware": "Unknown",
-   "desc": "Ivanti Connect Secure contains an authentication bypass by spoofing vulnerability that allows a remote unauthenticated attacker to execute arbitrary commands.",
-   "impact_vi": "Vượt qua đăng nhập",
-   "impact_en": "Authentication bypass",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-104935",
-   "epss": 0.931,
-   "epss_pct": 99.8
-  },
-  {
-   "cve": "CVE-2023-22894",
-   "vendor": "Strapi",
-   "product": "Strapi",
-   "name": "Strapi Cleartext Storage of Sensitive Information Vulnerability",
-   "added": "2026-10-08",
-   "due": "2026-10-11",
-   "due_in_days": -66,
-   "ransomware": "Unknown",
-   "desc": "Strapi contains a cleartext storage of sensitive information vulnerability that could allow attackers with access to the admin panel to discover sensitive user details via the query filter. The impacted product(s) could be end-of-life (EoL)",
-   "impact_vi": "Chiếm quyền chạy mã từ xa",
-   "impact_en": "Remote code execution",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2023-22894",
-   "epss": 0.0375,
-   "epss_pct": 90.4
-  },
-  {
-   "cve": "CVE-2021-3199",
-   "vendor": "ONLYOFFICE",
-   "product": "Docs",
-   "name": "ONLYOFFICE Docs Server Path Traversal Vulnerability",
-   "added": "2026-10-08",
-   "due": "2026-10-11",
-   "due_in_days": -66,
-   "ransomware": "Unknown",
-   "desc": "ONLYOFFICE Docs contains a path traversal vulnerability that can occur when JWT is used, via a /.. sequence in an image upload parameter and could allow for remote code execution.",
-   "impact_vi": "Chiếm quyền chạy mã từ xa",
-   "impact_en": "Remote code execution",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2021-3199",
-   "epss": 0.8871,
-   "epss_pct": 99.8
-  },
-  {
-   "cve": "CVE-2016-3081",
-   "vendor": "Apache",
-   "product": "Struts",
-   "name": "Apache Struts Command Injection Vulnerability",
-   "added": "2026-10-08",
-   "due": "2026-10-11",
-   "due_in_days": -66,
-   "ransomware": "Unknown",
-   "desc": "Apache Struts contains a command injection vulnerability that could allow remote attackers to execute arbitrary code via method:prefix when Dynamic Method Invocation is enabled.",
-   "impact_vi": "Chiếm quyền chạy mã từ xa",
-   "impact_en": "Remote code execution",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2016-3081",
-   "epss": 0.9692,
-   "epss_pct": 99.9
-  },
-  {
-   "cve": "CVE-2015-5477",
-   "vendor": "ISC",
-   "product": "BIND",
-   "name": "ISC BIND Data Processing Errors Vulnerability",
-   "added": "2026-10-08",
-   "due": "2026-10-11",
-   "due_in_days": -66,
-   "ransomware": "Unknown",
-   "desc": "ISC BIND contains a data processing errors vulnerability that could allow remote attackers to cause a denial of service via TKEY queries.",
-   "impact_vi": "Đang bị khai thác thật",
-   "impact_en": "Actively exploited",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2015-5477",
-   "epss": 0.9958,
-   "epss_pct": 99.9
-  },
-  {
-   "cve": "CVE-2015-3306",
-   "vendor": "ProFTPD",
-   "product": "ProFTPD",
-   "name": "ProFTPD Improper Access Control Vulnerability",
-   "added": "2026-10-08",
-   "due": "2026-10-11",
-   "due_in_days": -66,
-   "ransomware": "Unknown",
-   "desc": "ProFTPD contains an improper access control vulnerability that could allow remote attackers to read and write to arbitrary files via the site cpfr and site cpto commands.",
-   "impact_vi": "Truy cập trái phép dữ liệu/tính năng",
-   "impact_en": "Broken access control",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2015-3306",
-   "epss": 0.995,
-   "epss_pct": 99.9
-  },
-  {
-   "cve": "CVE-2026-88779",
-   "vendor": "Citrix",
-   "product": "NetScaler",
-   "name": "Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability",
-   "added": "2026-10-04",
-   "due": "2026-10-07",
-   "due_in_days": -70,
-   "ransomware": "Unknown",
-   "desc": "Citrix NetScaler ADC (formerly Citrix ADC) and Citrix NetScaler Gateway (formerly Citrix Gateway) contain an improper restriction of operations within the bounds of a memory buffer vulnerability that could allow for a denial of service.",
-   "impact_vi": "Đang bị khai thác thật",
-   "impact_en": "Actively exploited",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-88779",
-   "epss": 0.1141,
-   "epss_pct": 96.2
-  },
-  {
-   "cve": "CVE-2026-102490",
-   "vendor": "Zammad GmbH",
-   "product": "Zammad",
-   "name": "Zammad GmbH Zammad Improper Privilege Management Vulnerability",
-   "added": "2026-10-02",
-   "due": "2026-10-05",
-   "due_in_days": -72,
-   "ransomware": "Unknown",
-   "desc": "Zammad GmbH Zammad contains an improper privilege management vulnerability that can allow the local zammad user to escalate privileges to root. This vulnerability can be chained with CVE-2026-102489.",
-   "impact_vi": "Leo thang đặc quyền",
-   "impact_en": "Privilege escalation",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-102490",
-   "epss": 0.123,
-   "epss_pct": 96.4
-  },
-  {
-   "cve": "CVE-2026-102489",
-   "vendor": "Zammad GmbH",
-   "product": "Zammad",
-   "name": "Zammad GmbH Zammad Session Fixation Vulnerability",
-   "added": "2026-10-02",
-   "due": "2026-10-05",
-   "due_in_days": -72,
-   "ransomware": "Unknown",
-   "desc": "Zammad GmbH Zammad contains a session fixation vulnerability that can lead to remote code execution as the zammad user. This vulnerability can be chained with CVE-2026-102490.",
-   "impact_vi": "Chiếm quyền chạy mã từ xa",
-   "impact_en": "Remote code execution",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-102489",
-   "epss": 0.4991,
-   "epss_pct": 98.9
-  },
-  {
-   "cve": "CVE-2026-104286",
-   "vendor": "Fortinet",
-   "product": "FortiMail",
-   "name": "Fortinet FortiMail Path Traversal Vulnerability",
-   "added": "2026-10-01",
-   "due": "2026-10-04",
-   "due_in_days": -73,
-   "ransomware": "Unknown",
-   "desc": "Fortinet FortiMail contains a path traversal and an improper neutralization of NULL byte or NULL character vulnerability that may allow an unauthenticated attacker to write arbitrary files on the underlying system via crafted HTTP or HTTPS ",
-   "impact_vi": "Đọc file ngoài ý muốn",
-   "impact_en": "Path traversal",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-104286",
-   "epss": 0.4844,
-   "epss_pct": 98.9
-  },
-  {
-   "cve": "CVE-2026-76504",
-   "vendor": "Cisco",
-   "product": "Catalyst SD-WAN Manager",
-   "name": "Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability",
-   "added": "2026-09-30",
-   "due": "2026-10-03",
-   "due_in_days": -74,
-   "ransomware": "Unknown",
-   "desc": "Cisco Catalyst SD-WAN Manager contains a hex encoding vulnerability that could allow an unauthenticated, remote attacker to access an affected system with privileges of the admin user due to improper handling of URI encoding in an HTTP requ",
-   "impact_vi": "Đang bị khai thác thật",
-   "impact_en": "Actively exploited",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-76504",
-   "epss": 0.6399,
-   "epss_pct": 99.3
-  },
-  {
-   "cve": "CVE-2026-86950",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-   "added": "2026-09-29",
-   "due": "2026-10-13",
-   "due_in_days": -64,
-   "ransomware": "Unknown",
-   "desc": "Apple iOS, macOS, and iPadOS contain an out-of-bounds write vulnerability in CoreGraphics that may lead to arbitrary code execution.",
-   "impact_vi": "Chiếm quyền chạy mã từ xa",
-   "impact_en": "Remote code execution",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-86950",
-   "epss": 0.2737,
-   "epss_pct": 98.1
+   "epss_pct": 41.4
   }
  ],
  "incidents": [
+  {
+   "date": "2026-12-17",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "also_sources": [],
+   "cve": "CVE-2026-131524",
+   "auto": true,
+   "tag_en": "Active exploitation",
+   "tag_vi": "Đang bị khai thác",
+   "title_en": "Cisco Secure Firewall Adaptive Security Appliance (ASA)... (CVE-2026-131524): exploitation in the wild reported",
+   "title_vi": "Cisco Secure Firewall Adaptive Security Appliance (ASA)... (CVE-2026-131524): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-131524 (Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-131524 (Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
+  {
+   "date": "2026-12-16",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+   "also_sources": [
+    "SecurityAffairs",
+    "SecurityWeek"
+   ],
+   "cve": "CVE-2026-120017",
+   "auto": true,
+   "tag_en": "Exploitation reported",
+   "tag_vi": "Có báo cáo khai thác",
+   "title_en": "SAP NetWeaver AS ABAP and ABAP Platform (CVE-2026-120017): exploitation in the wild reported",
+   "title_vi": "SAP NetWeaver AS ABAP and ABAP Platform (CVE-2026-120017): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "3 report(s) from 3 security outlet(s) in the last 14 days link CVE-2026-120017 (SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "3 tin từ 3 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-120017 (SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
+  {
+   "date": "2026-12-16",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+   "also_sources": [
+    "SecurityAffairs"
+   ],
+   "cve": "CVE-2026-123903",
+   "auto": true,
+   "tag_en": "Exploitation reported",
+   "tag_vi": "Có báo cáo khai thác",
+   "title_en": "Broadcom VMware vCenter Server (CVE-2026-123903): exploitation in the wild reported",
+   "title_vi": "Broadcom VMware vCenter Server (CVE-2026-123903): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-123903 (Broadcom VMware vCenter Server Improper Authentication Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "2 tin từ 2 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-123903 (Broadcom VMware vCenter Server Improper Authentication Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
+  {
+   "date": "2026-12-16",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+   "also_sources": [],
+   "cve": "CVE-2026-142383",
+   "auto": true,
+   "tag_en": "Exploitation reported",
+   "tag_vi": "Có báo cáo khai thác",
+   "title_en": "Fortinet FortiWeb (CVE-2026-142383): exploitation in the wild reported",
+   "title_vi": "Fortinet FortiWeb (CVE-2026-142383): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-142383 (Fortinet FortiWeb Path Traversal Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-142383 (Fortinet FortiWeb Path Traversal Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
+  {
+   "date": "2026-12-15",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+   "also_sources": [
+    "SecurityAffairs"
+   ],
+   "cve": "CVE-2026-142748",
+   "auto": true,
+   "tag_en": "Active exploitation",
+   "tag_vi": "Đang bị khai thác",
+   "title_en": "Microsoft .NET Framework (CVE-2026-142748): exploitation in the wild reported",
+   "title_vi": "Microsoft .NET Framework (CVE-2026-142748): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "3 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "3 tin từ 2 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
+  {
+   "date": "2026-12-14",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "also_sources": [],
+   "cve": "CVE-2026-140097",
+   "auto": true,
+   "tag_en": "Exploitation reported",
+   "tag_vi": "Có báo cáo khai thác",
+   "title_en": "Vite Vite (CVE-2026-140097): exploitation in the wild reported",
+   "title_vi": "Vite Vite (CVE-2026-140097): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "2 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-140097 (Vite Improper Encoding or Escaping of Output Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "2 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-140097 (Vite Improper Encoding or Escaping of Output Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
+  {
+   "date": "2026-12-11",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+   "also_sources": [],
+   "cve": "CVE-2026-105519",
+   "auto": true,
+   "tag_en": "Active exploitation",
+   "tag_vi": "Đang bị khai thác",
+   "title_en": "Microsoft Windows (CVE-2026-105519): exploitation in the wild reported",
+   "title_vi": "Microsoft Windows (CVE-2026-105519): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-105519 (Microsoft Windows Improper Resolution of Path Equivalence Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-105519 (Microsoft Windows Improper Resolution of Path Equivalence Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
+  {
+   "date": "2026-12-11",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+   "also_sources": [],
+   "cve": "CVE-2026-147577",
+   "auto": true,
+   "tag_en": "Exploitation reported",
+   "tag_vi": "Có báo cáo khai thác",
+   "title_en": "Fortinet FortiAnalyzer and FortiManager (CVE-2026-147577): exploitation in the wild reported",
+   "title_vi": "Fortinet FortiAnalyzer and FortiManager (CVE-2026-147577): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-147577 (Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-147577 (Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
+  {
+   "date": "2026-12-10",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+   "also_sources": [],
+   "cve": "CVE-2026-0342",
+   "auto": true,
+   "tag_en": "Exploitation reported",
+   "tag_vi": "Có báo cáo khai thác",
+   "title_en": "Palo Alto Networks PAN-OS (CVE-2026-0342): exploitation in the wild reported",
+   "title_vi": "Palo Alto Networks PAN-OS (CVE-2026-0342): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-0342 (Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-0342 (Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
   {
    "date": "2026-12-04",
    "source_name": "Ynet / New York Times",
@@ -1891,17 +2024,6 @@
    "tag_vi": "Chuỗi cung ứng",
    "title_en": "G.SKILL website hacked, software downloads push a Windows backdoor",
    "title_vi": "Website G.SKILL bị chiếm, link tải phần mềm phát tán backdoor"
-  },
-  {
-   "date": "2026-12-04",
-   "source_name": "SecurityWeek",
-   "source_url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-   "summary_en": "Unauthorised activity began Nov 19 inside Acquia's platform; attackers may have copied customer environment configuration data, including environment variables and credentials. Acquia revoked its own keys and told every customer to reissue all secrets stored in their environments.",
-   "summary_vi": "Hoạt động trái phép bắt đầu từ 19/11 trong hệ thống Acquia; kẻ tấn công có thể đã sao chép dữ liệu cấu hình môi trường khách hàng, gồm biến môi trường và thông tin đăng nhập. Acquia đã thu hồi khóa phía mình và yêu cầu mọi khách hàng cấp lại toàn bộ secret đã lưu trong môi trường.",
-   "tag_en": "Platform breach",
-   "tag_vi": "Nền tảng bị xâm nhập",
-   "title_en": "Acquia (Drupal cloud platform) breached, customers told to rotate every stored secret",
-   "title_vi": "Acquia (nền tảng Drupal cloud) bị xâm nhập, khách hàng được yêu cầu xoay toàn bộ khóa"
   }
  ],
  "match_rules": [
@@ -2258,6 +2380,10 @@
   {
    "name": "SecuScan aggregate scan figures (Vietnam)",
    "url": "https://secuscan.dannyphan.me/"
+  },
+  {
+   "name": "Security press RSS (incident clusters for tracked CVEs)",
+   "url": "https://www.bleepingcomputer.com/"
   }
  ]
 }
