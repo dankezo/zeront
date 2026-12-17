@@ -1,6 +1,6 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-17T02:36:47Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Updated: 2026-12-17T10:07:47Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
 Websites tracked in Vietnam: 61169. KEV catalog total: 1850. New KEV this week: 29. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
@@ -159,9 +159,17 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1850. New KEV this week: 
 
 Major public security incidents - breaches, supply-chain compromises and platform incidents. These are not CVEs and carry no Vietnam affected count.
 
+### 2026-12-17 - Fortinet FortiWeb (CVE-2026-142383): exploitation in the wild reported
+- 2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-142383 (Fortinet FortiWeb Path Traversal Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
+- Source: [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html)
+
 ### 2026-12-17 - Cisco Secure Firewall Adaptive Security Appliance (ASA)... (CVE-2026-131524): exploitation in the wild reported
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-131524 (Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html)
+
+### 2026-12-17 - Zyxel Multiple Firewalls (CVE-2022-0342): exploitation in the wild reported
+- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2022-0342 (Zyxel Multiple Firewalls Improper Authentication Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
+- Source: [SecurityAffairs](https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html)
 
 ### 2026-12-16 - SAP NetWeaver AS ABAP and ABAP Platform (CVE-2026-120017): exploitation in the wild reported
 - 3 report(s) from 3 security outlet(s) in the last 14 days link CVE-2026-120017 (SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
@@ -175,10 +183,6 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 - 4 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html)
 
-### 2026-12-16 - Fortinet FortiWeb (CVE-2026-142383): exploitation in the wild reported
-- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-142383 (Fortinet FortiWeb Path Traversal Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
-- Source: [SecurityWeek](https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/)
-
 ### 2026-12-14 - Vite Vite (CVE-2026-140097): exploitation in the wild reported
 - 2 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-140097 (Vite Improper Encoding or Escaping of Output Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html)
@@ -187,18 +191,6 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-145705 (Microsoft Windows Out-of-bounds Read Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html)
 
-### 2026-12-11 - Microsoft Windows (CVE-2026-105519): exploitation in the wild reported
-- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-105519 (Microsoft Windows Improper Resolution of Path Equivalence Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
-- Source: [The Hacker News](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html)
-
-### 2026-12-11 - Fortinet FortiAnalyzer and FortiManager (CVE-2026-147577): exploitation in the wild reported
-- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-147577 (Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
-- Source: [The Hacker News](https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html)
-
-### 2026-12-10 - Palo Alto Networks PAN-OS (CVE-2026-0342): exploitation in the wild reported
-- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-0342 (Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
-- Source: [The Hacker News](https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html)
-
 ### 2026-12-04 - Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems
 - Per the New York Times citing US officials, China-linked hackers used Artex - an open-source AI framework built for defence - to automate intrusions into CIA, FBI and US Department of Agriculture systems. The FBI warned about Artex on Nov 13; the extent of the breaches is still unclear.
 - Source: [Ynet / New York Times](https://www.ynetnews.com/article/by335ilxqx)
@@ -206,5 +198,13 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 ### 2026-12-04 - Woolworths (Australia) breach exposes ~14 million customer records
 - Attackers gained unauthorised access to the Australian supermarket giant's customer database: names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers. Credit card details, bank data and passwords were not affected, per the company.
 - Source: [BleepingComputer](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)
+
+### 2026-12-04 - G.SKILL website hacked, software downloads push a Windows backdoor
+- Download links on the official gskill.com were altered to point to a lookalike domain, gskill.cfd (registered Dec 1), serving installers disguised as Trident Z Lighting Control with a Windows backdoor. Avoid downloading G.SKILL software until the company confirms the links are safe.
+- Source: [BleepingComputer](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
+
+### 2026-12-04 - Acquia (Drupal cloud platform) breached, customers told to rotate every stored secret
+- Unauthorised activity began Nov 19 inside Acquia's platform; attackers may have copied customer environment configuration data, including environment variables and credentials. Acquia revoked its own keys and told every customer to reissue all secrets stored in their environments.
+- Source: [SecurityWeek](https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/)
 
 Data policy: aggregates only; individual websites are never named. License: MIT. Machine-readable: feed.json (schema zeront-feed/2), feed.xml (RSS), llms.txt.
