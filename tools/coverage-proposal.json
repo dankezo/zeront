@@ -1,6 +1,6 @@
 {
  "schema": "zeront-coverage-proposal/1",
- "generated_at": "2026-12-16T21:53:50Z",
+ "generated_at": "2026-12-17T02:36:47Z",
  "generator": "tools/gen_coverage.py (NVD CPE -> feed match rules)",
  "scope": "all",
  "examined": 1853,
@@ -45069,10 +45069,12 @@
    },
    "derivation": {
     "cpe_products_seen": [],
-    "dropped": []
+    "dropped": [],
+    "nvd_description_excerpt": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+    "cpe_products_seen_all_parts": []
    },
-   "reason": "no-nvd-record",
-   "reason_detail": "NVD API returned no record"
+   "reason": "no-configurations",
+   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
   },
   {
    "cve": "CVE-2026-145717",

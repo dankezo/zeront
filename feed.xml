@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Wed, 16 Dec 2026 21:53:51 +0000</lastBuildDate>
+ <lastBuildDate>Thu, 17 Dec 2026 02:36:47 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -748,18 +748,18 @@
    <description>2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-123903 (Broadcom VMware vCenter Server Improper Authentication Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
+   <title>[Incident] Microsoft .NET Framework (CVE-2026-142748): exploitation in the wild reported</title>
+   <link>https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html</link>
+   <guid>https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html</guid>
+   <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+   <description>4 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+  </item>
+  <item>
    <title>[Incident] Fortinet FortiWeb (CVE-2026-142383): exploitation in the wild reported</title>
    <link>https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/</link>
    <guid>https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/</guid>
    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
    <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-142383 (Fortinet FortiWeb Path Traversal Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
-  </item>
-  <item>
-   <title>[Incident] Microsoft .NET Framework (CVE-2026-142748): exploitation in the wild reported</title>
-   <link>https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html</link>
-   <guid>https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html</guid>
-   <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-   <description>3 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] Vite Vite (CVE-2026-140097): exploitation in the wild reported</title>
