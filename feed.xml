@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Thu, 17 Dec 2026 10:07:47 +0000</lastBuildDate>
+ <lastBuildDate>Thu, 17 Dec 2026 16:43:16 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -738,7 +738,7 @@
    <link>https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html</link>
    <guid>https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html</guid>
    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-131524 (Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+   <description>2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-131524 (Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] Zyxel Multiple Firewalls (CVE-2022-0342): exploitation in the wild reported</title>
@@ -748,11 +748,18 @@
    <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2022-0342 (Zyxel Multiple Firewalls Improper Authentication Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
+   <title>[Incident] Microsoft Windows (CVE-2026-145705): exploitation in the wild reported</title>
+   <link>https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/</link>
+   <guid>https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/</guid>
+   <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-145705 (Microsoft Windows Out-of-bounds Read Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+  </item>
+  <item>
    <title>[Incident] SAP NetWeaver AS ABAP and ABAP Platform (CVE-2026-120017): exploitation in the wild reported</title>
    <link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html</link>
    <guid>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html</guid>
    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-   <description>3 report(s) from 3 security outlet(s) in the last 14 days link CVE-2026-120017 (SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+   <description>2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-120017 (SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] Broadcom VMware vCenter Server (CVE-2026-123903): exploitation in the wild reported</title>
@@ -774,13 +781,6 @@
    <guid>https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html</guid>
    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
    <description>2 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-140097 (Vite Improper Encoding or Escaping of Output Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
-  </item>
-  <item>
-   <title>[Incident] Microsoft Windows (CVE-2026-145705): exploitation in the wild reported</title>
-   <link>https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html</link>
-   <guid>https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html</guid>
-   <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-145705 (Microsoft Windows Out-of-bounds Read Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems</title>
