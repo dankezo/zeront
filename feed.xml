@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Thu, 17 Dec 2026 16:43:16 +0000</lastBuildDate>
+ <lastBuildDate>Thu, 17 Dec 2026 21:22:20 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -25,6 +25,27 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-126187</guid>
    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
    <description>react-server-dom-webpack / parcel / turbopack on React 19.0.0 before fixes 19.0.9, 19.1.10, 19.2.9, 19.3.1 Fix: Upgrade the react-server-dom-* packages to the fixed release for your React branch. Confirmed affected sites in Vietnam (aggregate): 10.</description>
+  </item>
+  <item>
+   <title>CVE-2026-154269 - Drupal Core: Drupal Core Missing Authorization Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-154269</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-154269</guid>
+   <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to a</description>
+  </item>
+  <item>
+   <title>CVE-2026-151754 - Barracuda Networks Email Security Gateway (ESG): Barracuda Email Security Gateway OS Command Injection Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-151754</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-151754</guid>
+   <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation ma</description>
+  </item>
+  <item>
+   <title>CVE-2026-133146 - Ping Identity PingAM: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-133146</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-133146</guid>
+   <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, </description>
   </item>
   <item>
    <title>CVE-2026-86934 - Claris FileMaker Server: Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability</title>
@@ -706,27 +727,6 @@
    <description>Plex Media Server contains an external control of file name or path vulnerability which can allow an admin user to write arbitrary files that may be executed on load. This vulnerability can be chained with CVE-2026-96652, CVE-2026-96654, an</description>
   </item>
   <item>
-   <title>CVE-2026-96655 - Plex Media Server: Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-96655</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-96655</guid>
-   <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-   <description>Plex Media Server contains a server-side request forgery (SSRF) vulnerability that could allow an authenticated user to request arbitrary internal or external addresses via the '/video/:/transcode/universal' path parameter. This vulnerabili</description>
-  </item>
-  <item>
-   <title>CVE-2026-96654 - Plex Media Server: Plex Media Server Improper Neutralization of Encoded URI Schemes in a Web Page Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-96654</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-96654</guid>
-   <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-   <description>Plex Media Server contains an improper neutralization of encoded URI schemes in a web page vulnerability that could allow an attacker to call other plugins' functions and supply their own parameters. This vulnerability can be chained with C</description>
-  </item>
-  <item>
-   <title>CVE-2026-96652 - Plex Media Server: Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-96652</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-96652</guid>
-   <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-   <description>Plex Media Server contains a server-side request forgery (SSRF) vulnerability which could allow an attacker using any X-Plex-Token value to include a full URL in the 'protocol' parameter and force the Plex server to POST to the attacker's c</description>
-  </item>
-  <item>
    <title>[Incident] Fortinet FortiWeb (CVE-2026-142383): exploitation in the wild reported</title>
    <link>https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html</link>
    <guid>https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html</guid>
@@ -777,10 +777,10 @@
   </item>
   <item>
    <title>[Incident] Vite Vite (CVE-2026-140097): exploitation in the wild reported</title>
-   <link>https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html</link>
-   <guid>https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html</guid>
+   <link>https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</link>
+   <guid>https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</guid>
    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-   <description>2 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-140097 (Vite Improper Encoding or Escaping of Output Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-140097 (Vite Improper Encoding or Escaping of Output Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems</title>

@@ -1,9 +1,9 @@
 {
  "schema": "zeront-coverage-proposal/1",
- "generated_at": "2026-12-17T16:43:15Z",
+ "generated_at": "2026-12-17T21:22:19Z",
  "generator": "tools/gen_coverage.py (NVD CPE -> feed match rules)",
  "scope": "all",
- "examined": 1853,
+ "examined": 1856,
  "rules_generated": 26,
  "rules": [
   {
@@ -44701,6 +44701,21 @@
    "reason_detail": "CPE products present but none are banner/generator visible: optimizely:web_experimentation"
   },
   {
+   "cve": "CVE-2026-133146",
+   "kev": {
+    "vendor": "Ping Identity",
+    "product": "PingAM",
+    "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+    "added": "2026-12-17"
+   },
+   "derivation": {
+    "cpe_products_seen": [],
+    "dropped": []
+   },
+   "reason": "no-nvd-record",
+   "reason_detail": "NVD API returned no record"
+  },
+  {
    "cve": "CVE-2026-133275",
    "kev": {
     "vendor": "Mitel",
@@ -45123,6 +45138,29 @@
    "reason_detail": "CPE products present but none are banner/generator visible: fortinet:fortianalyzer, fortinet:fortianalyzer_cloud, fortinet:fortimanager"
   },
   {
+   "cve": "CVE-2026-151754",
+   "kev": {
+    "vendor": "Barracuda Networks",
+    "product": "Email Security Gateway (ESG)",
+    "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+    "added": "2026-12-17"
+   },
+   "derivation": {
+    "cpe_products_seen": [],
+    "dropped": [],
+    "nvd_description_excerpt": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mai",
+    "cpe_products_seen_all_parts": [
+     "o:barracuda:email_security_gateway_300_firmware",
+     "o:barracuda:email_security_gateway_400_firmware",
+     "o:barracuda:email_security_gateway_600_firmware",
+     "o:barracuda:email_security_gateway_800_firmware",
+     "o:barracuda:email_security_gateway_900_firmware"
+    ]
+   },
+   "reason": "no-application-cpe",
+   "reason_detail": "CPEs are OS/hardware parts only, no application CPE: o:barracuda:email_security_gateway_300_firmware, o:barracuda:email_security_gateway_400_firmware, o:barracuda:email_security_gateway_600_firmware, o:barracuda:email_security_gateway_800_firmware, o:barracuda:email_security_gateway_900_firmware"
+  },
+  {
    "cve": "CVE-2026-15409",
    "kev": {
     "vendor": "SonicWall",
@@ -45167,6 +45205,21 @@
    },
    "reason": "no-banner-product",
    "reason_detail": "CPE products present but none are banner/generator visible: sonicwall:sma8200v"
+  },
+  {
+   "cve": "CVE-2026-154269",
+   "kev": {
+    "vendor": "Drupal",
+    "product": "Core",
+    "name": "Drupal Core Missing Authorization Vulnerability",
+    "added": "2026-12-17"
+   },
+   "derivation": {
+    "cpe_products_seen": [],
+    "dropped": []
+   },
+   "reason": "no-nvd-record",
+   "reason_detail": "NVD API returned no record"
   },
   {
    "cve": "CVE-2026-1603",

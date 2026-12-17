@@ -1,7 +1,7 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-17T16:43:16Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
-Websites tracked in Vietnam: 61169. KEV catalog total: 1850. New KEV this week: 29. Warnings sent: 808.
+Updated: 2026-12-17T21:22:20Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Websites tracked in Vietnam: 61169. KEV catalog total: 1853. New KEV this week: 32. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
 
@@ -17,10 +17,13 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1850. New KEV this week: 
 - Recorded in the 23 Nov 2026 morning scan. Exploitation conditions are narrow (only specific React Server Components data patterns) - each site needs individual checking.
 - Fix: Upgrade the react-server-dom-* packages to the fixed release for your React branch.
 
-## Newest 100 in CISA KEV (added 2026-10-20 to 2026-12-16)
+## Newest 100 in CISA KEV (added 2026-10-20 to 2026-12-17)
 
 | CVE | Flaw | Impact | CISA due | EPSS |
 |---|---|---|---|---|
+| [CVE-2026-154269](https://www.cve.org/CVERecord?id=CVE-2026-154269) | Drupal Core - Drupal Core Missing Authorization Vulnerability | Broken access control | 2026-12-20 | - |
+| [CVE-2026-151754](https://www.cve.org/CVERecord?id=CVE-2026-151754) | Barracuda Networks Email Security Gateway (ESG) - Barracuda Email Security Gateway OS Command Injection Vulnerability | Remote code execution | 2026-12-20 | 1% |
+| [CVE-2026-133146](https://www.cve.org/CVERecord?id=CVE-2026-133146) | Ping Identity PingAM - Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability | Actively exploited | 2026-12-20 | - |
 | [CVE-2026-86934](https://www.cve.org/CVERecord?id=CVE-2026-86934) | Claris FileMaker Server - Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability | Actively exploited | 2026-12-19 | 1% |
 | [CVE-2026-58073](https://www.cve.org/CVERecord?id=CVE-2026-58073) | Veeam Service Provider Console - Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2026-12-19 | 2% |
 | [CVE-2026-58072](https://www.cve.org/CVERecord?id=CVE-2026-58072) | Veeam Service Provider Console - Veeam Service Provider Console Path Traversal Vulnerability | Remote code execution | 2026-12-19 | 1% |
@@ -118,9 +121,6 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1850. New KEV this week: 
 | [CVE-2026-114625](https://www.cve.org/CVERecord?id=CVE-2026-114625) | Arista VeloCloud Orchestrator - Arista VeloCloud Orchestrator SQL Injection Vulnerability | Query injection | 2026-10-26 | 9% |
 | [CVE-2026-110447](https://www.cve.org/CVERecord?id=CVE-2026-110447) | Collabora Collabora Online – Built-in CODE Server - Collabora Online – Built-in CODE Server OS Command Injection Vulnerability | Remote code execution | 2026-10-26 | 77% |
 | [CVE-2026-96656](https://www.cve.org/CVERecord?id=CVE-2026-96656) | Plex Media Server - Plex Media Server External Control of File Name or Path Vulnerability | Actively exploited | 2026-10-23 | 30% |
-| [CVE-2026-96655](https://www.cve.org/CVERecord?id=CVE-2026-96655) | Plex Media Server - Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability | Server-side request forgery | 2026-11-03 | 16% |
-| [CVE-2026-96654](https://www.cve.org/CVERecord?id=CVE-2026-96654) | Plex Media Server - Plex Media Server Improper Neutralization of Encoded URI Schemes in a Web Page Vulnerability | Actively exploited | 2026-10-23 | 19% |
-| [CVE-2026-96652](https://www.cve.org/CVERecord?id=CVE-2026-96652) | Plex Media Server - Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability | Server-side request forgery | 2026-11-03 | 21% |
 
 ## Auto-derived match rules (from NVD data)
 
@@ -188,8 +188,8 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 - Source: [The Hacker News](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html)
 
 ### 2026-12-14 - Vite Vite (CVE-2026-140097): exploitation in the wild reported
-- 2 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-140097 (Vite Improper Encoding or Escaping of Output Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
-- Source: [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html)
+- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-140097 (Vite Improper Encoding or Escaping of Output Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
+- Source: [The Hacker News](https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html)
 
 ### 2026-12-04 - Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems
 - Per the New York Times citing US officials, China-linked hackers used Artex - an open-source AI framework built for defence - to automate intrusions into CIA, FBI and US Department of Agriculture systems. The FBI warned about Artex on Nov 13; the extent of the breaches is still unclear.
