@@ -1,6 +1,6 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-18T14:03:23Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Updated: 2026-12-18T19:02:59Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
 Websites tracked in Vietnam: 61169. KEV catalog total: 1853. New KEV this week: 28. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
@@ -21,30 +21,30 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1853. New KEV this week: 
 
 | CVE | Flaw | Impact | CISA due | EPSS |
 |---|---|---|---|---|
-| [CVE-2026-154269](https://www.cve.org/CVERecord?id=CVE-2026-154269) | Drupal Core - Drupal Core Missing Authorization Vulnerability | Broken access control | 2026-12-20 | - |
-| [CVE-2026-151754](https://www.cve.org/CVERecord?id=CVE-2026-151754) | Barracuda Networks Email Security Gateway (ESG) - Barracuda Email Security Gateway OS Command Injection Vulnerability | Remote code execution | 2026-12-20 | 1% |
-| [CVE-2026-133146](https://www.cve.org/CVERecord?id=CVE-2026-133146) | Ping Identity PingAM - Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability | Actively exploited | 2026-12-20 | - |
-| [CVE-2026-86934](https://www.cve.org/CVERecord?id=CVE-2026-86934) | Claris FileMaker Server - Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability | Actively exploited | 2026-12-19 | 1% |
+| [CVE-2026-154269](https://www.cve.org/CVERecord?id=CVE-2026-154269) | Drupal Core - Drupal Core Missing Authorization Vulnerability | Broken access control | 2026-12-20 | 1% |
+| [CVE-2026-151754](https://www.cve.org/CVERecord?id=CVE-2026-151754) | Barracuda Networks Email Security Gateway (ESG) - Barracuda Email Security Gateway OS Command Injection Vulnerability | Remote code execution | 2026-12-20 | 2% |
+| [CVE-2026-133146](https://www.cve.org/CVERecord?id=CVE-2026-133146) | Ping Identity PingAM - Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability | Actively exploited | 2026-12-20 | 1% |
+| [CVE-2026-86934](https://www.cve.org/CVERecord?id=CVE-2026-86934) | Claris FileMaker Server - Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability | Actively exploited | 2026-12-19 | 10% |
 | [CVE-2026-58073](https://www.cve.org/CVERecord?id=CVE-2026-58073) | Veeam Service Provider Console - Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2026-12-19 | 2% |
 | [CVE-2026-58072](https://www.cve.org/CVERecord?id=CVE-2026-58072) | Veeam Service Provider Console - Veeam Service Provider Console Path Traversal Vulnerability | Remote code execution | 2026-12-19 | 1% |
 | [CVE-2026-41225](https://www.cve.org/CVERecord?id=CVE-2026-41225) | F5 BIG-IP - F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability | Actively exploited | 2026-12-19 | 1% |
-| [CVE-2026-145705](https://www.cve.org/CVERecord?id=CVE-2026-145705) | Microsoft Windows - Microsoft Windows Out-of-bounds Read Vulnerability | Actively exploited | 2026-12-19 | 75% |
-| [CVE-2026-142383](https://www.cve.org/CVERecord?id=CVE-2026-142383) | Fortinet FortiWeb - Fortinet FortiWeb Path Traversal Vulnerability | Path traversal | 2026-12-19 | 5% |
-| [CVE-2026-131524](https://www.cve.org/CVERecord?id=CVE-2026-131524) | Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software - Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability | Remote code execution | 2026-12-19 | 9% |
+| [CVE-2026-145705](https://www.cve.org/CVERecord?id=CVE-2026-145705) | Microsoft Windows - Microsoft Windows Out-of-bounds Read Vulnerability | Actively exploited | 2026-12-19 | 79% |
+| [CVE-2026-142383](https://www.cve.org/CVERecord?id=CVE-2026-142383) | Fortinet FortiWeb - Fortinet FortiWeb Path Traversal Vulnerability | Path traversal | 2026-12-19 | 58% |
+| [CVE-2026-131524](https://www.cve.org/CVERecord?id=CVE-2026-131524) | Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software - Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability | Remote code execution | 2026-12-19 | 10% |
 | [CVE-2026-120017](https://www.cve.org/CVERecord?id=CVE-2026-120017) | SAP NetWeaver AS ABAP and ABAP Platform - SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability | Actively exploited | 2026-12-19 | 1% |
-| [CVE-2025-54249](https://www.cve.org/CVERecord?id=CVE-2025-54249) | Adobe Experience Manager - Adobe Experience Manager Server-Side Request Forgery Vulnerability | Server-side request forgery | 2026-12-30 | 25% |
-| [CVE-2025-46337](https://www.cve.org/CVERecord?id=CVE-2025-46337) | ADOdb ADOdb - ADOdb SQL Injection Vulnerability | Query injection | 2026-12-19 | 1% |
+| [CVE-2025-54249](https://www.cve.org/CVERecord?id=CVE-2025-54249) | Adobe Experience Manager - Adobe Experience Manager Server-Side Request Forgery Vulnerability | Server-side request forgery | 2026-12-30 | 26% |
+| [CVE-2025-46337](https://www.cve.org/CVERecord?id=CVE-2025-46337) | ADOdb ADOdb - ADOdb SQL Injection Vulnerability | Query injection | 2026-12-19 | 2% |
 | [CVE-2025-4576](https://www.cve.org/CVERecord?id=CVE-2025-4576) | Liferay Portal and DXP - Liferay Portal and DXP Cross-Site Scripting Vulnerability | Cross-site scripting | 2026-12-19 | 4% |
 | [CVE-2025-4388](https://www.cve.org/CVERecord?id=CVE-2025-4388) | Liferay Portal and DXP - Liferay Portal and DXP Cross-Site Scripting Vulnerability | Cross-site scripting | 2026-12-19 | 17% |
 | [CVE-2025-4123](https://www.cve.org/CVERecord?id=CVE-2025-4123) | Grafana Grafana - Grafana Cross-Site Scripting and Open Redirect Vulnerability | Cross-site scripting | 2026-12-30 | 99% |
 | [CVE-2025-29927](https://www.cve.org/CVERecord?id=CVE-2025-29927) | Vercel Next.js - Vercel Next.js Improper Authorization Vulnerability | Broken access control | 2026-12-19 | 99% |
 | [CVE-2024-38474](https://www.cve.org/CVERecord?id=CVE-2024-38474) | Apache HTTP Server - Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability | Improper output encoding | 2026-12-19 | 4% |
-| [CVE-2024-37152](https://www.cve.org/CVERecord?id=CVE-2024-37152) | Argo Project Argo CD - Argo Project Argo CD Improper Authentication Vulnerability | Authentication bypass | 2026-12-19 | 19% |
+| [CVE-2024-37152](https://www.cve.org/CVERecord?id=CVE-2024-37152) | Argo Project Argo CD - Argo Project Argo CD Improper Authentication Vulnerability | Authentication bypass | 2026-12-19 | 20% |
 | [CVE-2024-3157](https://www.cve.org/CVERecord?id=CVE-2024-3157) | Google Chromium - Google Chromium Out-of-Bounds Write Vulnerability | Remote code execution | 2026-12-30 | 2% |
 | [CVE-2024-25608](https://www.cve.org/CVERecord?id=CVE-2024-25608) | Liferay Portal and DXP - Liferay Portal and DXP Open Redirect Vulnerability | Actively exploited | 2026-12-30 | 2% |
-| [CVE-2023-45648](https://www.cve.org/CVERecord?id=CVE-2023-45648) | Apache Tomcat - Apache Tomcat Improper Input Validation Vulnerability | Actively exploited | 2026-12-19 | 25% |
+| [CVE-2023-45648](https://www.cve.org/CVERecord?id=CVE-2023-45648) | Apache Tomcat - Apache Tomcat Improper Input Validation Vulnerability | Actively exploited | 2026-12-19 | 28% |
 | [CVE-2022-32793](https://www.cve.org/CVERecord?id=CVE-2022-32793) | Apple Multiple Products - Apple Multiple Products Out-of-Bounds Write Vulnerability | Remote code execution | 2026-12-19 | 2% |
-| [CVE-2022-26771](https://www.cve.org/CVERecord?id=CVE-2022-26771) | Apple Multiple Products - Apple Multiple Products Out-of-Bounds Write Vulnerability | Remote code execution | 2026-12-19 | 2% |
+| [CVE-2022-26771](https://www.cve.org/CVERecord?id=CVE-2022-26771) | Apple Multiple Products - Apple Multiple Products Out-of-Bounds Write Vulnerability | Remote code execution | 2026-12-19 | 3% |
 | [CVE-2022-0342](https://www.cve.org/CVERecord?id=CVE-2022-0342) | Zyxel Multiple Firewalls - Zyxel Multiple Firewalls Improper Authentication Vulnerability | Authentication bypass | 2026-12-19 | 100% |
 | [CVE-2026-142119](https://www.cve.org/CVERecord?id=CVE-2026-142119) | ONLYOFFICE Workspace - ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability | Actively exploited | 2026-12-18 | 28% |
 | [CVE-2026-123903](https://www.cve.org/CVERecord?id=CVE-2026-123903) | Broadcom VMware vCenter Server - Broadcom VMware vCenter Server Improper Authentication Vulnerability | Authentication bypass | 2026-12-18 | 86% |
@@ -60,8 +60,8 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1853. New KEV this week: 
 | [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748) | Microsoft .NET Framework - Microsoft .NET Framework Code Injection Vulnerability | Remote code execution | 2026-12-12 | 100% |
 | [CVE-2026-131530](https://www.cve.org/CVERecord?id=CVE-2026-131530) | Cisco Secure Email Gateway - Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability | Actively exploited | 2026-12-12 | 10% |
 | [CVE-2026-145693](https://www.cve.org/CVERecord?id=CVE-2026-145693) | Microsoft Exchange Server - Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability | Cross-site scripting | 2026-12-10 | 30% |
-| [CVE-2026-80326](https://www.cve.org/CVERecord?id=CVE-2026-80326) | Ping Identity PingIDM - Ping Identity PingIDM Improper Preservation of Permissions Vulnerability | Actively exploited | 2026-12-07 | 3% |
-| [CVE-2026-80325](https://www.cve.org/CVERecord?id=CVE-2026-80325) | Ping Identity PingIDM - Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability | Actively exploited | 2026-12-07 | 37% |
+| [CVE-2026-80326](https://www.cve.org/CVERecord?id=CVE-2026-80326) | Ping Identity PingIDM - Ping Identity PingIDM Improper Preservation of Permissions Vulnerability | Actively exploited | 2026-12-07 | 2% |
+| [CVE-2026-80325](https://www.cve.org/CVERecord?id=CVE-2026-80325) | Ping Identity PingIDM - Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability | Actively exploited | 2026-12-07 | 33% |
 | [CVE-2026-139934](https://www.cve.org/CVERecord?id=CVE-2026-139934) | Microsoft Azure API Management (APIM) - Microsoft Azure API Management Incorrect Authorization Vulnerability | Actively exploited | 2026-12-07 | 12% |
 | [CVE-2026-87887](https://www.cve.org/CVERecord?id=CVE-2026-87887) | Acronis Acronis Backup - Acronis Acronis Backup Incorrect Authorization Vulnerability | Information disclosure | 2026-12-17 | 5% |
 | [CVE-2026-61500](https://www.cve.org/CVERecord?id=CVE-2026-61500) | Rejetto HTTP File Server (HFS) - Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability | Remote code execution | 2026-12-03 | 56% |
@@ -183,10 +183,6 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2022-0342 (Zyxel Multiple Firewalls Improper Authentication Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [SecurityAffairs](https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html)
 
-### 2026-12-17 - Microsoft Windows (CVE-2026-145705): exploitation in the wild reported
-- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-145705 (Microsoft Windows Out-of-bounds Read Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
-- Source: [SecurityWeek](https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/)
-
 ### 2026-12-16 - SAP NetWeaver AS ABAP and ABAP Platform (CVE-2026-120017): exploitation in the wild reported
 - 2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-120017 (SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html)
@@ -206,5 +202,9 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 ### 2026-12-04 - Woolworths (Australia) breach exposes ~14 million customer records
 - Attackers gained unauthorised access to the Australian supermarket giant's customer database: names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers. Credit card details, bank data and passwords were not affected, per the company.
 - Source: [BleepingComputer](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)
+
+### 2026-12-04 - G.SKILL website hacked, software downloads push a Windows backdoor
+- Download links on the official gskill.com were altered to point to a lookalike domain, gskill.cfd (registered Dec 1), serving installers disguised as Trident Z Lighting Control with a Windows backdoor. Avoid downloading G.SKILL software until the company confirms the links are safe.
+- Source: [BleepingComputer](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
 
 Data policy: aggregates only; individual websites are never named. License: MIT. Machine-readable: feed.json (schema zeront-feed/2), feed.xml (RSS), llms.txt.

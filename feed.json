@@ -1,6 +1,6 @@
 {
  "schema": "zeront-feed/2",
- "generated_at": "2026-12-18T14:03:23Z",
+ "generated_at": "2026-12-18T19:02:59Z",
  "generator": "zeront (by SecuScan)",
  "kev_source": "live",
  "kev_catalog_released": "2026-12-17T20:04:47.4534Z",
@@ -98,8 +98,8 @@
    "impact_en": "Broken access control",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-154269",
-   "epss": null,
-   "epss_pct": null
+   "epss": 0.006,
+   "epss_pct": 50.5
   },
   {
    "cve": "CVE-2026-151754",
@@ -115,8 +115,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-151754",
-   "epss": 0.0115,
-   "epss_pct": 68.4
+   "epss": 0.023,
+   "epss_pct": 84.2
   },
   {
    "cve": "CVE-2026-133146",
@@ -132,8 +132,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-133146",
-   "epss": null,
-   "epss_pct": null
+   "epss": 0.0085,
+   "epss_pct": 60.0
   },
   {
    "cve": "CVE-2026-86934",
@@ -149,8 +149,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-86934",
-   "epss": 0.0081,
-   "epss_pct": 58.7
+   "epss": 0.1048,
+   "epss_pct": 96.0
   },
   {
    "cve": "CVE-2026-58073",
@@ -166,8 +166,8 @@
    "impact_en": "Authentication bypass",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-58073",
-   "epss": 0.0153,
-   "epss_pct": 76.1
+   "epss": 0.0163,
+   "epss_pct": 77.5
   },
   {
    "cve": "CVE-2026-58072",
@@ -183,8 +183,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-58072",
-   "epss": 0.0129,
-   "epss_pct": 71.6
+   "epss": 0.0144,
+   "epss_pct": 74.7
   },
   {
    "cve": "CVE-2026-41225",
@@ -200,8 +200,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-41225",
-   "epss": 0.0079,
-   "epss_pct": 58.0
+   "epss": 0.0086,
+   "epss_pct": 60.3
   },
   {
    "cve": "CVE-2026-145705",
@@ -217,8 +217,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-145705",
-   "epss": 0.7458,
-   "epss_pct": 99.5
+   "epss": 0.7904,
+   "epss_pct": 99.6
   },
   {
    "cve": "CVE-2026-142383",
@@ -234,8 +234,8 @@
    "impact_en": "Path traversal",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-142383",
-   "epss": 0.0479,
-   "epss_pct": 92.3
+   "epss": 0.5813,
+   "epss_pct": 99.1
   },
   {
    "cve": "CVE-2026-131524",
@@ -251,8 +251,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-131524",
-   "epss": 0.0944,
-   "epss_pct": 95.6
+   "epss": 0.0985,
+   "epss_pct": 95.8
   },
   {
    "cve": "CVE-2026-120017",
@@ -268,8 +268,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-120017",
-   "epss": 0.0097,
-   "epss_pct": 63.6
+   "epss": 0.0108,
+   "epss_pct": 66.8
   },
   {
    "cve": "CVE-2025-54249",
@@ -285,8 +285,8 @@
    "impact_en": "Server-side request forgery",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2025-54249",
-   "epss": 0.2463,
-   "epss_pct": 98.0
+   "epss": 0.2579,
+   "epss_pct": 98.1
   },
   {
    "cve": "CVE-2025-46337",
@@ -302,8 +302,8 @@
    "impact_en": "Query injection",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2025-46337",
-   "epss": 0.0137,
-   "epss_pct": 73.3
+   "epss": 0.016,
+   "epss_pct": 77.1
   },
   {
    "cve": "CVE-2025-4576",
@@ -336,7 +336,7 @@
    "impact_en": "Cross-site scripting",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2025-4388",
-   "epss": 0.1656,
+   "epss": 0.1714,
    "epss_pct": 97.2
   },
   {
@@ -353,7 +353,7 @@
    "impact_en": "Cross-site scripting",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2025-4123",
-   "epss": 0.9881,
+   "epss": 0.987,
    "epss_pct": 99.9
   },
   {
@@ -370,7 +370,7 @@
    "impact_en": "Broken access control",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2025-29927",
-   "epss": 0.9921,
+   "epss": 0.9948,
    "epss_pct": 99.9
   },
   {
@@ -387,8 +387,8 @@
    "impact_en": "Improper output encoding",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2024-38474",
-   "epss": 0.0411,
-   "epss_pct": 91.3,
+   "epss": 0.0445,
+   "epss_pct": 91.9,
    "match": {
     "type": "server-version",
     "product": "Apache",
@@ -413,8 +413,8 @@
    "impact_en": "Authentication bypass",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2024-37152",
-   "epss": 0.1862,
-   "epss_pct": 97.4
+   "epss": 0.1999,
+   "epss_pct": 97.6
   },
   {
    "cve": "CVE-2024-3157",
@@ -430,8 +430,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2024-3157",
-   "epss": 0.0164,
-   "epss_pct": 77.6
+   "epss": 0.0185,
+   "epss_pct": 80.2
   },
   {
    "cve": "CVE-2024-25608",
@@ -447,8 +447,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2024-25608",
-   "epss": 0.0196,
-   "epss_pct": 81.4
+   "epss": 0.0206,
+   "epss_pct": 82.3
   },
   {
    "cve": "CVE-2023-45648",
@@ -464,8 +464,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2023-45648",
-   "epss": 0.2519,
-   "epss_pct": 98.0
+   "epss": 0.2781,
+   "epss_pct": 98.2
   },
   {
    "cve": "CVE-2022-32793",
@@ -481,8 +481,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2022-32793",
-   "epss": 0.019,
-   "epss_pct": 80.7
+   "epss": 0.0225,
+   "epss_pct": 83.8
   },
   {
    "cve": "CVE-2022-26771",
@@ -498,8 +498,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2022-26771",
-   "epss": 0.0234,
-   "epss_pct": 84.5
+   "epss": 0.028,
+   "epss_pct": 87.2
   },
   {
    "cve": "CVE-2022-0342",
@@ -515,7 +515,7 @@
    "impact_en": "Authentication bypass",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2022-0342",
-   "epss": 0.9993,
+   "epss": 0.9983,
    "epss_pct": 100.0
   },
   {
@@ -617,7 +617,7 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-105519",
-   "epss": 0.9857,
+   "epss": 0.9918,
    "epss_pct": 99.9
   },
   {
@@ -719,7 +719,7 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-142748",
-   "epss": 0.998,
+   "epss": 0.9981,
    "epss_pct": 100.0
   },
   {
@@ -770,8 +770,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-80326",
-   "epss": 0.0253,
-   "epss_pct": 85.7
+   "epss": 0.02,
+   "epss_pct": 81.9
   },
   {
    "cve": "CVE-2026-80325",
@@ -787,8 +787,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-80325",
-   "epss": 0.3715,
-   "epss_pct": 98.6
+   "epss": 0.3287,
+   "epss_pct": 98.4
   },
   {
    "cve": "CVE-2026-139934",
@@ -805,7 +805,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-139934",
    "epss": 0.1168,
-   "epss_pct": 96.2
+   "epss_pct": 96.3
   },
   {
    "cve": "CVE-2026-87887",
@@ -856,7 +856,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-125160",
    "epss": 0.0092,
-   "epss_pct": 62.0
+   "epss_pct": 62.1
   },
   {
    "cve": "CVE-2026-136716",
@@ -1023,7 +1023,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-133275",
    "epss": 0.009,
-   "epss_pct": 61.5
+   "epss_pct": 61.6
   },
   {
    "cve": "CVE-2026-103406",
@@ -1057,7 +1057,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2025-41450",
    "epss": 0.0509,
-   "epss_pct": 92.7
+   "epss_pct": 92.8
   },
   {
    "cve": "CVE-2023-25915",
@@ -1108,7 +1108,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-132224",
    "epss": 0.0112,
-   "epss_pct": 67.8
+   "epss_pct": 67.9
   },
   {
    "cve": "CVE-2026-132165",
@@ -1173,7 +1173,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-134624",
    "epss": 0.0186,
-   "epss_pct": 80.3
+   "epss_pct": 80.4
   },
   {
    "cve": "CVE-2026-133968",
@@ -1257,8 +1257,8 @@
    "impact_en": "Query injection",
    "plain_vi": "Lỗ hổng nằm ở SAP NetWeaver (phần mềm quản lý doanh nghiệp), ở khâu xử lý câu truy vấn dữ liệu. Kẻ xấu không cần đăng nhập, chèn dữ liệu giả vào câu truy vấn là xem được hoặc sửa đổi thông tin trên máy chủ.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2025-42884",
-   "epss": 0.011,
-   "epss_pct": 67.4
+   "epss": 0.0118,
+   "epss_pct": 69.4
   },
   {
    "cve": "CVE-2026-90817",
@@ -1496,7 +1496,7 @@
    "plain_vi": "Lỗ hổng nằm ở IBM Aspera Faspex (phần mềm truyền file tốc độ cao), ở khâu phân quyền người dùng. Người dùng đã đăng nhập gửi một tin nhắn được chế sẵn là vượt qua được bước kiểm tra quyền, tự nâng quyền của mình lên cao hơn mức được phép.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-123218",
    "epss": 0.0101,
-   "epss_pct": 64.9
+   "epss_pct": 65.0
   },
   {
    "cve": "CVE-2026-123158",
@@ -1590,7 +1590,7 @@
    "plain_vi": "Lỗ hổng nằm ở cơ chế xác thực của các hệ điều hành Apple (iOS, macOS, Safari, tvOS, watchOS). Kẻ xấu đã đọc và ghi được dữ liệu trong máy có thể vượt qua một lớp khóa bảo vệ quan trọng của hệ thống (pointer authentication, cơ chế chống giả mạo địa chỉ trong bộ nhớ).",
    "link": "https://www.cve.org/CVERecord?id=CVE-2024-27834",
    "epss": 0.0103,
-   "epss_pct": 65.4
+   "epss_pct": 65.5
   },
   {
    "cve": "CVE-2026-119977",
@@ -1677,7 +1677,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-111357",
    "epss": 0.01,
-   "epss_pct": 64.4
+   "epss_pct": 64.5
   },
   {
    "cve": "CVE-2026-97229",
@@ -1745,7 +1745,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-41709",
    "epss": 0.009,
-   "epss_pct": 61.4
+   "epss_pct": 61.5
   },
   {
    "cve": "CVE-2026-48356",
@@ -1955,20 +1955,6 @@
    "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2022-0342 (Zyxel Multiple Firewalls Improper Authentication Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
   },
   {
-   "date": "2026-12-17",
-   "source_name": "SecurityWeek",
-   "source_url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-   "also_sources": [],
-   "cve": "CVE-2026-145705",
-   "auto": true,
-   "tag_en": "Exploitation reported",
-   "tag_vi": "Có báo cáo khai thác",
-   "title_en": "Microsoft Windows (CVE-2026-145705): exploitation in the wild reported",
-   "title_vi": "Microsoft Windows (CVE-2026-145705): có báo cáo đang bị khai thác ngoài thực tế",
-   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-145705 (Microsoft Windows Out-of-bounds Read Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
-   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-145705 (Microsoft Windows Out-of-bounds Read Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
-  },
-  {
    "date": "2026-12-16",
    "source_name": "The Hacker News",
    "source_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
@@ -2035,6 +2021,17 @@
    "tag_vi": "Lộ dữ liệu",
    "title_en": "Woolworths (Australia) breach exposes ~14 million customer records",
    "title_vi": "Woolworths (Úc) lộ dữ liệu khoảng 14 triệu khách hàng"
+  },
+  {
+   "date": "2026-12-04",
+   "source_name": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "summary_en": "Download links on the official gskill.com were altered to point to a lookalike domain, gskill.cfd (registered Dec 1), serving installers disguised as Trident Z Lighting Control with a Windows backdoor. Avoid downloading G.SKILL software until the company confirms the links are safe.",
+   "summary_vi": "Link tải trên trang chính thức gskill.com bị sửa, trỏ sang domain giả gskill.cfd (đăng ký 01/12) chứa bộ cài giả phần mềm Trident Z Lighting Control kèm backdoor Windows. Tránh tải phần mềm từ web G.SKILL cho tới khi hãng xác nhận an toàn.",
+   "tag_en": "Supply chain",
+   "tag_vi": "Chuỗi cung ứng",
+   "title_en": "G.SKILL website hacked, software downloads push a Windows backdoor",
+   "title_vi": "Website G.SKILL bị chiếm, link tải phần mềm phát tán backdoor"
   }
  ],
  "match_rules": [

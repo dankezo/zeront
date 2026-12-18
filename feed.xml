@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Fri, 18 Dec 2026 14:03:23 +0000</lastBuildDate>
+ <lastBuildDate>Fri, 18 Dec 2026 19:02:59 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -769,13 +769,6 @@
    <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2022-0342 (Zyxel Multiple Firewalls Improper Authentication Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
-   <title>[Incident] Microsoft Windows (CVE-2026-145705): exploitation in the wild reported</title>
-   <link>https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/</link>
-   <guid>https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/</guid>
-   <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-145705 (Microsoft Windows Out-of-bounds Read Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
-  </item>
-  <item>
    <title>[Incident] SAP NetWeaver AS ABAP and ABAP Platform (CVE-2026-120017): exploitation in the wild reported</title>
    <link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html</link>
    <guid>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html</guid>
@@ -809,5 +802,12 @@
    <guid>https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/</guid>
    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
    <description>Attackers gained unauthorised access to the Australian supermarket giant's customer database: names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers. Credit card details, bank data and passwords were not affected, per the company.</description>
+  </item>
+  <item>
+   <title>[Incident] G.SKILL website hacked, software downloads push a Windows backdoor</title>
+   <link>https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</link>
+   <guid>https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</guid>
+   <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Download links on the official gskill.com were altered to point to a lookalike domain, gskill.cfd (registered Dec 1), serving installers disguised as Trident Z Lighting Control with a Windows backdoor. Avoid downloading G.SKILL software until the company confirms the links are safe.</description>
   </item>
 </channel></rss>
