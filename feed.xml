@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Thu, 17 Dec 2026 21:22:20 +0000</lastBuildDate>
+ <lastBuildDate>Fri, 18 Dec 2026 00:51:39 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -741,6 +741,13 @@
    <description>2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-131524 (Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
+   <title>[Incident] Ping Identity PingAM (CVE-2026-133146): exploitation in the wild reported</title>
+   <link>https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html</link>
+   <guid>https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html</guid>
+   <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-133146 (Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+  </item>
+  <item>
    <title>[Incident] Zyxel Multiple Firewalls (CVE-2022-0342): exploitation in the wild reported</title>
    <link>https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html</link>
    <guid>https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html</guid>
@@ -773,7 +780,7 @@
    <link>https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html</link>
    <guid>https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html</guid>
    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-   <description>4 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+   <description>3 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] Vite Vite (CVE-2026-140097): exploitation in the wild reported</title>
@@ -802,12 +809,5 @@
    <guid>https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</guid>
    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
    <description>Download links on the official gskill.com were altered to point to a lookalike domain, gskill.cfd (registered Dec 1), serving installers disguised as Trident Z Lighting Control with a Windows backdoor. Avoid downloading G.SKILL software until the company confirms the links are safe.</description>
-  </item>
-  <item>
-   <title>[Incident] Acquia (Drupal cloud platform) breached, customers told to rotate every stored secret</title>
-   <link>https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/</link>
-   <guid>https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/</guid>
-   <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-   <description>Unauthorised activity began Nov 19 inside Acquia's platform; attackers may have copied customer environment configuration data, including environment variables and credentials. Acquia revoked its own keys and told every customer to reissue all secrets stored in their environments.</description>
   </item>
 </channel></rss>

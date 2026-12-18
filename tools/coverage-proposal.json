@@ -1,6 +1,6 @@
 {
  "schema": "zeront-coverage-proposal/1",
- "generated_at": "2026-12-17T21:22:19Z",
+ "generated_at": "2026-12-18T00:51:38Z",
  "generator": "tools/gen_coverage.py (NVD CPE -> feed match rules)",
  "scope": "all",
  "examined": 1856,
@@ -44710,10 +44710,12 @@
    },
    "derivation": {
     "cpe_products_seen": [],
-    "dropped": []
+    "dropped": [],
+    "nvd_description_excerpt": "An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a user",
+    "cpe_products_seen_all_parts": []
    },
-   "reason": "no-nvd-record",
-   "reason_detail": "NVD API returned no record"
+   "reason": "no-configurations",
+   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
   },
   {
    "cve": "CVE-2026-133275",
@@ -45216,10 +45218,12 @@
    },
    "derivation": {
     "cpe_products_seen": [],
-    "dropped": []
+    "dropped": [],
+    "nvd_description_excerpt": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
+    "cpe_products_seen_all_parts": []
    },
-   "reason": "no-nvd-record",
-   "reason_detail": "NVD API returned no record"
+   "reason": "no-configurations",
+   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
   },
   {
    "cve": "CVE-2026-1603",
