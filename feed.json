@@ -1,6 +1,6 @@
 {
  "schema": "zeront-feed/2",
- "generated_at": "2026-12-18T00:51:39Z",
+ "generated_at": "2026-12-18T14:03:23Z",
  "generator": "zeront (by SecuScan)",
  "kev_source": "live",
  "kev_catalog_released": "2026-12-17T20:04:47.4534Z",
@@ -1869,50 +1869,76 @@
  ],
  "incidents": [
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "source_name": "The Hacker News",
-   "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "source_url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
    "also_sources": [
-    "SecurityWeek"
+    "SecurityAffairs"
    ],
-   "cve": "CVE-2026-142383",
-   "auto": true,
-   "tag_en": "Exploitation reported",
-   "tag_vi": "Có báo cáo khai thác",
-   "title_en": "Fortinet FortiWeb (CVE-2026-142383): exploitation in the wild reported",
-   "title_vi": "Fortinet FortiWeb (CVE-2026-142383): có báo cáo đang bị khai thác ngoài thực tế",
-   "summary_en": "2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-142383 (Fortinet FortiWeb Path Traversal Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
-   "summary_vi": "2 tin từ 2 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-142383 (Fortinet FortiWeb Path Traversal Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
-  },
-  {
-   "date": "2026-12-17",
-   "source_name": "The Hacker News",
-   "source_url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "also_sources": [
-    "SecurityWeek"
-   ],
-   "cve": "CVE-2026-131524",
-   "auto": true,
-   "tag_en": "Active exploitation",
-   "tag_vi": "Đang bị khai thác",
-   "title_en": "Cisco Secure Firewall Adaptive Security Appliance (ASA)... (CVE-2026-131524): exploitation in the wild reported",
-   "title_vi": "Cisco Secure Firewall Adaptive Security Appliance (ASA)... (CVE-2026-131524): có báo cáo đang bị khai thác ngoài thực tế",
-   "summary_en": "2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-131524 (Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
-   "summary_vi": "2 tin từ 2 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-131524 (Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
-  },
-  {
-   "date": "2026-12-17",
-   "source_name": "SecurityAffairs",
-   "source_url": "https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-   "also_sources": [],
    "cve": "CVE-2026-133146",
    "auto": true,
    "tag_en": "Exploitation reported",
    "tag_vi": "Có báo cáo khai thác",
    "title_en": "Ping Identity PingAM (CVE-2026-133146): exploitation in the wild reported",
    "title_vi": "Ping Identity PingAM (CVE-2026-133146): có báo cáo đang bị khai thác ngoài thực tế",
-   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-133146 (Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
-   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-133146 (Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+   "summary_en": "2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-133146 (Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "2 tin từ 2 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-133146 (Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
+  {
+   "date": "2026-12-18",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+   "also_sources": [],
+   "cve": "CVE-2026-154269",
+   "auto": true,
+   "tag_en": "Exploitation reported",
+   "tag_vi": "Có báo cáo khai thác",
+   "title_en": "Drupal Core (CVE-2026-154269): exploitation in the wild reported",
+   "title_vi": "Drupal Core (CVE-2026-154269): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-154269 (Drupal Core Missing Authorization Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-154269 (Drupal Core Missing Authorization Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
+  {
+   "date": "2026-12-18",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+   "also_sources": [],
+   "cve": "CVE-2026-151754",
+   "auto": true,
+   "tag_en": "Exploitation reported",
+   "tag_vi": "Có báo cáo khai thác",
+   "title_en": "Barracuda Networks Email Security Gateway (ESG) (CVE-2026-151754): exploitation in the wild reported",
+   "title_vi": "Barracuda Networks Email Security Gateway (ESG) (CVE-2026-151754): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-151754 (Barracuda Email Security Gateway OS Command Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-151754 (Barracuda Email Security Gateway OS Command Injection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
+  {
+   "date": "2026-12-17",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "also_sources": [],
+   "cve": "CVE-2026-142383",
+   "auto": true,
+   "tag_en": "Exploitation reported",
+   "tag_vi": "Có báo cáo khai thác",
+   "title_en": "Fortinet FortiWeb (CVE-2026-142383): exploitation in the wild reported",
+   "title_vi": "Fortinet FortiWeb (CVE-2026-142383): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-142383 (Fortinet FortiWeb Path Traversal Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-142383 (Fortinet FortiWeb Path Traversal Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
+  {
+   "date": "2026-12-17",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "also_sources": [],
+   "cve": "CVE-2026-131524",
+   "auto": true,
+   "tag_en": "Active exploitation",
+   "tag_vi": "Đang bị khai thác",
+   "title_en": "Cisco Secure Firewall Adaptive Security Appliance (ASA)... (CVE-2026-131524): exploitation in the wild reported",
+   "title_vi": "Cisco Secure Firewall Adaptive Security Appliance (ASA)... (CVE-2026-131524): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-131524 (Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-131524 (Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
   },
   {
    "date": "2026-12-17",
@@ -1962,17 +1988,15 @@
    "date": "2026-12-16",
    "source_name": "The Hacker News",
    "source_url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-   "also_sources": [
-    "SecurityAffairs"
-   ],
+   "also_sources": [],
    "cve": "CVE-2026-123903",
    "auto": true,
    "tag_en": "Exploitation reported",
    "tag_vi": "Có báo cáo khai thác",
    "title_en": "Broadcom VMware vCenter Server (CVE-2026-123903): exploitation in the wild reported",
    "title_vi": "Broadcom VMware vCenter Server (CVE-2026-123903): có báo cáo đang bị khai thác ngoài thực tế",
-   "summary_en": "2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-123903 (Broadcom VMware vCenter Server Improper Authentication Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
-   "summary_vi": "2 tin từ 2 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-123903 (Broadcom VMware vCenter Server Improper Authentication Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-123903 (Broadcom VMware vCenter Server Improper Authentication Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-123903 (Broadcom VMware vCenter Server Improper Authentication Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
   },
   {
    "date": "2026-12-16",
@@ -1987,22 +2011,8 @@
    "tag_vi": "Đang bị khai thác",
    "title_en": "Microsoft .NET Framework (CVE-2026-142748): exploitation in the wild reported",
    "title_vi": "Microsoft .NET Framework (CVE-2026-142748): có báo cáo đang bị khai thác ngoài thực tế",
-   "summary_en": "3 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
-   "summary_vi": "3 tin từ 2 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
-  },
-  {
-   "date": "2026-12-14",
-   "source_name": "The Hacker News",
-   "source_url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-   "also_sources": [],
-   "cve": "CVE-2026-140097",
-   "auto": true,
-   "tag_en": "Exploitation reported",
-   "tag_vi": "Có báo cáo khai thác",
-   "title_en": "Vite Vite (CVE-2026-140097): exploitation in the wild reported",
-   "title_vi": "Vite Vite (CVE-2026-140097): có báo cáo đang bị khai thác ngoài thực tế",
-   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-140097 (Vite Improper Encoding or Escaping of Output Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
-   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-140097 (Vite Improper Encoding or Escaping of Output Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+   "summary_en": "2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "2 tin từ 2 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
   },
   {
    "date": "2026-12-04",
@@ -2025,17 +2035,6 @@
    "tag_vi": "Lộ dữ liệu",
    "title_en": "Woolworths (Australia) breach exposes ~14 million customer records",
    "title_vi": "Woolworths (Úc) lộ dữ liệu khoảng 14 triệu khách hàng"
-  },
-  {
-   "date": "2026-12-04",
-   "source_name": "BleepingComputer",
-   "source_url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-   "summary_en": "Download links on the official gskill.com were altered to point to a lookalike domain, gskill.cfd (registered Dec 1), serving installers disguised as Trident Z Lighting Control with a Windows backdoor. Avoid downloading G.SKILL software until the company confirms the links are safe.",
-   "summary_vi": "Link tải trên trang chính thức gskill.com bị sửa, trỏ sang domain giả gskill.cfd (đăng ký 01/12) chứa bộ cài giả phần mềm Trident Z Lighting Control kèm backdoor Windows. Tránh tải phần mềm từ web G.SKILL cho tới khi hãng xác nhận an toàn.",
-   "tag_en": "Supply chain",
-   "tag_vi": "Chuỗi cung ứng",
-   "title_en": "G.SKILL website hacked, software downloads push a Windows backdoor",
-   "title_vi": "Website G.SKILL bị chiếm, link tải phần mềm phát tán backdoor"
   }
  ],
  "match_rules": [

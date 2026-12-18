@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Fri, 18 Dec 2026 00:51:39 +0000</lastBuildDate>
+ <lastBuildDate>Fri, 18 Dec 2026 14:03:23 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -727,25 +727,39 @@
    <description>Plex Media Server contains an external control of file name or path vulnerability which can allow an admin user to write arbitrary files that may be executed on load. This vulnerability can be chained with CVE-2026-96652, CVE-2026-96654, an</description>
   </item>
   <item>
+   <title>[Incident] Ping Identity PingAM (CVE-2026-133146): exploitation in the wild reported</title>
+   <link>https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html</link>
+   <guid>https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html</guid>
+   <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+   <description>2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-133146 (Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+  </item>
+  <item>
+   <title>[Incident] Drupal Core (CVE-2026-154269): exploitation in the wild reported</title>
+   <link>https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/</link>
+   <guid>https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/</guid>
+   <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-154269 (Drupal Core Missing Authorization Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+  </item>
+  <item>
+   <title>[Incident] Barracuda Networks Email Security Gateway (ESG) (CVE-2026-151754): exploitation in the wild reported</title>
+   <link>https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/</link>
+   <guid>https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/</guid>
+   <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-151754 (Barracuda Email Security Gateway OS Command Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+  </item>
+  <item>
    <title>[Incident] Fortinet FortiWeb (CVE-2026-142383): exploitation in the wild reported</title>
    <link>https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html</link>
    <guid>https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html</guid>
    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-   <description>2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-142383 (Fortinet FortiWeb Path Traversal Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-142383 (Fortinet FortiWeb Path Traversal Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] Cisco Secure Firewall Adaptive Security Appliance (ASA)... (CVE-2026-131524): exploitation in the wild reported</title>
    <link>https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html</link>
    <guid>https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html</guid>
    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-   <description>2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-131524 (Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
-  </item>
-  <item>
-   <title>[Incident] Ping Identity PingAM (CVE-2026-133146): exploitation in the wild reported</title>
-   <link>https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html</link>
-   <guid>https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html</guid>
-   <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-133146 (Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-131524 (Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] Zyxel Multiple Firewalls (CVE-2022-0342): exploitation in the wild reported</title>
@@ -773,21 +787,14 @@
    <link>https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html</link>
    <guid>https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html</guid>
    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-   <description>2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-123903 (Broadcom VMware vCenter Server Improper Authentication Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-123903 (Broadcom VMware vCenter Server Improper Authentication Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] Microsoft .NET Framework (CVE-2026-142748): exploitation in the wild reported</title>
    <link>https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html</link>
    <guid>https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html</guid>
    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-   <description>3 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
-  </item>
-  <item>
-   <title>[Incident] Vite Vite (CVE-2026-140097): exploitation in the wild reported</title>
-   <link>https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</link>
-   <guid>https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</guid>
-   <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-140097 (Vite Improper Encoding or Escaping of Output Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+   <description>2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems</title>
@@ -802,12 +809,5 @@
    <guid>https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/</guid>
    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
    <description>Attackers gained unauthorised access to the Australian supermarket giant's customer database: names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers. Credit card details, bank data and passwords were not affected, per the company.</description>
-  </item>
-  <item>
-   <title>[Incident] G.SKILL website hacked, software downloads push a Windows backdoor</title>
-   <link>https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</link>
-   <guid>https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</guid>
-   <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-   <description>Download links on the official gskill.com were altered to point to a lookalike domain, gskill.cfd (registered Dec 1), serving installers disguised as Trident Z Lighting Control with a Windows backdoor. Avoid downloading G.SKILL software until the company confirms the links are safe.</description>
   </item>
 </channel></rss>
