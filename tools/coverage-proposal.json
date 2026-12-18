@@ -1,6 +1,6 @@
 {
  "schema": "zeront-coverage-proposal/1",
- "generated_at": "2026-12-18T00:51:38Z",
+ "generated_at": "2026-12-18T06:46:55Z",
  "generator": "tools/gen_coverage.py (NVD CPE -> feed match rules)",
  "scope": "all",
  "examined": 1856,
