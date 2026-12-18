@@ -1,9 +1,9 @@
 {
  "schema": "zeront-coverage-proposal/1",
- "generated_at": "2026-12-18T19:02:59Z",
+ "generated_at": "2026-12-18T22:54:14Z",
  "generator": "tools/gen_coverage.py (NVD CPE -> feed match rules)",
  "scope": "all",
- "examined": 1856,
+ "examined": 1866,
  "rules_generated": 26,
  "rules": [
   {
@@ -45115,6 +45115,81 @@
    "reason_detail": "CPE products present but none are banner/generator visible: f5:big-ip_access_policy_manager"
   },
   {
+   "cve": "CVE-2026-146857",
+   "kev": {
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab SQL Injection Vulnerability",
+    "added": "2026-12-18"
+   },
+   "derivation": {
+    "cpe_products_seen": [],
+    "dropped": []
+   },
+   "reason": "no-nvd-record",
+   "reason_detail": "NVD API returned no record"
+  },
+  {
+   "cve": "CVE-2026-146859",
+   "kev": {
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab OS Command Injection Vulnerability",
+    "added": "2026-12-18"
+   },
+   "derivation": {
+    "cpe_products_seen": [],
+    "dropped": []
+   },
+   "reason": "no-nvd-record",
+   "reason_detail": "NVD API returned no record"
+  },
+  {
+   "cve": "CVE-2026-146868",
+   "kev": {
+    "vendor": "Mitel",
+    "product": "MiCollab and MiVoice",
+    "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+    "added": "2026-12-18"
+   },
+   "derivation": {
+    "cpe_products_seen": [],
+    "dropped": []
+   },
+   "reason": "no-nvd-record",
+   "reason_detail": "NVD API returned no record"
+  },
+  {
+   "cve": "CVE-2026-146879",
+   "kev": {
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+    "added": "2026-12-18"
+   },
+   "derivation": {
+    "cpe_products_seen": [],
+    "dropped": []
+   },
+   "reason": "no-nvd-record",
+   "reason_detail": "NVD API returned no record"
+  },
+  {
+   "cve": "CVE-2026-146888",
+   "kev": {
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab OS Command Injection Vulnerability",
+    "added": "2026-12-18"
+   },
+   "derivation": {
+    "cpe_products_seen": [],
+    "dropped": []
+   },
+   "reason": "no-nvd-record",
+   "reason_detail": "NVD API returned no record"
+  },
+  {
    "cve": "CVE-2026-147577",
    "kev": {
     "vendor": "Fortinet",
@@ -45161,6 +45236,36 @@
    },
    "reason": "no-application-cpe",
    "reason_detail": "CPEs are OS/hardware parts only, no application CPE: o:barracuda:email_security_gateway_300_firmware, o:barracuda:email_security_gateway_400_firmware, o:barracuda:email_security_gateway_600_firmware, o:barracuda:email_security_gateway_800_firmware, o:barracuda:email_security_gateway_900_firmware"
+  },
+  {
+   "cve": "CVE-2026-152070",
+   "kev": {
+    "vendor": "Acronis",
+    "product": "Acronis Backup",
+    "name": "Acronis Backup Improper Authorization Vulnerability",
+    "added": "2026-12-18"
+   },
+   "derivation": {
+    "cpe_products_seen": [],
+    "dropped": []
+   },
+   "reason": "no-nvd-record",
+   "reason_detail": "NVD API returned no record"
+  },
+  {
+   "cve": "CVE-2026-152079",
+   "kev": {
+    "vendor": "Acronis",
+    "product": "Acronis Backup",
+    "name": "Acronis Backup OS Command Injection Vulnerability",
+    "added": "2026-12-18"
+   },
+   "derivation": {
+    "cpe_products_seen": [],
+    "dropped": []
+   },
+   "reason": "no-nvd-record",
+   "reason_detail": "NVD API returned no record"
   },
   {
    "cve": "CVE-2026-15409",
@@ -45224,6 +45329,51 @@
    },
    "reason": "no-configurations",
    "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
+  },
+  {
+   "cve": "CVE-2026-155111",
+   "kev": {
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+    "added": "2026-12-18"
+   },
+   "derivation": {
+    "cpe_products_seen": [],
+    "dropped": []
+   },
+   "reason": "no-nvd-record",
+   "reason_detail": "NVD API returned no record"
+  },
+  {
+   "cve": "CVE-2026-155112",
+   "kev": {
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab OS Command Injection Vulnerability",
+    "added": "2026-12-18"
+   },
+   "derivation": {
+    "cpe_products_seen": [],
+    "dropped": []
+   },
+   "reason": "no-nvd-record",
+   "reason_detail": "NVD API returned no record"
+  },
+  {
+   "cve": "CVE-2026-155117",
+   "kev": {
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+    "added": "2026-12-18"
+   },
+   "derivation": {
+    "cpe_products_seen": [],
+    "dropped": []
+   },
+   "reason": "no-nvd-record",
+   "reason_detail": "NVD API returned no record"
   },
   {
    "cve": "CVE-2026-1603",

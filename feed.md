@@ -1,7 +1,7 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-18T19:02:59Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
-Websites tracked in Vietnam: 61169. KEV catalog total: 1853. New KEV this week: 28. Warnings sent: 808.
+Updated: 2026-12-18T22:54:14Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Websites tracked in Vietnam: 61169. KEV catalog total: 1861. New KEV this week: 38. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
 
@@ -17,10 +17,20 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1853. New KEV this week: 
 - Recorded in the 23 Nov 2026 morning scan. Exploitation conditions are narrow (only specific React Server Components data patterns) - each site needs individual checking.
 - Fix: Upgrade the react-server-dom-* packages to the fixed release for your React branch.
 
-## Newest 100 in CISA KEV (added 2026-10-20 to 2026-12-17)
+## Newest 100 in CISA KEV (added 2026-10-28 to 2026-12-18)
 
 | CVE | Flaw | Impact | CISA due | EPSS |
 |---|---|---|---|---|
+| [CVE-2026-155117](https://www.cve.org/CVERecord?id=CVE-2026-155117) | Mitel MiCollab - Mitel MiCollab Untrusted Search Path Vulnerability | Actively exploited | 2026-12-21 | - |
+| [CVE-2026-155112](https://www.cve.org/CVERecord?id=CVE-2026-155112) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-12-21 | - |
+| [CVE-2026-155111](https://www.cve.org/CVERecord?id=CVE-2026-155111) | Mitel MiCollab - Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability | Remote code execution | 2026-12-21 | - |
+| [CVE-2026-152079](https://www.cve.org/CVERecord?id=CVE-2026-152079) | Acronis Acronis Backup - Acronis Backup OS Command Injection Vulnerability | Remote code execution | 2027-01-01 | 1% |
+| [CVE-2026-152070](https://www.cve.org/CVERecord?id=CVE-2026-152070) | Acronis Acronis Backup - Acronis Backup Improper Authorization Vulnerability | Privilege escalation | 2027-01-01 | 0% |
+| [CVE-2026-146888](https://www.cve.org/CVERecord?id=CVE-2026-146888) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-12-21 | - |
+| [CVE-2026-146879](https://www.cve.org/CVERecord?id=CVE-2026-146879) | Mitel MiCollab - Mitel MiCollab Use of Hard-coded Credentials Vulnerability | Hard-coded credentials | 2026-12-21 | - |
+| [CVE-2026-146868](https://www.cve.org/CVERecord?id=CVE-2026-146868) | Mitel MiCollab and MiVoice - Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability | Remote code execution | 2026-12-21 | - |
+| [CVE-2026-146859](https://www.cve.org/CVERecord?id=CVE-2026-146859) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-12-21 | - |
+| [CVE-2026-146857](https://www.cve.org/CVERecord?id=CVE-2026-146857) | Mitel MiCollab - Mitel MiCollab SQL Injection Vulnerability | Query injection | 2026-12-21 | - |
 | [CVE-2026-154269](https://www.cve.org/CVERecord?id=CVE-2026-154269) | Drupal Core - Drupal Core Missing Authorization Vulnerability | Broken access control | 2026-12-20 | 1% |
 | [CVE-2026-151754](https://www.cve.org/CVERecord?id=CVE-2026-151754) | Barracuda Networks Email Security Gateway (ESG) - Barracuda Email Security Gateway OS Command Injection Vulnerability | Remote code execution | 2026-12-20 | 2% |
 | [CVE-2026-133146](https://www.cve.org/CVERecord?id=CVE-2026-133146) | Ping Identity PingAM - Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability | Actively exploited | 2026-12-20 | 1% |
@@ -60,8 +70,6 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1853. New KEV this week: 
 | [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748) | Microsoft .NET Framework - Microsoft .NET Framework Code Injection Vulnerability | Remote code execution | 2026-12-12 | 100% |
 | [CVE-2026-131530](https://www.cve.org/CVERecord?id=CVE-2026-131530) | Cisco Secure Email Gateway - Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability | Actively exploited | 2026-12-12 | 10% |
 | [CVE-2026-145693](https://www.cve.org/CVERecord?id=CVE-2026-145693) | Microsoft Exchange Server - Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability | Cross-site scripting | 2026-12-10 | 30% |
-| [CVE-2026-80326](https://www.cve.org/CVERecord?id=CVE-2026-80326) | Ping Identity PingIDM - Ping Identity PingIDM Improper Preservation of Permissions Vulnerability | Actively exploited | 2026-12-07 | 2% |
-| [CVE-2026-80325](https://www.cve.org/CVERecord?id=CVE-2026-80325) | Ping Identity PingIDM - Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability | Actively exploited | 2026-12-07 | 33% |
 | [CVE-2026-139934](https://www.cve.org/CVERecord?id=CVE-2026-139934) | Microsoft Azure API Management (APIM) - Microsoft Azure API Management Incorrect Authorization Vulnerability | Actively exploited | 2026-12-07 | 12% |
 | [CVE-2026-87887](https://www.cve.org/CVERecord?id=CVE-2026-87887) | Acronis Acronis Backup - Acronis Acronis Backup Incorrect Authorization Vulnerability | Information disclosure | 2026-12-17 | 5% |
 | [CVE-2026-61500](https://www.cve.org/CVERecord?id=CVE-2026-61500) | Rejetto HTTP File Server (HFS) - Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability | Remote code execution | 2026-12-03 | 56% |
@@ -113,14 +121,6 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1853. New KEV this week: 
 | [CVE-2026-97229](https://www.cve.org/CVERecord?id=CVE-2026-97229) | GitLab Community Edition and Enterprise Edition - GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability | Remote code execution | 2026-11-01 | 76% |
 | [CVE-2026-76418](https://www.cve.org/CVERecord?id=CVE-2026-76418) | Cisco Secure Firewall ASA Software and Cisco Secure FTD Software - Cisco Secure Firewall ASA Software and Cisco Secure FTD Software Unchecked Return Value to NULL Pointer Dereference Vulnerability | Actively exploited | 2026-11-01 | 9% |
 | [CVE-2026-46300](https://www.cve.org/CVERecord?id=CVE-2026-46300) | Linux Kernel - Linux Kernel Missing Initialization of a Variable Vulnerability | Actively exploited | 2026-10-31 | 24% |
-| [CVE-2026-41709](https://www.cve.org/CVERecord?id=CVE-2026-41709) | Broadcom VMware ESX - Broadcom VMWare ESX Insufficient Logging Vulnerability | Actively exploited | 2026-11-11 | 1% |
-| [CVE-2026-48356](https://www.cve.org/CVERecord?id=CVE-2026-48356) | Adobe Commerce and Magento - Adobe Commerce and Magento Unrestricted Upload of File with Dangerous Type Vulnerability | Remote code execution | 2026-11-10 | 76% |
-| [CVE-2026-111497](https://www.cve.org/CVERecord?id=CVE-2026-111497) | Google Brotli - Google Brotli Unchecked Return Value Vulnerability | Remote code execution | 2026-11-10 | 100% |
-| [CVE-2026-109619](https://www.cve.org/CVERecord?id=CVE-2026-109619) | PHP Group PHP - PHP Stale Internal Request-State Vulnerability | Remote code execution | 2026-10-29 | 100% |
-| [CVE-2026-109618](https://www.cve.org/CVERecord?id=CVE-2026-109618) | PHP Group PHP - PHP Memory Corruption Vulnerability | Remote code execution | 2026-10-29 | 100% |
-| [CVE-2026-114625](https://www.cve.org/CVERecord?id=CVE-2026-114625) | Arista VeloCloud Orchestrator - Arista VeloCloud Orchestrator SQL Injection Vulnerability | Query injection | 2026-10-26 | 9% |
-| [CVE-2026-110447](https://www.cve.org/CVERecord?id=CVE-2026-110447) | Collabora Collabora Online – Built-in CODE Server - Collabora Online – Built-in CODE Server OS Command Injection Vulnerability | Remote code execution | 2026-10-26 | 77% |
-| [CVE-2026-96656](https://www.cve.org/CVERecord?id=CVE-2026-96656) | Plex Media Server - Plex Media Server External Control of File Name or Path Vulnerability | Actively exploited | 2026-10-23 | 30% |
 
 ## Auto-derived match rules (from NVD data)
 
@@ -159,6 +159,10 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1853. New KEV this week: 
 
 Major public security incidents - breaches, supply-chain compromises and platform incidents. These are not CVEs and carry no Vietnam affected count.
 
+### 2026-12-18 - Mitel MiCollab (CVE-2026-146888): exploitation in the wild reported
+- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-146888 (Mitel MiCollab OS Command Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
+- Source: [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html)
+
 ### 2026-12-18 - Ping Identity PingAM (CVE-2026-133146): exploitation in the wild reported
 - 2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-133146 (Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html)
@@ -184,7 +188,7 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 - Source: [SecurityAffairs](https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html)
 
 ### 2026-12-16 - SAP NetWeaver AS ABAP and ABAP Platform (CVE-2026-120017): exploitation in the wild reported
-- 2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-120017 (SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
+- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-120017 (SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html)
 
 ### 2026-12-16 - Broadcom VMware vCenter Server (CVE-2026-123903): exploitation in the wild reported
@@ -202,9 +206,5 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 ### 2026-12-04 - Woolworths (Australia) breach exposes ~14 million customer records
 - Attackers gained unauthorised access to the Australian supermarket giant's customer database: names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers. Credit card details, bank data and passwords were not affected, per the company.
 - Source: [BleepingComputer](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)
-
-### 2026-12-04 - G.SKILL website hacked, software downloads push a Windows backdoor
-- Download links on the official gskill.com were altered to point to a lookalike domain, gskill.cfd (registered Dec 1), serving installers disguised as Trident Z Lighting Control with a Windows backdoor. Avoid downloading G.SKILL software until the company confirms the links are safe.
-- Source: [BleepingComputer](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
 
 Data policy: aggregates only; individual websites are never named. License: MIT. Machine-readable: feed.json (schema zeront-feed/2), feed.xml (RSS), llms.txt.
