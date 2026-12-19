@@ -1,6 +1,6 @@
 {
  "schema": "zeront-coverage-proposal/1",
- "generated_at": "2026-12-18T22:54:14Z",
+ "generated_at": "2026-12-19T02:22:23Z",
  "generator": "tools/gen_coverage.py (NVD CPE -> feed match rules)",
  "scope": "all",
  "examined": 1866,
@@ -45124,10 +45124,12 @@
    },
    "derivation": {
     "cpe_products_seen": [],
-    "dropped": []
+    "dropped": [],
+    "nvd_description_excerpt": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit could let the attacker",
+    "cpe_products_seen_all_parts": []
    },
-   "reason": "no-nvd-record",
-   "reason_detail": "NVD API returned no record"
+   "reason": "no-configurations",
+   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
   },
   {
    "cve": "CVE-2026-146859",
@@ -45139,10 +45141,12 @@
    },
    "derivation": {
     "cpe_products_seen": [],
-    "dropped": []
+    "dropped": [],
+    "nvd_description_excerpt": "A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-",
+    "cpe_products_seen_all_parts": []
    },
-   "reason": "no-nvd-record",
-   "reason_detail": "NVD API returned no record"
+   "reason": "no-configurations",
+   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
   },
   {
    "cve": "CVE-2026-146868",
@@ -45154,10 +45158,12 @@
    },
    "derivation": {
     "cpe_products_seen": [],
-    "dropped": []
+    "dropped": [],
+    "nvd_description_excerpt": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could al",
+    "cpe_products_seen_all_parts": []
    },
-   "reason": "no-nvd-record",
-   "reason_detail": "NVD API returned no record"
+   "reason": "no-configurations",
+   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
   },
   {
    "cve": "CVE-2026-146879",
@@ -45169,10 +45175,12 @@
    },
    "derivation": {
     "cpe_products_seen": [],
-    "dropped": []
+    "dropped": [],
+    "nvd_description_excerpt": "A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials. ",
+    "cpe_products_seen_all_parts": []
    },
-   "reason": "no-nvd-record",
-   "reason_detail": "NVD API returned no record"
+   "reason": "no-configurations",
+   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
   },
   {
    "cve": "CVE-2026-146888",
@@ -45184,10 +45192,12 @@
    },
    "derivation": {
     "cpe_products_seen": [],
-    "dropped": []
+    "dropped": [],
+    "nvd_description_excerpt": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the s",
+    "cpe_products_seen_all_parts": []
    },
-   "reason": "no-nvd-record",
-   "reason_detail": "NVD API returned no record"
+   "reason": "no-configurations",
+   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
   },
   {
    "cve": "CVE-2026-147577",
@@ -45247,10 +45257,12 @@
    },
    "derivation": {
     "cpe_products_seen": [],
-    "dropped": []
+    "dropped": [],
+    "nvd_description_excerpt": "Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+    "cpe_products_seen_all_parts": []
    },
-   "reason": "no-nvd-record",
-   "reason_detail": "NVD API returned no record"
+   "reason": "no-configurations",
+   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
   },
   {
    "cve": "CVE-2026-152079",
@@ -45262,10 +45274,12 @@
    },
    "derivation": {
     "cpe_products_seen": [],
-    "dropped": []
+    "dropped": [],
+    "nvd_description_excerpt": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+    "cpe_products_seen_all_parts": []
    },
-   "reason": "no-nvd-record",
-   "reason_detail": "NVD API returned no record"
+   "reason": "no-configurations",
+   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
   },
   {
    "cve": "CVE-2026-15409",
@@ -45340,10 +45354,12 @@
    },
    "derivation": {
     "cpe_products_seen": [],
-    "dropped": []
+    "dropped": [],
+    "nvd_description_excerpt": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute ar",
+    "cpe_products_seen_all_parts": []
    },
-   "reason": "no-nvd-record",
-   "reason_detail": "NVD API returned no record"
+   "reason": "no-configurations",
+   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
   },
   {
    "cve": "CVE-2026-155112",
@@ -45355,10 +45371,12 @@
    },
    "derivation": {
     "cpe_products_seen": [],
-    "dropped": []
+    "dropped": [],
+    "nvd_description_excerpt": "A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit ",
+    "cpe_products_seen_all_parts": []
    },
-   "reason": "no-nvd-record",
-   "reason_detail": "NVD API returned no record"
+   "reason": "no-configurations",
+   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
   },
   {
    "cve": "CVE-2026-155117",
@@ -45370,10 +45388,12 @@
    },
    "derivation": {
     "cpe_products_seen": [],
-    "dropped": []
+    "dropped": [],
+    "nvd_description_excerpt": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successf",
+    "cpe_products_seen_all_parts": []
    },
-   "reason": "no-nvd-record",
-   "reason_detail": "NVD API returned no record"
+   "reason": "no-configurations",
+   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
   },
   {
    "cve": "CVE-2026-1603",
@@ -49348,10 +49368,10 @@
   {
    "cve": "CVE-2026-80325",
    "kev": {
-    "vendor": "Ping Identity",
-    "product": "PingIDM",
-    "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-    "added": "2026-12-04"
+    "vendor": "",
+    "product": "",
+    "name": "",
+    "added": ""
    },
    "derivation": {
     "cpe_products_seen": [
@@ -49369,10 +49389,10 @@
   {
    "cve": "CVE-2026-80326",
    "kev": {
-    "vendor": "Ping Identity",
-    "product": "PingIDM",
-    "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-    "added": "2026-12-04"
+    "vendor": "",
+    "product": "",
+    "name": "",
+    "added": ""
    },
    "derivation": {
     "cpe_products_seen": [
