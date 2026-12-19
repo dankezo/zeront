@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Sat, 19 Dec 2026 02:22:24 +0000</lastBuildDate>
+ <lastBuildDate>Sat, 19 Dec 2026 14:22:08 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -727,6 +727,13 @@
    <description>Linux Kernel contains a missing initialization of a variable vulnerability that could allow for unintended modification of page-cache-backed data via failure to preserve the shared-fragment marker during socket buffer coalescing, causing ES</description>
   </item>
   <item>
+   <title>[Incident] Mitel MiCollab (CVE-2026-146857): exploitation in the wild reported</title>
+   <link>https://securityaffairs.com/205952/security/u-s-cisa-adds-acronis-and-mitel-flaws-to-its-known-exploited-vulnerabilities-catalog.html</link>
+   <guid>https://securityaffairs.com/205952/security/u-s-cisa-adds-acronis-and-mitel-flaws-to-its-known-exploited-vulnerabilities-catalog.html</guid>
+   <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-146857 (Mitel MiCollab SQL Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+  </item>
+  <item>
    <title>[Incident] Mitel MiCollab (CVE-2026-146888): exploitation in the wild reported</title>
    <link>https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html</link>
    <guid>https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html</guid>
@@ -793,8 +800,8 @@
    <title>[Incident] Microsoft .NET Framework (CVE-2026-142748): exploitation in the wild reported</title>
    <link>https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html</link>
    <guid>https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html</guid>
-   <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-   <description>2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+   <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems</title>
@@ -802,12 +809,5 @@
    <guid>https://www.ynetnews.com/article/by335ilxqx</guid>
    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
    <description>Per the New York Times citing US officials, China-linked hackers used Artex - an open-source AI framework built for defence - to automate intrusions into CIA, FBI and US Department of Agriculture systems. The FBI warned about Artex on Nov 13; the extent of the breaches is still unclear.</description>
-  </item>
-  <item>
-   <title>[Incident] Woolworths (Australia) breach exposes ~14 million customer records</title>
-   <link>https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/</link>
-   <guid>https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/</guid>
-   <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-   <description>Attackers gained unauthorised access to the Australian supermarket giant's customer database: names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers. Credit card details, bank data and passwords were not affected, per the company.</description>
   </item>
 </channel></rss>

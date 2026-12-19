@@ -1,6 +1,6 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-19T02:22:24Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Updated: 2026-12-19T14:22:08Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
 Websites tracked in Vietnam: 61169. KEV catalog total: 1861. New KEV this week: 37. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
@@ -159,6 +159,10 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1861. New KEV this week: 
 
 Major public security incidents - breaches, supply-chain compromises and platform incidents. These are not CVEs and carry no Vietnam affected count.
 
+### 2026-12-19 - Mitel MiCollab (CVE-2026-146857): exploitation in the wild reported
+- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-146857 (Mitel MiCollab SQL Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
+- Source: [SecurityAffairs](https://securityaffairs.com/205952/security/u-s-cisa-adds-acronis-and-mitel-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
+
 ### 2026-12-18 - Mitel MiCollab (CVE-2026-146888): exploitation in the wild reported
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-146888 (Mitel MiCollab OS Command Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html)
@@ -195,16 +199,12 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-123903 (Broadcom VMware vCenter Server Improper Authentication Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html)
 
-### 2026-12-16 - Microsoft .NET Framework (CVE-2026-142748): exploitation in the wild reported
-- 2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
+### 2026-12-15 - Microsoft .NET Framework (CVE-2026-142748): exploitation in the wild reported
+- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html)
 
 ### 2026-12-04 - Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems
 - Per the New York Times citing US officials, China-linked hackers used Artex - an open-source AI framework built for defence - to automate intrusions into CIA, FBI and US Department of Agriculture systems. The FBI warned about Artex on Nov 13; the extent of the breaches is still unclear.
 - Source: [Ynet / New York Times](https://www.ynetnews.com/article/by335ilxqx)
-
-### 2026-12-04 - Woolworths (Australia) breach exposes ~14 million customer records
-- Attackers gained unauthorised access to the Australian supermarket giant's customer database: names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers. Credit card details, bank data and passwords were not affected, per the company.
-- Source: [BleepingComputer](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)
 
 Data policy: aggregates only; individual websites are never named. License: MIT. Machine-readable: feed.json (schema zeront-feed/2), feed.xml (RSS), llms.txt.

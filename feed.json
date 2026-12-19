@@ -1,6 +1,6 @@
 {
  "schema": "zeront-feed/2",
- "generated_at": "2026-12-19T02:22:24Z",
+ "generated_at": "2026-12-19T14:22:08Z",
  "generator": "zeront (by SecuScan)",
  "kev_source": "live",
  "kev_catalog_released": "2026-12-18T19:46:51.5617Z",
@@ -1869,6 +1869,20 @@
  ],
  "incidents": [
   {
+   "date": "2026-12-19",
+   "source_name": "SecurityAffairs",
+   "source_url": "https://securityaffairs.com/205952/security/u-s-cisa-adds-acronis-and-mitel-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+   "also_sources": [],
+   "cve": "CVE-2026-146857",
+   "auto": true,
+   "tag_en": "Exploitation reported",
+   "tag_vi": "Có báo cáo khai thác",
+   "title_en": "Mitel MiCollab (CVE-2026-146857): exploitation in the wild reported",
+   "title_vi": "Mitel MiCollab (CVE-2026-146857): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-146857 (Mitel MiCollab SQL Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-146857 (Mitel MiCollab SQL Injection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
+  {
    "date": "2026-12-18",
    "source_name": "The Hacker News",
    "source_url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
@@ -1997,20 +2011,18 @@
    "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-123903 (Broadcom VMware vCenter Server Improper Authentication Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-15",
    "source_name": "The Hacker News",
    "source_url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-   "also_sources": [
-    "SecurityAffairs"
-   ],
+   "also_sources": [],
    "cve": "CVE-2026-142748",
    "auto": true,
    "tag_en": "Active exploitation",
    "tag_vi": "Đang bị khai thác",
    "title_en": "Microsoft .NET Framework (CVE-2026-142748): exploitation in the wild reported",
    "title_vi": "Microsoft .NET Framework (CVE-2026-142748): có báo cáo đang bị khai thác ngoài thực tế",
-   "summary_en": "2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
-   "summary_vi": "2 tin từ 2 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
   },
   {
    "date": "2026-12-04",
@@ -2022,17 +2034,6 @@
    "tag_vi": "Tool AI bị lạm dụng",
    "title_en": "Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems",
    "title_vi": "Tool AI mã nguồn mở Artex bị dùng để tấn công CIA, FBI và Bộ Nông nghiệp Mỹ"
-  },
-  {
-   "date": "2026-12-04",
-   "source_name": "BleepingComputer",
-   "source_url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-   "summary_en": "Attackers gained unauthorised access to the Australian supermarket giant's customer database: names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers. Credit card details, bank data and passwords were not affected, per the company.",
-   "summary_vi": "Kẻ tấn công truy cập trái phép cơ sở dữ liệu khách hàng của chuỗi siêu thị lớn nhất Úc: họ tên, ngày sinh, địa chỉ, email, số điện thoại và số thẻ Everyday Rewards bị lộ. Thẻ tín dụng, mật khẩu và thông tin ngân hàng không bị ảnh hưởng, theo thông báo của hãng.",
-   "tag_en": "Data breach",
-   "tag_vi": "Lộ dữ liệu",
-   "title_en": "Woolworths (Australia) breach exposes ~14 million customer records",
-   "title_vi": "Woolworths (Úc) lộ dữ liệu khoảng 14 triệu khách hàng"
   }
  ],
  "match_rules": [
