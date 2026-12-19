@@ -1,6 +1,6 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-19T14:22:08Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Updated: 2026-12-19T18:38:38Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
 Websites tracked in Vietnam: 61169. KEV catalog total: 1861. New KEV this week: 37. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
@@ -21,25 +21,25 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1861. New KEV this week: 
 
 | CVE | Flaw | Impact | CISA due | EPSS |
 |---|---|---|---|---|
-| [CVE-2026-155117](https://www.cve.org/CVERecord?id=CVE-2026-155117) | Mitel MiCollab - Mitel MiCollab Untrusted Search Path Vulnerability | Actively exploited | 2026-12-21 | - |
-| [CVE-2026-155112](https://www.cve.org/CVERecord?id=CVE-2026-155112) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-12-21 | - |
-| [CVE-2026-155111](https://www.cve.org/CVERecord?id=CVE-2026-155111) | Mitel MiCollab - Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability | Remote code execution | 2026-12-21 | - |
-| [CVE-2026-152079](https://www.cve.org/CVERecord?id=CVE-2026-152079) | Acronis Acronis Backup - Acronis Backup OS Command Injection Vulnerability | Remote code execution | 2027-01-01 | 1% |
-| [CVE-2026-152070](https://www.cve.org/CVERecord?id=CVE-2026-152070) | Acronis Acronis Backup - Acronis Backup Improper Authorization Vulnerability | Privilege escalation | 2027-01-01 | 0% |
-| [CVE-2026-146888](https://www.cve.org/CVERecord?id=CVE-2026-146888) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-12-21 | - |
-| [CVE-2026-146879](https://www.cve.org/CVERecord?id=CVE-2026-146879) | Mitel MiCollab - Mitel MiCollab Use of Hard-coded Credentials Vulnerability | Hard-coded credentials | 2026-12-21 | - |
-| [CVE-2026-146868](https://www.cve.org/CVERecord?id=CVE-2026-146868) | Mitel MiCollab and MiVoice - Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability | Remote code execution | 2026-12-21 | - |
-| [CVE-2026-146859](https://www.cve.org/CVERecord?id=CVE-2026-146859) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-12-21 | - |
-| [CVE-2026-146857](https://www.cve.org/CVERecord?id=CVE-2026-146857) | Mitel MiCollab - Mitel MiCollab SQL Injection Vulnerability | Query injection | 2026-12-21 | - |
-| [CVE-2026-154269](https://www.cve.org/CVERecord?id=CVE-2026-154269) | Drupal Core - Drupal Core Missing Authorization Vulnerability | Broken access control | 2026-12-20 | 1% |
-| [CVE-2026-151754](https://www.cve.org/CVERecord?id=CVE-2026-151754) | Barracuda Networks Email Security Gateway (ESG) - Barracuda Email Security Gateway OS Command Injection Vulnerability | Remote code execution | 2026-12-20 | 2% |
-| [CVE-2026-133146](https://www.cve.org/CVERecord?id=CVE-2026-133146) | Ping Identity PingAM - Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability | Actively exploited | 2026-12-20 | 1% |
+| [CVE-2026-155117](https://www.cve.org/CVERecord?id=CVE-2026-155117) | Mitel MiCollab - Mitel MiCollab Untrusted Search Path Vulnerability | Actively exploited | 2026-12-21 | 1% |
+| [CVE-2026-155112](https://www.cve.org/CVERecord?id=CVE-2026-155112) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-12-21 | 3% |
+| [CVE-2026-155111](https://www.cve.org/CVERecord?id=CVE-2026-155111) | Mitel MiCollab - Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability | Remote code execution | 2026-12-21 | 2% |
+| [CVE-2026-152079](https://www.cve.org/CVERecord?id=CVE-2026-152079) | Acronis Acronis Backup - Acronis Backup OS Command Injection Vulnerability | Remote code execution | 2027-01-01 | 4% |
+| [CVE-2026-152070](https://www.cve.org/CVERecord?id=CVE-2026-152070) | Acronis Acronis Backup - Acronis Backup Improper Authorization Vulnerability | Privilege escalation | 2027-01-01 | 1% |
+| [CVE-2026-146888](https://www.cve.org/CVERecord?id=CVE-2026-146888) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-12-21 | 3% |
+| [CVE-2026-146879](https://www.cve.org/CVERecord?id=CVE-2026-146879) | Mitel MiCollab - Mitel MiCollab Use of Hard-coded Credentials Vulnerability | Hard-coded credentials | 2026-12-21 | 2% |
+| [CVE-2026-146868](https://www.cve.org/CVERecord?id=CVE-2026-146868) | Mitel MiCollab and MiVoice - Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability | Remote code execution | 2026-12-21 | 2% |
+| [CVE-2026-146859](https://www.cve.org/CVERecord?id=CVE-2026-146859) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-12-21 | 3% |
+| [CVE-2026-146857](https://www.cve.org/CVERecord?id=CVE-2026-146857) | Mitel MiCollab - Mitel MiCollab SQL Injection Vulnerability | Query injection | 2026-12-21 | 2% |
+| [CVE-2026-154269](https://www.cve.org/CVERecord?id=CVE-2026-154269) | Drupal Core - Drupal Core Missing Authorization Vulnerability | Broken access control | 2026-12-20 | 2% |
+| [CVE-2026-151754](https://www.cve.org/CVERecord?id=CVE-2026-151754) | Barracuda Networks Email Security Gateway (ESG) - Barracuda Email Security Gateway OS Command Injection Vulnerability | Remote code execution | 2026-12-20 | 3% |
+| [CVE-2026-133146](https://www.cve.org/CVERecord?id=CVE-2026-133146) | Ping Identity PingAM - Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability | Actively exploited | 2026-12-20 | 2% |
 | [CVE-2026-86934](https://www.cve.org/CVERecord?id=CVE-2026-86934) | Claris FileMaker Server - Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability | Actively exploited | 2026-12-19 | 10% |
 | [CVE-2026-58073](https://www.cve.org/CVERecord?id=CVE-2026-58073) | Veeam Service Provider Console - Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2026-12-19 | 2% |
 | [CVE-2026-58072](https://www.cve.org/CVERecord?id=CVE-2026-58072) | Veeam Service Provider Console - Veeam Service Provider Console Path Traversal Vulnerability | Remote code execution | 2026-12-19 | 1% |
 | [CVE-2026-41225](https://www.cve.org/CVERecord?id=CVE-2026-41225) | F5 BIG-IP - F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability | Actively exploited | 2026-12-19 | 1% |
-| [CVE-2026-145705](https://www.cve.org/CVERecord?id=CVE-2026-145705) | Microsoft Windows - Microsoft Windows Out-of-bounds Read Vulnerability | Actively exploited | 2026-12-19 | 79% |
-| [CVE-2026-142383](https://www.cve.org/CVERecord?id=CVE-2026-142383) | Fortinet FortiWeb - Fortinet FortiWeb Path Traversal Vulnerability | Path traversal | 2026-12-19 | 58% |
+| [CVE-2026-145705](https://www.cve.org/CVERecord?id=CVE-2026-145705) | Microsoft Windows - Microsoft Windows Out-of-bounds Read Vulnerability | Actively exploited | 2026-12-19 | 81% |
+| [CVE-2026-142383](https://www.cve.org/CVERecord?id=CVE-2026-142383) | Fortinet FortiWeb - Fortinet FortiWeb Path Traversal Vulnerability | Path traversal | 2026-12-19 | 76% |
 | [CVE-2026-131524](https://www.cve.org/CVERecord?id=CVE-2026-131524) | Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software - Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability | Remote code execution | 2026-12-19 | 10% |
 | [CVE-2026-120017](https://www.cve.org/CVERecord?id=CVE-2026-120017) | SAP NetWeaver AS ABAP and ABAP Platform - SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability | Actively exploited | 2026-12-19 | 1% |
 | [CVE-2025-54249](https://www.cve.org/CVERecord?id=CVE-2025-54249) | Adobe Experience Manager - Adobe Experience Manager Server-Side Request Forgery Vulnerability | Server-side request forgery | 2026-12-30 | 26% |
@@ -56,16 +56,16 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1861. New KEV this week: 
 | [CVE-2022-32793](https://www.cve.org/CVERecord?id=CVE-2022-32793) | Apple Multiple Products - Apple Multiple Products Out-of-Bounds Write Vulnerability | Remote code execution | 2026-12-19 | 2% |
 | [CVE-2022-26771](https://www.cve.org/CVERecord?id=CVE-2022-26771) | Apple Multiple Products - Apple Multiple Products Out-of-Bounds Write Vulnerability | Remote code execution | 2026-12-19 | 3% |
 | [CVE-2022-0342](https://www.cve.org/CVERecord?id=CVE-2022-0342) | Zyxel Multiple Firewalls - Zyxel Multiple Firewalls Improper Authentication Vulnerability | Authentication bypass | 2026-12-19 | 100% |
-| [CVE-2026-142119](https://www.cve.org/CVERecord?id=CVE-2026-142119) | ONLYOFFICE Workspace - ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability | Actively exploited | 2026-12-18 | 28% |
+| [CVE-2026-142119](https://www.cve.org/CVERecord?id=CVE-2026-142119) | ONLYOFFICE Workspace - ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability | Actively exploited | 2026-12-18 | 32% |
 | [CVE-2026-123903](https://www.cve.org/CVERecord?id=CVE-2026-123903) | Broadcom VMware vCenter Server - Broadcom VMware vCenter Server Improper Authentication Vulnerability | Authentication bypass | 2026-12-18 | 86% |
 | [CVE-2026-140097](https://www.cve.org/CVERecord?id=CVE-2026-140097) | Vite Vite - Vite Improper Encoding or Escaping of Output Vulnerability | Remote code execution | 2026-12-14 | 59% |
-| [CVE-2026-147577](https://www.cve.org/CVERecord?id=CVE-2026-147577) | Fortinet FortiAnalyzer and FortiManager - Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability | Authentication bypass | 2026-12-13 | 4% |
+| [CVE-2026-147577](https://www.cve.org/CVERecord?id=CVE-2026-147577) | Fortinet FortiAnalyzer and FortiManager - Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability | Authentication bypass | 2026-12-13 | 11% |
 | [CVE-2026-136858](https://www.cve.org/CVERecord?id=CVE-2026-136858) | JetBrains TeamCity - JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability | Actively exploited | 2026-12-13 | 68% |
 | [CVE-2026-105519](https://www.cve.org/CVERecord?id=CVE-2026-105519) | Microsoft Windows - Microsoft Windows Improper Resolution of Path Equivalence Vulnerability | Actively exploited | 2026-12-13 | 99% |
 | [CVE-2026-0342](https://www.cve.org/CVERecord?id=CVE-2026-0342) | Palo Alto Networks PAN-OS - Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability | Actively exploited | 2026-12-24 | 4% |
 | [CVE-2026-52910](https://www.cve.org/CVERecord?id=CVE-2026-52910) | Linux Kernel - Linux Kernel BPF Reuseport Race Condition Vulnerability | Remote code execution | 2026-12-12 | 1% |
 | [CVE-2026-23871](https://www.cve.org/CVERecord?id=CVE-2026-23871) | Meta Platforms WhatsApp - Meta Platforms WhatsApp Improper Input Validation Vulnerability | Actively exploited | 2026-12-23 | 3% |
-| [CVE-2026-145717](https://www.cve.org/CVERecord?id=CVE-2026-145717) | F5 BIG-IP APM - F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability | Actively exploited | 2026-12-12 | 12% |
+| [CVE-2026-145717](https://www.cve.org/CVERecord?id=CVE-2026-145717) | F5 BIG-IP APM - F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability | Actively exploited | 2026-12-12 | 14% |
 | [CVE-2026-144435](https://www.cve.org/CVERecord?id=CVE-2026-144435) | F5 AI Guardrails and Red Team - F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability | Server-side request forgery | 2026-12-23 | 5% |
 | [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748) | Microsoft .NET Framework - Microsoft .NET Framework Code Injection Vulnerability | Remote code execution | 2026-12-12 | 100% |
 | [CVE-2026-131530](https://www.cve.org/CVERecord?id=CVE-2026-131530) | Cisco Secure Email Gateway - Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability | Actively exploited | 2026-12-12 | 10% |
@@ -187,10 +187,6 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-131524 (Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html)
 
-### 2026-12-17 - Zyxel Multiple Firewalls (CVE-2022-0342): exploitation in the wild reported
-- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2022-0342 (Zyxel Multiple Firewalls Improper Authentication Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
-- Source: [SecurityAffairs](https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html)
-
 ### 2026-12-16 - SAP NetWeaver AS ABAP and ABAP Platform (CVE-2026-120017): exploitation in the wild reported
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-120017 (SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html)
@@ -206,5 +202,9 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 ### 2026-12-04 - Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems
 - Per the New York Times citing US officials, China-linked hackers used Artex - an open-source AI framework built for defence - to automate intrusions into CIA, FBI and US Department of Agriculture systems. The FBI warned about Artex on Nov 13; the extent of the breaches is still unclear.
 - Source: [Ynet / New York Times](https://www.ynetnews.com/article/by335ilxqx)
+
+### 2026-12-04 - Woolworths (Australia) breach exposes ~14 million customer records
+- Attackers gained unauthorised access to the Australian supermarket giant's customer database: names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers. Credit card details, bank data and passwords were not affected, per the company.
+- Source: [BleepingComputer](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)
 
 Data policy: aggregates only; individual websites are never named. License: MIT. Machine-readable: feed.json (schema zeront-feed/2), feed.xml (RSS), llms.txt.
