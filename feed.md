@@ -1,6 +1,6 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-21T09:16:19Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Updated: 2026-12-21T19:13:50Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
 Websites tracked in Vietnam: 61169. KEV catalog total: 1861. New KEV this week: 37. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
@@ -26,7 +26,7 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1861. New KEV this week: 
 | [CVE-2026-155111](https://www.cve.org/CVERecord?id=CVE-2026-155111) | Mitel MiCollab - Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability | Remote code execution | 2026-12-21 | 2% |
 | [CVE-2026-152079](https://www.cve.org/CVERecord?id=CVE-2026-152079) | Acronis Acronis Backup - Acronis Backup OS Command Injection Vulnerability | Remote code execution | 2027-01-01 | 4% |
 | [CVE-2026-152070](https://www.cve.org/CVERecord?id=CVE-2026-152070) | Acronis Acronis Backup - Acronis Backup Improper Authorization Vulnerability | Privilege escalation | 2027-01-01 | 1% |
-| [CVE-2026-146888](https://www.cve.org/CVERecord?id=CVE-2026-146888) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-12-21 | 3% |
+| [CVE-2026-146888](https://www.cve.org/CVERecord?id=CVE-2026-146888) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-12-21 | 4% |
 | [CVE-2026-146879](https://www.cve.org/CVERecord?id=CVE-2026-146879) | Mitel MiCollab - Mitel MiCollab Use of Hard-coded Credentials Vulnerability | Hard-coded credentials | 2026-12-21 | 2% |
 | [CVE-2026-146868](https://www.cve.org/CVERecord?id=CVE-2026-146868) | Mitel MiCollab and MiVoice - Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability | Remote code execution | 2026-12-21 | 2% |
 | [CVE-2026-146859](https://www.cve.org/CVERecord?id=CVE-2026-146859) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-12-21 | 3% |
@@ -56,7 +56,7 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1861. New KEV this week: 
 | [CVE-2022-32793](https://www.cve.org/CVERecord?id=CVE-2022-32793) | Apple Multiple Products - Apple Multiple Products Out-of-Bounds Write Vulnerability | Remote code execution | 2026-12-19 | 2% |
 | [CVE-2022-26771](https://www.cve.org/CVERecord?id=CVE-2022-26771) | Apple Multiple Products - Apple Multiple Products Out-of-Bounds Write Vulnerability | Remote code execution | 2026-12-19 | 3% |
 | [CVE-2022-0342](https://www.cve.org/CVERecord?id=CVE-2022-0342) | Zyxel Multiple Firewalls - Zyxel Multiple Firewalls Improper Authentication Vulnerability | Authentication bypass | 2026-12-19 | 100% |
-| [CVE-2026-142119](https://www.cve.org/CVERecord?id=CVE-2026-142119) | ONLYOFFICE Workspace - ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability | Actively exploited | 2026-12-18 | 32% |
+| [CVE-2026-142119](https://www.cve.org/CVERecord?id=CVE-2026-142119) | ONLYOFFICE Workspace - ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability | Actively exploited | 2026-12-18 | 34% |
 | [CVE-2026-123903](https://www.cve.org/CVERecord?id=CVE-2026-123903) | Broadcom VMware vCenter Server - Broadcom VMware vCenter Server Improper Authentication Vulnerability | Authentication bypass | 2026-12-18 | 86% |
 | [CVE-2026-140097](https://www.cve.org/CVERecord?id=CVE-2026-140097) | Vite Vite - Vite Improper Encoding or Escaping of Output Vulnerability | Remote code execution | 2026-12-14 | 59% |
 | [CVE-2026-147577](https://www.cve.org/CVERecord?id=CVE-2026-147577) | Fortinet FortiAnalyzer and FortiManager - Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability | Authentication bypass | 2026-12-13 | 11% |
@@ -154,6 +154,7 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1861. New KEV this week: 
 | [CVE-2026-43284](https://www.cve.org/CVERecord?id=CVE-2026-43284) | Linux Linux - xfrm: esp: avoid in-place decrypt on shared skb frags | 99% |
 | [CVE-2026-43500](https://www.cve.org/CVERecord?id=CVE-2026-43500) | Linux Linux - rxrpc: Also unshare DATA/RESPONSE packets when paged frags are present | 94% |
 | [CVE-2025-59528](https://www.cve.org/CVERecord?id=CVE-2025-59528) | FlowiseAI Flowise - Flowise has Remote Code Execution vulnerability | 94% |
+| [CVE-2026-123007](https://www.cve.org/CVERecord?id=CVE-2026-123007) | F5 NGINX Plus - NGINX ngx_http_v2_module vulnerability | 91% |
 
 ## Notable incidents & breaches (curated)
 
@@ -187,14 +188,6 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-120017 (SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html)
 
-### 2026-12-16 - Broadcom VMware vCenter Server (CVE-2026-123903): exploitation in the wild reported
-- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-123903 (Broadcom VMware vCenter Server Improper Authentication Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
-- Source: [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html)
-
-### 2026-12-15 - Microsoft .NET Framework (CVE-2026-142748): exploitation in the wild reported
-- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-142748 (Microsoft .NET Framework Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
-- Source: [The Hacker News](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html)
-
 ### 2026-12-04 - Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems
 - Per the New York Times citing US officials, China-linked hackers used Artex - an open-source AI framework built for defence - to automate intrusions into CIA, FBI and US Department of Agriculture systems. The FBI warned about Artex on Nov 13; the extent of the breaches is still unclear.
 - Source: [Ynet / New York Times](https://www.ynetnews.com/article/by335ilxqx)
@@ -206,5 +199,9 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 ### 2026-12-04 - G.SKILL website hacked, software downloads push a Windows backdoor
 - Download links on the official gskill.com were altered to point to a lookalike domain, gskill.cfd (registered Dec 1), serving installers disguised as Trident Z Lighting Control with a Windows backdoor. Avoid downloading G.SKILL software until the company confirms the links are safe.
 - Source: [BleepingComputer](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
+
+### 2026-12-04 - Acquia (Drupal cloud platform) breached, customers told to rotate every stored secret
+- Unauthorised activity began Nov 19 inside Acquia's platform; attackers may have copied customer environment configuration data, including environment variables and credentials. Acquia revoked its own keys and told every customer to reissue all secrets stored in their environments.
+- Source: [SecurityWeek](https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/)
 
 Data policy: aggregates only; individual websites are never named. License: MIT. Machine-readable: feed.json (schema zeront-feed/2), feed.xml (RSS), llms.txt.
