@@ -1,9 +1,9 @@
 {
  "schema": "zeront-feed/2",
- "generated_at": "2026-12-22T09:11:44Z",
+ "generated_at": "2026-12-22T16:58:43Z",
  "generator": "zeront (by SecuScan)",
  "kev_source": "live",
- "kev_catalog_released": "2026-12-18T19:46:51.5617Z",
+ "kev_catalog_released": "2026-12-22T14:43:26.7539Z",
  "data_policy": "Aggregates only. Individual websites are never named or scored in public data.",
  "stats": {
   "sites_tracked_vn": 61169,
@@ -98,8 +98,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-155117",
-   "epss": 0.0064,
-   "epss_pct": 52.4
+   "epss": 0.0057,
+   "epss_pct": 48.6
   },
   {
    "cve": "CVE-2026-155112",
@@ -115,8 +115,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-155112",
-   "epss": 0.0329,
-   "epss_pct": 89.1
+   "epss": 0.0313,
+   "epss_pct": 88.6
   },
   {
    "cve": "CVE-2026-155111",
@@ -132,8 +132,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-155111",
-   "epss": 0.0177,
-   "epss_pct": 79.4
+   "epss": 0.0174,
+   "epss_pct": 79.0
   },
   {
    "cve": "CVE-2026-152079",
@@ -149,8 +149,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-152079",
-   "epss": 0.035,
-   "epss_pct": 89.8
+   "epss": 0.0346,
+   "epss_pct": 89.7
   },
   {
    "cve": "CVE-2026-152070",
@@ -161,13 +161,13 @@
    "due": "2027-01-01",
    "due_in_days": 10,
    "ransomware": "Unknown",
-   "desc": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+   "desc": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
    "impact_vi": "Leo thang đặc quyền",
    "impact_en": "Privilege escalation",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-152070",
-   "epss": 0.0112,
-   "epss_pct": 68.0
+   "epss": 0.01,
+   "epss_pct": 64.6
   },
   {
    "cve": "CVE-2026-146888",
@@ -183,8 +183,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-146888",
-   "epss": 0.0408,
-   "epss_pct": 91.2
+   "epss": 0.0384,
+   "epss_pct": 90.7
   },
   {
    "cve": "CVE-2026-146879",
@@ -200,8 +200,8 @@
    "impact_en": "Hard-coded credentials",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-146879",
-   "epss": 0.0157,
-   "epss_pct": 76.8
+   "epss": 0.0138,
+   "epss_pct": 73.6
   },
   {
    "cve": "CVE-2026-146868",
@@ -217,8 +217,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-146868",
-   "epss": 0.0209,
-   "epss_pct": 82.7
+   "epss": 0.0245,
+   "epss_pct": 85.3
   },
   {
    "cve": "CVE-2026-146859",
@@ -234,8 +234,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-146859",
-   "epss": 0.034,
-   "epss_pct": 89.5
+   "epss": 0.0316,
+   "epss_pct": 88.7
   },
   {
    "cve": "CVE-2026-146857",
@@ -251,8 +251,8 @@
    "impact_en": "Query injection",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-146857",
-   "epss": 0.0165,
-   "epss_pct": 77.8
+   "epss": 0.0149,
+   "epss_pct": 75.5
   },
   {
    "cve": "CVE-2026-154269",
@@ -302,8 +302,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-133146",
-   "epss": 0.0271,
-   "epss_pct": 86.8
+   "epss": 0.0287,
+   "epss_pct": 87.6
   },
   {
    "cve": "CVE-2026-86934",
@@ -601,7 +601,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2024-3157",
    "epss": 0.0189,
-   "epss_pct": 80.7
+   "epss_pct": 80.8
   },
   {
    "cve": "CVE-2024-25608",
@@ -1056,8 +1056,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-120705",
-   "epss": 0.3969,
-   "epss_pct": 98.7
+   "epss": 0.7181,
+   "epss_pct": 99.4
   },
   {
    "cve": "CVE-2026-133469",
@@ -1074,7 +1074,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-133469",
    "epss": 0.3332,
-   "epss_pct": 98.4
+   "epss_pct": 98.5
   },
   {
    "cve": "CVE-2026-133324",
@@ -1091,7 +1091,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-133324",
    "epss": 0.0097,
-   "epss_pct": 63.8
+   "epss_pct": 63.9
   },
   {
    "cve": "CVE-2026-133323",
@@ -1393,8 +1393,8 @@
    "impact_en": "Query injection",
    "plain_vi": "Lỗ hổng nằm ở SAP NetWeaver (phần mềm quản lý doanh nghiệp), ở khâu xử lý câu truy vấn dữ liệu. Kẻ xấu không cần đăng nhập, chèn dữ liệu giả vào câu truy vấn là xem được hoặc sửa đổi thông tin trên máy chủ.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2025-42884",
-   "epss": 0.0124,
-   "epss_pct": 70.8
+   "epss": 0.0138,
+   "epss_pct": 73.7
   },
   {
    "cve": "CVE-2026-90817",

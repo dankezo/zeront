@@ -1,6 +1,6 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-22T09:11:44Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Updated: 2026-12-22T16:58:43Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
 Websites tracked in Vietnam: 61169. KEV catalog total: 1861. New KEV this week: 37. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
@@ -24,13 +24,13 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1861. New KEV this week: 
 | [CVE-2026-155117](https://www.cve.org/CVERecord?id=CVE-2026-155117) | Mitel MiCollab - Mitel MiCollab Untrusted Search Path Vulnerability | Actively exploited | 2026-12-21 | 1% |
 | [CVE-2026-155112](https://www.cve.org/CVERecord?id=CVE-2026-155112) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-12-21 | 3% |
 | [CVE-2026-155111](https://www.cve.org/CVERecord?id=CVE-2026-155111) | Mitel MiCollab - Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability | Remote code execution | 2026-12-21 | 2% |
-| [CVE-2026-152079](https://www.cve.org/CVERecord?id=CVE-2026-152079) | Acronis Acronis Backup - Acronis Backup OS Command Injection Vulnerability | Remote code execution | 2027-01-01 | 4% |
+| [CVE-2026-152079](https://www.cve.org/CVERecord?id=CVE-2026-152079) | Acronis Acronis Backup - Acronis Backup OS Command Injection Vulnerability | Remote code execution | 2027-01-01 | 3% |
 | [CVE-2026-152070](https://www.cve.org/CVERecord?id=CVE-2026-152070) | Acronis Acronis Backup - Acronis Backup Improper Authorization Vulnerability | Privilege escalation | 2027-01-01 | 1% |
 | [CVE-2026-146888](https://www.cve.org/CVERecord?id=CVE-2026-146888) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-12-21 | 4% |
-| [CVE-2026-146879](https://www.cve.org/CVERecord?id=CVE-2026-146879) | Mitel MiCollab - Mitel MiCollab Use of Hard-coded Credentials Vulnerability | Hard-coded credentials | 2026-12-21 | 2% |
+| [CVE-2026-146879](https://www.cve.org/CVERecord?id=CVE-2026-146879) | Mitel MiCollab - Mitel MiCollab Use of Hard-coded Credentials Vulnerability | Hard-coded credentials | 2026-12-21 | 1% |
 | [CVE-2026-146868](https://www.cve.org/CVERecord?id=CVE-2026-146868) | Mitel MiCollab and MiVoice - Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability | Remote code execution | 2026-12-21 | 2% |
 | [CVE-2026-146859](https://www.cve.org/CVERecord?id=CVE-2026-146859) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-12-21 | 3% |
-| [CVE-2026-146857](https://www.cve.org/CVERecord?id=CVE-2026-146857) | Mitel MiCollab - Mitel MiCollab SQL Injection Vulnerability | Query injection | 2026-12-21 | 2% |
+| [CVE-2026-146857](https://www.cve.org/CVERecord?id=CVE-2026-146857) | Mitel MiCollab - Mitel MiCollab SQL Injection Vulnerability | Query injection | 2026-12-21 | 1% |
 | [CVE-2026-154269](https://www.cve.org/CVERecord?id=CVE-2026-154269) | Drupal Core - Drupal Core Missing Authorization Vulnerability | Broken access control | 2026-12-20 | 2% |
 | [CVE-2026-151754](https://www.cve.org/CVERecord?id=CVE-2026-151754) | Barracuda Networks Email Security Gateway (ESG) - Barracuda Email Security Gateway OS Command Injection Vulnerability | Remote code execution | 2026-12-20 | 3% |
 | [CVE-2026-133146](https://www.cve.org/CVERecord?id=CVE-2026-133146) | Ping Identity PingAM - Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability | Actively exploited | 2026-12-20 | 3% |
@@ -76,7 +76,7 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1861. New KEV this week: 
 | [CVE-2026-125160](https://www.cve.org/CVERecord?id=CVE-2026-125160) | TYPO3 TYPO3 CMS - TYPO3 CMS Information Disclosure Vulnerability | Cross-site scripting | 2026-12-14 | 1% |
 | [CVE-2026-136716](https://www.cve.org/CVERecord?id=CVE-2026-136716) | Drupal Core - Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability | Actively exploited | 2026-11-30 | 55% |
 | [CVE-2026-129243](https://www.cve.org/CVERecord?id=CVE-2026-129243) | OSGeo GeoServer - OSGeo GeoServer Incorrect Authorization Vulnerability | Remote code execution | 2026-11-30 | 40% |
-| [CVE-2026-120705](https://www.cve.org/CVERecord?id=CVE-2026-120705) | OSGeo GeoServer - OSGeo GeoServer XML Injection Vulnerability | Remote code execution | 2026-11-30 | 40% |
+| [CVE-2026-120705](https://www.cve.org/CVERecord?id=CVE-2026-120705) | OSGeo GeoServer - OSGeo GeoServer XML Injection Vulnerability | Remote code execution | 2026-11-30 | 72% |
 | [CVE-2026-133469](https://www.cve.org/CVERecord?id=CVE-2026-133469) | Vates Xen Orchestra - Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability | Actively exploited | 2026-11-28 | 33% |
 | [CVE-2026-133324](https://www.cve.org/CVERecord?id=CVE-2026-133324) | Mitel MiCollab - Mitel MiCollab Not Failing Securely Vulnerability | Actively exploited | 2026-11-28 | 1% |
 | [CVE-2026-133323](https://www.cve.org/CVERecord?id=CVE-2026-133323) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-11-28 | 12% |

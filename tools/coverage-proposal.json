@@ -1,6 +1,6 @@
 {
  "schema": "zeront-coverage-proposal/1",
- "generated_at": "2026-12-22T09:11:44Z",
+ "generated_at": "2026-12-22T16:58:43Z",
  "generator": "tools/gen_coverage.py (NVD CPE -> feed match rules)",
  "scope": "all",
  "examined": 1866,
@@ -75,8 +75,8 @@
    "cve": "CVE-2018-7600",
    "kev": {
     "vendor": "Drupal",
-    "product": "Drupal Core",
-    "name": "Drupal Core Remote Code Execution Vulnerability",
+    "product": "Drupal core",
+    "name": "Drupal core Remote Code Execution Vulnerability",
     "added": "2021-11-03"
    },
    "derivation": {
@@ -4430,7 +4430,7 @@
    "kev": {
     "vendor": "Adobe",
     "product": "Flash Player",
-    "name": "Adobe Flash Player Integer Underflow Vulnerablity",
+    "name": "Adobe Flash Player Integer Underflow Vulnerability",
     "added": "2024-09-17"
    },
    "derivation": {
@@ -4460,7 +4460,7 @@
    "kev": {
     "vendor": "Adobe",
     "product": "Flash Player",
-    "name": "Adobe Flash Player Double Free Vulnerablity",
+    "name": "Adobe Flash Player Double Free Vulnerability",
     "added": "2024-09-17"
    },
    "derivation": {
@@ -9053,7 +9053,7 @@
    "cve": "CVE-2017-12231",
    "kev": {
     "vendor": "Cisco",
-    "product": "IOS software",
+    "product": "IOS Software",
     "name": "Cisco IOS Software Network Address Translation Denial-of-Service Vulnerability",
     "added": "2022-03-03"
    },
@@ -10009,7 +10009,7 @@
    "cve": "CVE-2017-6744",
    "kev": {
     "vendor": "Cisco",
-    "product": "IOS software",
+    "product": "IOS Software",
     "name": "Cisco IOS Software SNMP Remote Code Execution Vulnerability",
     "added": "2022-03-03"
    },
@@ -17179,7 +17179,7 @@
    "kev": {
     "vendor": "Google",
     "product": "Chromium V8",
-    "name": "Google Chromium V8 Incorrect Implementation Vulnerabililty",
+    "name": "Google Chromium V8 Incorrect Implementation Vulnerability",
     "added": "2021-11-03"
    },
    "derivation": {
@@ -20573,8 +20573,8 @@
    "cve": "CVE-2021-20038",
    "kev": {
     "vendor": "SonicWall",
-    "product": "SMA 100 Appliances",
-    "name": "SonicWall SMA 100 Appliances Stack-Based Buffer Overflow Vulnerability",
+    "product": "SMA100 Appliances",
+    "name": "SonicWall SMA100 Appliances Stack-Based Buffer Overflow Vulnerability",
     "added": "2022-01-28"
    },
    "derivation": {
@@ -24116,7 +24116,7 @@
    "kev": {
     "vendor": "Sunhillo",
     "product": "SureLine",
-    "name": "Sunhillo SureLine OS Command Injection Vulnerablity",
+    "name": "Sunhillo SureLine OS Command Injection Vulnerability",
     "added": "2024-03-05"
    },
    "derivation": {
@@ -42376,7 +42376,7 @@
    "kev": {
     "vendor": "Adobe",
     "product": "Commerce and Magento",
-    "name": "Adobe Commerce and Magento Improper Input Validation Vulnerability",
+    "name": "Adobe Commerce and Magento Improper Input Validation Vulnerability",
     "added": "2025-10-24"
    },
    "derivation": {
@@ -43404,8 +43404,8 @@
    "cve": "CVE-2025-8875",
    "kev": {
     "vendor": "N-able",
-    "product": "N-Central",
-    "name": "N-able N-Central Insecure Deserialization Vulnerability",
+    "product": "N-central",
+    "name": "N-able N-central Insecure Deserialization Vulnerability",
     "added": "2025-08-13"
    },
    "derivation": {
@@ -43425,8 +43425,8 @@
    "cve": "CVE-2025-8876",
    "kev": {
     "vendor": "N-able",
-    "product": "N-Central",
-    "name": "N-able N-Central Command Injection Vulnerability",
+    "product": "N-central",
+    "name": "N-able N-central Command Injection Vulnerability",
     "added": "2025-08-13"
    },
    "derivation": {
@@ -45617,7 +45617,7 @@
    "cve": "CVE-2026-20122",
    "kev": {
     "vendor": "Cisco",
-    "product": "Catalyst SD-WAN Manger",
+    "product": "Catalyst SD-WAN Manager",
     "name": "Cisco Catalyst SD-WAN Manager Incorrect Use of Privileged APIs Vulnerability",
     "added": "2026-04-20"
    },
