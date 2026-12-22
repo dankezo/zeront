@@ -1,9 +1,9 @@
 {
  "schema": "zeront-coverage-proposal/1",
- "generated_at": "2026-12-22T16:58:43Z",
+ "generated_at": "2026-12-22T22:11:18Z",
  "generator": "tools/gen_coverage.py (NVD CPE -> feed match rules)",
  "scope": "all",
- "examined": 1866,
+ "examined": 1868,
  "rules_generated": 26,
  "rules": [
   {
@@ -44930,6 +44930,27 @@
    "reason_detail": "CPE products present but none are banner/generator visible: jetbrains:teamcity"
   },
   {
+   "cve": "CVE-2026-138442",
+   "kev": {
+    "vendor": "ServiceNow",
+    "product": "ServiceNow AI Platform",
+    "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+    "added": "2026-12-22"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "servicenow:servicenow"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances",
+    "cpe_products_seen_all_parts": [
+     "a:servicenow:servicenow"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: servicenow:servicenow"
+  },
+  {
    "cve": "CVE-2026-139934",
    "kev": {
     "vendor": "Microsoft",
@@ -45052,6 +45073,26 @@
    },
    "reason": "no-banner-product",
    "reason_detail": "CPE products present but none are banner/generator visible: f5:ai_guardrails, f5:ai_red_team"
+  },
+  {
+   "cve": "CVE-2026-145459",
+   "kev": {
+    "vendor": "Apple",
+    "product": "iOS and iPadOS",
+    "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+    "added": "2026-12-22"
+   },
+   "derivation": {
+    "cpe_products_seen": [],
+    "dropped": [],
+    "nvd_description_excerpt": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been expl",
+    "cpe_products_seen_all_parts": [
+     "o:apple:ipados",
+     "o:apple:iphone_os"
+    ]
+   },
+   "reason": "no-application-cpe",
+   "reason_detail": "CPEs are OS/hardware parts only, no application CPE: o:apple:ipados, o:apple:iphone_os"
   },
   {
    "cve": "CVE-2026-145693",

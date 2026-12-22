@@ -1,19 +1,19 @@
 {
  "schema": "zeront-feed/2",
- "generated_at": "2026-12-22T16:58:43Z",
+ "generated_at": "2026-12-22T22:11:18Z",
  "generator": "zeront (by SecuScan)",
  "kev_source": "live",
- "kev_catalog_released": "2026-12-22T14:43:26.7539Z",
+ "kev_catalog_released": "2026-12-22T17:44:22.387Z",
  "data_policy": "Aggregates only. Individual websites are never named or scored in public data.",
  "stats": {
   "sites_tracked_vn": 61169,
   "warnings_sent": 808,
   "replies_received": 76,
-  "kev_total": 1861,
-  "kev_new_this_week": 37,
+  "kev_total": 1863,
+  "kev_new_this_week": 39,
   "kev_recent_count": 100,
-  "kev_recent_newest_added": "2026-12-18",
-  "kev_recent_oldest_added": "2026-10-28",
+  "kev_recent_newest_added": "2026-12-22",
+  "kev_recent_oldest_added": "2026-10-29",
   "aggregates_updated": "2026-11-23"
  },
  "featured": [
@@ -84,6 +84,40 @@
   }
  ],
  "kev_recent": [
+  {
+   "cve": "CVE-2026-145459",
+   "vendor": "Apple",
+   "product": "iOS and iPadOS",
+   "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "added": "2026-12-22",
+   "due": "2026-12-25",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+   "impact_vi": "Chiếm quyền chạy mã từ xa",
+   "impact_en": "Remote code execution",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-145459",
+   "epss": 0.0036,
+   "epss_pct": 30.9
+  },
+  {
+   "cve": "CVE-2026-138442",
+   "vendor": "ServiceNow",
+   "product": "ServiceNow AI Platform",
+   "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "added": "2026-12-22",
+   "due": "2026-12-25",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary co",
+   "impact_vi": "Chiếm quyền chạy mã từ xa",
+   "impact_en": "Remote code execution",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-138442",
+   "epss": 0.0158,
+   "epss_pct": 76.9
+  },
   {
    "cve": "CVE-2026-155117",
    "vendor": "Mitel",
@@ -1831,56 +1865,25 @@
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-97229",
    "epss": 0.7645,
    "epss_pct": 99.6
-  },
-  {
-   "cve": "CVE-2026-76418",
-   "vendor": "Cisco",
-   "product": "Secure Firewall ASA Software and Cisco Secure FTD Software",
-   "name": "Cisco Secure Firewall ASA Software and Cisco Secure FTD Software Unchecked Return Value to NULL Pointer Dereference Vulnerability",
-   "added": "2026-10-29",
-   "due": "2026-11-01",
-   "due_in_days": -51,
-   "ransomware": "Unknown",
-   "desc": "Cisco Secure Firewall ASA Software and Cisco Secure FTD Software contains an unchecked return value to NULL pointer dereference vulnerability that could allow an unauthenticated, remote attacker to cause the device to reload unexpectedly, r",
-   "impact_vi": "Đang bị khai thác thật",
-   "impact_en": "Actively exploited",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-76418",
-   "epss": 0.0898,
-   "epss_pct": 95.5
-  },
-  {
-   "cve": "CVE-2026-46300",
-   "vendor": "Linux",
-   "product": "Kernel",
-   "name": "Linux Kernel Missing Initialization of a Variable Vulnerability",
-   "added": "2026-10-28",
-   "due": "2026-10-31",
-   "due_in_days": -52,
-   "ransomware": "Unknown",
-   "desc": "Linux Kernel contains a missing initialization of a variable vulnerability that could allow for unintended modification of page-cache-backed data via failure to preserve the shared-fragment marker during socket buffer coalescing, causing ES",
-   "impact_vi": "Đang bị khai thác thật",
-   "impact_en": "Actively exploited",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-46300",
-   "epss": 0.2394,
-   "epss_pct": 97.9
   }
  ],
  "incidents": [
   {
-   "date": "2026-12-20",
-   "source_name": "SecurityAffairs",
-   "source_url": "https://securityaffairs.com/206032/malware/security-affairs-malware-newsletter-round-127.html",
-   "also_sources": [],
-   "cve": "CVE-2026-140097",
+   "date": "2026-12-22",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "also_sources": [
+    "SecurityAffairs",
+    "SecurityWeek"
+   ],
+   "cve": "CVE-2026-145459",
    "auto": true,
-   "tag_en": "Exploitation reported",
-   "tag_vi": "Có báo cáo khai thác",
-   "title_en": "Vite Vite (CVE-2026-140097): exploitation in the wild reported",
-   "title_vi": "Vite Vite (CVE-2026-140097): có báo cáo đang bị khai thác ngoài thực tế",
-   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-140097 (Vite Improper Encoding or Escaping of Output Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
-   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-140097 (Vite Improper Encoding or Escaping of Output Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+   "tag_en": "Active exploitation",
+   "tag_vi": "Đang bị khai thác",
+   "title_en": "Apple iOS and iPadOS (CVE-2026-145459): exploitation in the wild reported",
+   "title_vi": "Apple iOS and iPadOS (CVE-2026-145459): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "3 report(s) from 3 security outlet(s) in the last 14 days link CVE-2026-145459 (Apple iOS and iPadOS SQL Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "3 tin từ 3 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-145459 (Apple iOS and iPadOS SQL Injection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
   },
   {
    "date": "2026-12-18",
@@ -1911,6 +1914,20 @@
    "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-133146 (Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
   },
   {
+   "date": "2026-12-18",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "also_sources": [],
+   "cve": "CVE-2026-138442",
+   "auto": true,
+   "tag_en": "Exploitation reported",
+   "tag_vi": "Có báo cáo khai thác",
+   "title_en": "ServiceNow ServiceNow AI Platform (CVE-2026-138442): exploitation in the wild reported",
+   "title_vi": "ServiceNow ServiceNow AI Platform (CVE-2026-138442): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-138442 (ServiceNow AI Platform Unsafe Reflection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-138442 (ServiceNow AI Platform Unsafe Reflection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
+  {
    "date": "2026-12-17",
    "source_name": "The Hacker News",
    "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
@@ -1923,20 +1940,6 @@
    "title_vi": "Fortinet FortiWeb (CVE-2026-142383): có báo cáo đang bị khai thác ngoài thực tế",
    "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-142383 (Fortinet FortiWeb Path Traversal Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
    "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-142383 (Fortinet FortiWeb Path Traversal Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
-  },
-  {
-   "date": "2026-12-17",
-   "source_name": "The Hacker News",
-   "source_url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "also_sources": [],
-   "cve": "CVE-2026-131524",
-   "auto": true,
-   "tag_en": "Active exploitation",
-   "tag_vi": "Đang bị khai thác",
-   "title_en": "Cisco Secure Firewall Adaptive Security Appliance (ASA)... (CVE-2026-131524): exploitation in the wild reported",
-   "title_vi": "Cisco Secure Firewall Adaptive Security Appliance (ASA)... (CVE-2026-131524): có báo cáo đang bị khai thác ngoài thực tế",
-   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-131524 (Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
-   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-131524 (Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
   },
   {
    "date": "2026-12-04",

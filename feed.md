@@ -1,7 +1,7 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-22T16:58:43Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
-Websites tracked in Vietnam: 61169. KEV catalog total: 1861. New KEV this week: 37. Warnings sent: 808.
+Updated: 2026-12-22T22:11:18Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Websites tracked in Vietnam: 61169. KEV catalog total: 1863. New KEV this week: 39. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
 
@@ -17,10 +17,12 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1861. New KEV this week: 
 - Recorded in the 23 Nov 2026 morning scan. Exploitation conditions are narrow (only specific React Server Components data patterns) - each site needs individual checking.
 - Fix: Upgrade the react-server-dom-* packages to the fixed release for your React branch.
 
-## Newest 100 in CISA KEV (added 2026-10-28 to 2026-12-18)
+## Newest 100 in CISA KEV (added 2026-10-29 to 2026-12-22)
 
 | CVE | Flaw | Impact | CISA due | EPSS |
 |---|---|---|---|---|
+| [CVE-2026-145459](https://www.cve.org/CVERecord?id=CVE-2026-145459) | Apple iOS and iPadOS - Apple iOS and iPadOS SQL Injection Vulnerability | Remote code execution | 2026-12-25 | 0% |
+| [CVE-2026-138442](https://www.cve.org/CVERecord?id=CVE-2026-138442) | ServiceNow ServiceNow AI Platform - ServiceNow AI Platform Unsafe Reflection Vulnerability | Remote code execution | 2026-12-25 | 2% |
 | [CVE-2026-155117](https://www.cve.org/CVERecord?id=CVE-2026-155117) | Mitel MiCollab - Mitel MiCollab Untrusted Search Path Vulnerability | Actively exploited | 2026-12-21 | 1% |
 | [CVE-2026-155112](https://www.cve.org/CVERecord?id=CVE-2026-155112) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-12-21 | 3% |
 | [CVE-2026-155111](https://www.cve.org/CVERecord?id=CVE-2026-155111) | Mitel MiCollab - Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability | Remote code execution | 2026-12-21 | 2% |
@@ -119,8 +121,6 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1861. New KEV this week: 
 | [CVE-2026-118527](https://www.cve.org/CVERecord?id=CVE-2026-118527) | Ivanti Connect Secure - Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability | Actively exploited | 2026-11-13 | 8% |
 | [CVE-2026-111357](https://www.cve.org/CVERecord?id=CVE-2026-111357) | Ivanti Connect Secure - Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability | Authentication bypass | 2026-11-02 | 1% |
 | [CVE-2026-97229](https://www.cve.org/CVERecord?id=CVE-2026-97229) | GitLab Community Edition and Enterprise Edition - GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability | Remote code execution | 2026-11-01 | 76% |
-| [CVE-2026-76418](https://www.cve.org/CVERecord?id=CVE-2026-76418) | Cisco Secure Firewall ASA Software and Cisco Secure FTD Software - Cisco Secure Firewall ASA Software and Cisco Secure FTD Software Unchecked Return Value to NULL Pointer Dereference Vulnerability | Actively exploited | 2026-11-01 | 9% |
-| [CVE-2026-46300](https://www.cve.org/CVERecord?id=CVE-2026-46300) | Linux Kernel - Linux Kernel Missing Initialization of a Variable Vulnerability | Actively exploited | 2026-10-31 | 24% |
 
 ## Auto-derived match rules (from NVD data)
 
@@ -160,9 +160,9 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1861. New KEV this week: 
 
 Major public security incidents - breaches, supply-chain compromises and platform incidents. These are not CVEs and carry no Vietnam affected count.
 
-### 2026-12-20 - Vite Vite (CVE-2026-140097): exploitation in the wild reported
-- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-140097 (Vite Improper Encoding or Escaping of Output Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
-- Source: [SecurityAffairs](https://securityaffairs.com/206032/malware/security-affairs-malware-newsletter-round-127.html)
+### 2026-12-22 - Apple iOS and iPadOS (CVE-2026-145459): exploitation in the wild reported
+- 3 report(s) from 3 security outlet(s) in the last 14 days link CVE-2026-145459 (Apple iOS and iPadOS SQL Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
+- Source: [The Hacker News](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html)
 
 ### 2026-12-18 - Mitel MiCollab (CVE-2026-146888): exploitation in the wild reported
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-146888 (Mitel MiCollab OS Command Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
@@ -172,13 +172,13 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-133146 (Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html)
 
+### 2026-12-18 - ServiceNow ServiceNow AI Platform (CVE-2026-138442): exploitation in the wild reported
+- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-138442 (ServiceNow AI Platform Unsafe Reflection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
+- Source: [The Hacker News](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html)
+
 ### 2026-12-17 - Fortinet FortiWeb (CVE-2026-142383): exploitation in the wild reported
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-142383 (Fortinet FortiWeb Path Traversal Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html)
-
-### 2026-12-17 - Cisco Secure Firewall Adaptive Security Appliance (ASA)... (CVE-2026-131524): exploitation in the wild reported
-- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-131524 (Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
-- Source: [The Hacker News](https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html)
 
 ### 2026-12-04 - Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems
 - Per the New York Times citing US officials, China-linked hackers used Artex - an open-source AI framework built for defence - to automate intrusions into CIA, FBI and US Department of Agriculture systems. The FBI warned about Artex on Nov 13; the extent of the breaches is still unclear.
