@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Mon, 21 Dec 2026 19:13:50 +0000</lastBuildDate>
+ <lastBuildDate>Tue, 22 Dec 2026 09:11:44 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -734,13 +734,6 @@
    <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-140097 (Vite Improper Encoding or Escaping of Output Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
-   <title>[Incident] Mitel MiCollab (CVE-2026-146857): exploitation in the wild reported</title>
-   <link>https://securityaffairs.com/205952/security/u-s-cisa-adds-acronis-and-mitel-flaws-to-its-known-exploited-vulnerabilities-catalog.html</link>
-   <guid>https://securityaffairs.com/205952/security/u-s-cisa-adds-acronis-and-mitel-flaws-to-its-known-exploited-vulnerabilities-catalog.html</guid>
-   <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-146857 (Mitel MiCollab SQL Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
-  </item>
-  <item>
    <title>[Incident] Mitel MiCollab (CVE-2026-146888): exploitation in the wild reported</title>
    <link>https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html</link>
    <guid>https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html</guid>
@@ -767,13 +760,6 @@
    <guid>https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html</guid>
    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
    <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-131524 (Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
-  </item>
-  <item>
-   <title>[Incident] SAP NetWeaver AS ABAP and ABAP Platform (CVE-2026-120017): exploitation in the wild reported</title>
-   <link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html</link>
-   <guid>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html</guid>
-   <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-120017 (SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems</title>
