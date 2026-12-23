@@ -1,19 +1,19 @@
 {
  "schema": "zeront-feed/2",
- "generated_at": "2026-12-23T10:28:57Z",
+ "generated_at": "2026-12-23T23:16:07Z",
  "generator": "zeront (by SecuScan)",
  "kev_source": "live",
- "kev_catalog_released": "2026-12-22T17:44:22.387Z",
+ "kev_catalog_released": "2026-12-23T17:48:01.4745Z",
  "data_policy": "Aggregates only. Individual websites are never named or scored in public data.",
  "stats": {
   "sites_tracked_vn": 61169,
   "warnings_sent": 808,
   "replies_received": 76,
-  "kev_total": 1863,
-  "kev_new_this_week": 37,
+  "kev_total": 1867,
+  "kev_new_this_week": 41,
   "kev_recent_count": 100,
-  "kev_recent_newest_added": "2026-12-22",
-  "kev_recent_oldest_added": "2026-10-29",
+  "kev_recent_newest_added": "2026-12-23",
+  "kev_recent_oldest_added": "2026-11-04",
   "aggregates_updated": "2026-11-23"
  },
  "featured": [
@@ -85,6 +85,74 @@
  ],
  "kev_recent": [
   {
+   "cve": "CVE-2026-156442",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+   "impact_vi": "Đang bị khai thác thật",
+   "impact_en": "Actively exploited",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-156442",
+   "epss": 0.0046,
+   "epss_pct": 41.3
+  },
+  {
+   "cve": "CVE-2026-156441",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticat",
+   "impact_vi": "Vượt qua đăng nhập",
+   "impact_en": "Authentication bypass",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-156441",
+   "epss": 0.0082,
+   "epss_pct": 59.1
+  },
+  {
+   "cve": "CVE-2026-144980",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+   "impact_vi": "Lộ thông tin nhạy cảm",
+   "impact_en": "Information disclosure",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-144980",
+   "epss": 0.0076,
+   "epss_pct": 57.2
+  },
+  {
+   "cve": "CVE-2026-125615",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+   "impact_vi": "Chiếm quyền chạy mã từ xa",
+   "impact_en": "Remote code execution",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-125615",
+   "epss": 0.2641,
+   "epss_pct": 98.1
+  },
+  {
    "cve": "CVE-2026-145459",
    "vendor": "Apple",
    "product": "iOS and iPadOS",
@@ -98,8 +166,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-145459",
-   "epss": 0.0036,
-   "epss_pct": 30.9
+   "epss": 0.0057,
+   "epss_pct": 49.0
   },
   {
    "cve": "CVE-2026-138442",
@@ -115,8 +183,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-138442",
-   "epss": 0.0158,
-   "epss_pct": 76.9
+   "epss": 0.0284,
+   "epss_pct": 87.4
   },
   {
    "cve": "CVE-2026-155117",
@@ -133,7 +201,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-155117",
    "epss": 0.0057,
-   "epss_pct": 48.6
+   "epss_pct": 48.7
   },
   {
    "cve": "CVE-2026-155112",
@@ -167,7 +235,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-155111",
    "epss": 0.0174,
-   "epss_pct": 79.0
+   "epss_pct": 79.1
   },
   {
    "cve": "CVE-2026-152079",
@@ -201,7 +269,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-152070",
    "epss": 0.01,
-   "epss_pct": 64.6
+   "epss_pct": 64.7
   },
   {
    "cve": "CVE-2026-146888",
@@ -235,7 +303,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-146879",
    "epss": 0.0138,
-   "epss_pct": 73.6
+   "epss_pct": 73.7
   },
   {
    "cve": "CVE-2026-146868",
@@ -286,7 +354,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-146857",
    "epss": 0.0149,
-   "epss_pct": 75.5
+   "epss_pct": 75.6
   },
   {
    "cve": "CVE-2026-154269",
@@ -303,7 +371,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-154269",
    "epss": 0.0169,
-   "epss_pct": 78.3
+   "epss_pct": 78.4
   },
   {
    "cve": "CVE-2026-151754",
@@ -388,7 +456,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-58072",
    "epss": 0.0144,
-   "epss_pct": 74.7
+   "epss_pct": 74.8
   },
   {
    "cve": "CVE-2026-41225",
@@ -405,7 +473,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-41225",
    "epss": 0.0086,
-   "epss_pct": 60.3
+   "epss_pct": 60.4
   },
   {
    "cve": "CVE-2026-145705",
@@ -473,7 +541,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-120017",
    "epss": 0.013,
-   "epss_pct": 72.1
+   "epss_pct": 72.2
   },
   {
    "cve": "CVE-2025-54249",
@@ -507,7 +575,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2025-46337",
    "epss": 0.016,
-   "epss_pct": 77.2
+   "epss_pct": 77.3
   },
   {
    "cve": "CVE-2025-4576",
@@ -541,7 +609,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2025-4388",
    "epss": 0.1714,
-   "epss_pct": 97.2
+   "epss_pct": 97.3
   },
   {
    "cve": "CVE-2025-4123",
@@ -703,7 +771,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2022-26771",
    "epss": 0.028,
-   "epss_pct": 87.2
+   "epss_pct": 87.3
   },
   {
    "cve": "CVE-2022-0342",
@@ -856,7 +924,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-52910",
    "epss": 0.0067,
-   "epss_pct": 53.6
+   "epss_pct": 53.7
   },
   {
    "cve": "CVE-2026-23871",
@@ -873,7 +941,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-23871",
    "epss": 0.0266,
-   "epss_pct": 86.5
+   "epss_pct": 86.6
   },
   {
    "cve": "CVE-2026-145717",
@@ -1026,7 +1094,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-125160",
    "epss": 0.0092,
-   "epss_pct": 62.1
+   "epss_pct": 62.2
   },
   {
    "cve": "CVE-2026-136716",
@@ -1125,7 +1193,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-133324",
    "epss": 0.0097,
-   "epss_pct": 63.9
+   "epss_pct": 64.0
   },
   {
    "cve": "CVE-2026-133323",
@@ -1159,7 +1227,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-133311",
    "epss": 0.0113,
-   "epss_pct": 68.1
+   "epss_pct": 68.2
   },
   {
    "cve": "CVE-2026-133303",
@@ -1176,7 +1244,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-133303",
    "epss": 0.0155,
-   "epss_pct": 76.5
+   "epss_pct": 76.6
   },
   {
    "cve": "CVE-2026-133275",
@@ -1193,7 +1261,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-133275",
    "epss": 0.009,
-   "epss_pct": 61.6
+   "epss_pct": 61.7
   },
   {
    "cve": "CVE-2026-103406",
@@ -1278,7 +1346,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-132224",
    "epss": 0.0112,
-   "epss_pct": 67.9
+   "epss_pct": 68.0
   },
   {
    "cve": "CVE-2026-132165",
@@ -1326,7 +1394,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-131914",
    "epss": 0.0424,
-   "epss_pct": 91.5
+   "epss_pct": 91.6
   },
   {
    "cve": "CVE-2026-134624",
@@ -1343,7 +1411,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-134624",
    "epss": 0.0186,
-   "epss_pct": 80.4
+   "epss_pct": 80.5
   },
   {
    "cve": "CVE-2026-133968",
@@ -1377,7 +1445,7 @@
    "plain_vi": "Thiết bị Cisco Expressway (dùng cho họp và gọi video) bị cài sẵn một thông tin đăng nhập cố định không thay được. Kẻ xấu biết thông tin này và kết nối được vào mạng là chạy được lệnh với quyền cao nhất (root) trên thiết bị trong cụm.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-76466",
    "epss": 0.027,
-   "epss_pct": 86.7
+   "epss_pct": 86.8
   },
   {
    "cve": "CVE-2026-129448",
@@ -1462,7 +1530,7 @@
    "plain_vi": "Lỗ hổng nằm ở Apache Axis (thư viện dùng để các hệ thống trao đổi dữ liệu với nhau). Kẻ xấu không cần đăng nhập, gửi một tin nhắn lỗi giả mạo là bắt hệ thống nạp và chạy mã theo ý mình.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-90436",
    "epss": 0.7186,
-   "epss_pct": 99.4
+   "epss_pct": 99.5
   },
   {
    "cve": "CVE-2026-40217",
@@ -1496,7 +1564,7 @@
    "plain_vi": "Lỗ hổng nằm trong phần mềm quản lý ổ lưu trữ mạng Synology, ở một tiến trình chạy nền của hệ thống. Kẻ xấu từ xa gửi dữ liệu giả mạo là chạy được lệnh tùy ý trên thiết bị lưu trữ.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2024-10441",
    "epss": 0.0309,
-   "epss_pct": 88.4
+   "epss_pct": 88.5
   },
   {
    "cve": "CVE-2026-115731",
@@ -1564,7 +1632,7 @@
    "plain_vi": "Lỗ hổng nằm ở Cisco BroadWorks (hệ thống tổng đài điện thoại qua mạng), ở khâu đọc dữ liệu XML. Kẻ xấu không cần đăng nhập, gửi file XML giả mạo là đọc được thông tin cấu hình nhạy cảm của hệ thống.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-20320",
    "epss": 0.0268,
-   "epss_pct": 86.6
+   "epss_pct": 86.7
   },
   {
    "cve": "CVE-2026-125350",
@@ -1666,7 +1734,7 @@
    "plain_vi": "Lỗ hổng nằm ở IBM Aspera Faspex (phần mềm truyền file tốc độ cao), ở khâu phân quyền người dùng. Người dùng đã đăng nhập gửi một tin nhắn được chế sẵn là vượt qua được bước kiểm tra quyền, tự nâng quyền của mình lên cao hơn mức được phép.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-123218",
    "epss": 0.0101,
-   "epss_pct": 65.0
+   "epss_pct": 65.1
   },
   {
    "cve": "CVE-2026-123158",
@@ -1760,111 +1828,7 @@
    "plain_vi": "Lỗ hổng nằm ở cơ chế xác thực của các hệ điều hành Apple (iOS, macOS, Safari, tvOS, watchOS). Kẻ xấu đã đọc và ghi được dữ liệu trong máy có thể vượt qua một lớp khóa bảo vệ quan trọng của hệ thống (pointer authentication, cơ chế chống giả mạo địa chỉ trong bộ nhớ).",
    "link": "https://www.cve.org/CVERecord?id=CVE-2024-27834",
    "epss": 0.0103,
-   "epss_pct": 65.5
-  },
-  {
-   "cve": "CVE-2026-119977",
-   "vendor": "WordPress",
-   "product": "WordPress Core",
-   "name": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
-   "added": "2026-11-03",
-   "due": "2026-11-06",
-   "due_in_days": -47,
-   "ransomware": "Unknown",
-   "desc": "WordPress WordPress Core contains a time-of-check time-of-use (TOCTOU) race condition vulnerability that could allow unauthenticated attackers to execute code on the server during the upgrade window. This is due to predictable, web-accessib",
-   "impact_vi": "Chạy mã trên máy chủ web",
-   "impact_en": "Actively exploited",
-   "plain_vi": "Lỗ hổng nằm ở nhân WordPress (phần mềm làm website rất phổ biến), xuất hiện trong lúc trang web đang tự nâng cấp. Kẻ xấu không cần đăng nhập, tranh thủ đúng khoảng thời gian ngắn lúc nâng cấp và đoán trước được vị trí file tạm là chạy được mã trên máy chủ.",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-119977",
-   "epss": 0.5707,
-   "epss_pct": 99.1,
-   "match": {
-    "type": "server-version",
-    "product": "WordPress",
-    "banner": "generator",
-    "affected_range": [
-     ">=4.7 <4.7.39",
-     ">=4.8 <4.8.34",
-     ">=4.9 <4.9.35",
-     ">=5.0 <5.0.31",
-     ">=5.1 <5.1.28",
-     ">=5.2 <5.2.30",
-     ">=5.3 <5.3.27",
-     ">=5.4 <5.4.25",
-     ">=5.5 <5.5.24",
-     ">=5.6 <5.6.23",
-     ">=5.7 <5.7.21",
-     ">=5.8 <5.8.19",
-     ">=5.9 <5.9.20",
-     ">=6.0 <6.0.18",
-     ">=6.1 <6.1.16",
-     ">=6.2 <6.2.15",
-     ">=6.3 <6.3.14",
-     ">=6.4 <6.4.14",
-     ">=6.5 <6.5.14",
-     ">=6.6 <6.6.11",
-     ">=6.7 <6.7.11",
-     ">=6.8 <6.8.12",
-     ">=6.9 <6.9.11",
-     ">=7.0 <7.0.8",
-     ">=7.1 <7.1.4"
-    ],
-    "certainty": "version-match",
-    "note_vi": "Tự suy ra từ dữ liệu CPE của NVD. Phiên bản đọc từ thẻ generator của trang; nằm trong dải này chỉ có nghĩa là khớp dải bị ảnh hưởng - chưa đủ kết luận lỗi khai thác được tại trang này; cần đối chiếu thông báo của hãng.",
-    "note_en": "Auto-derived from NVD CPE data. Version read from the page generator tag; a version inside this range fits the affected range - it does not by itself prove the flaw is exploitable on this site; check the vendor advisory.",
-    "source_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-119977"
-   }
-  },
-  {
-   "cve": "CVE-2026-118527",
-   "vendor": "Ivanti",
-   "product": "Connect Secure",
-   "name": "Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
-   "added": "2026-10-30",
-   "due": "2026-11-13",
-   "due_in_days": -40,
-   "ransomware": "Unknown",
-   "desc": "Ivanti Connect Secure contains a generation of predictable numbers or identifiers vulnerability that allows a remote authenticated attacker to upload files with attacker-controlled content to a known location on disk. This vulnerability can",
-   "impact_vi": "Đang bị khai thác thật",
-   "impact_en": "Actively exploited",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-118527",
-   "epss": 0.0777,
-   "epss_pct": 94.9
-  },
-  {
-   "cve": "CVE-2026-111357",
-   "vendor": "Ivanti",
-   "product": "Connect Secure",
-   "name": "Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
-   "added": "2026-10-30",
-   "due": "2026-11-02",
-   "due_in_days": -51,
-   "ransomware": "Unknown",
-   "desc": "Ivanti Connect Secure contains a missing authentication for critical function vulnerability that could allow a local authenticated attacker to escalate their privileges. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-11",
-   "impact_vi": "Vượt qua đăng nhập",
-   "impact_en": "Authentication bypass",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-111357",
-   "epss": 0.01,
-   "epss_pct": 64.5
-  },
-  {
-   "cve": "CVE-2026-97229",
-   "vendor": "GitLab",
-   "product": "Community Edition and Enterprise Edition",
-   "name": "GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
-   "added": "2026-10-29",
-   "due": "2026-11-01",
-   "due_in_days": -52,
-   "ransomware": "Unknown",
-   "desc": "GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability that could allow an unauthenticated user to execute arbitrary code on the GitLab server via a specially crafted regular expression in a C",
-   "impact_vi": "Chiếm quyền chạy mã từ xa",
-   "impact_en": "Remote code execution",
-   "plain_vi": null,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-97229",
-   "epss": 0.7645,
-   "epss_pct": 99.6
+   "epss_pct": 65.6
   }
  ],
  "incidents": [
@@ -2181,6 +2145,45 @@
     "note_vi": "Tự suy ra từ dữ liệu CPE của NVD. Phiên bản trên banner nằm trong dải này chỉ có nghĩa là khớp dải bị ảnh hưởng - chưa đủ kết luận lỗi khai thác được tại trang này; cần đối chiếu thông báo của hãng về điều kiện kèm theo và bản vá.",
     "note_en": "Auto-derived from NVD CPE data. A banner version inside this range fits the affected range - it does not by itself prove the flaw is exploitable on this site; check the vendor advisory for preconditions and the fixed release.",
     "source_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2024-38475"
+   }
+  },
+  {
+   "cve": "CVE-2026-119977",
+   "match": {
+    "type": "server-version",
+    "product": "WordPress",
+    "banner": "generator",
+    "affected_range": [
+     ">=4.7 <4.7.39",
+     ">=4.8 <4.8.34",
+     ">=4.9 <4.9.35",
+     ">=5.0 <5.0.31",
+     ">=5.1 <5.1.28",
+     ">=5.2 <5.2.30",
+     ">=5.3 <5.3.27",
+     ">=5.4 <5.4.25",
+     ">=5.5 <5.5.24",
+     ">=5.6 <5.6.23",
+     ">=5.7 <5.7.21",
+     ">=5.8 <5.8.19",
+     ">=5.9 <5.9.20",
+     ">=6.0 <6.0.18",
+     ">=6.1 <6.1.16",
+     ">=6.2 <6.2.15",
+     ">=6.3 <6.3.14",
+     ">=6.4 <6.4.14",
+     ">=6.5 <6.5.14",
+     ">=6.6 <6.6.11",
+     ">=6.7 <6.7.11",
+     ">=6.8 <6.8.12",
+     ">=6.9 <6.9.11",
+     ">=7.0 <7.0.8",
+     ">=7.1 <7.1.4"
+    ],
+    "certainty": "version-match",
+    "note_vi": "Tự suy ra từ dữ liệu CPE của NVD. Phiên bản đọc từ thẻ generator của trang; nằm trong dải này chỉ có nghĩa là khớp dải bị ảnh hưởng - chưa đủ kết luận lỗi khai thác được tại trang này; cần đối chiếu thông báo của hãng.",
+    "note_en": "Auto-derived from NVD CPE data. Version read from the page generator tag; a version inside this range fits the affected range - it does not by itself prove the flaw is exploitable on this site; check the vendor advisory.",
+    "source_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-119977"
    }
   },
   {

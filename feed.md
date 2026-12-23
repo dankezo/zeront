@@ -1,7 +1,7 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-23T10:28:57Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
-Websites tracked in Vietnam: 61169. KEV catalog total: 1863. New KEV this week: 37. Warnings sent: 808.
+Updated: 2026-12-23T23:16:07Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Websites tracked in Vietnam: 61169. KEV catalog total: 1867. New KEV this week: 41. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
 
@@ -17,12 +17,16 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1863. New KEV this week: 
 - Recorded in the 23 Nov 2026 morning scan. Exploitation conditions are narrow (only specific React Server Components data patterns) - each site needs individual checking.
 - Fix: Upgrade the react-server-dom-* packages to the fixed release for your React branch.
 
-## Newest 100 in CISA KEV (added 2026-10-29 to 2026-12-22)
+## Newest 100 in CISA KEV (added 2026-11-04 to 2026-12-23)
 
 | CVE | Flaw | Impact | CISA due | EPSS |
 |---|---|---|---|---|
-| [CVE-2026-145459](https://www.cve.org/CVERecord?id=CVE-2026-145459) | Apple iOS and iPadOS - Apple iOS and iPadOS SQL Injection Vulnerability | Remote code execution | 2026-12-25 | 0% |
-| [CVE-2026-138442](https://www.cve.org/CVERecord?id=CVE-2026-138442) | ServiceNow ServiceNow AI Platform - ServiceNow AI Platform Unsafe Reflection Vulnerability | Remote code execution | 2026-12-25 | 2% |
+| [CVE-2026-156442](https://www.cve.org/CVERecord?id=CVE-2026-156442) | Quantum CatDV - Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability | Actively exploited | 2026-12-26 | 0% |
+| [CVE-2026-156441](https://www.cve.org/CVERecord?id=CVE-2026-156441) | Quantum CatDV - Quantum CatDV Server Missing Authentication for Critical Function Vulnerability | Authentication bypass | 2026-12-26 | 1% |
+| [CVE-2026-144980](https://www.cve.org/CVERecord?id=CVE-2026-144980) | Six Apart Movable Type - Six Apart Movable Type Observable Discrepancy Vulnerability | Information disclosure | 2026-12-26 | 1% |
+| [CVE-2026-125615](https://www.cve.org/CVERecord?id=CVE-2026-125615) | Six Apart Movable Type - Six Apart Movable Type OS Command Injection Vulnerability | Remote code execution | 2026-12-26 | 26% |
+| [CVE-2026-145459](https://www.cve.org/CVERecord?id=CVE-2026-145459) | Apple iOS and iPadOS - Apple iOS and iPadOS SQL Injection Vulnerability | Remote code execution | 2026-12-25 | 1% |
+| [CVE-2026-138442](https://www.cve.org/CVERecord?id=CVE-2026-138442) | ServiceNow ServiceNow AI Platform - ServiceNow AI Platform Unsafe Reflection Vulnerability | Remote code execution | 2026-12-25 | 3% |
 | [CVE-2026-155117](https://www.cve.org/CVERecord?id=CVE-2026-155117) | Mitel MiCollab - Mitel MiCollab Untrusted Search Path Vulnerability | Actively exploited | 2026-12-21 | 1% |
 | [CVE-2026-155112](https://www.cve.org/CVERecord?id=CVE-2026-155112) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-12-21 | 3% |
 | [CVE-2026-155111](https://www.cve.org/CVERecord?id=CVE-2026-155111) | Mitel MiCollab - Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability | Remote code execution | 2026-12-21 | 2% |
@@ -117,14 +121,10 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1863. New KEV this week: 
 | [CVE-2026-102895](https://www.cve.org/CVERecord?id=CVE-2026-102895) | GPUStack GPUStack - GPUStack Improper Authentication Vulnerability | Remote code execution | 2026-11-12 | 20% |
 | [CVE-2026-19868](https://www.cve.org/CVERecord?id=CVE-2026-19868) | SonicWall SonicOS SSLVPN - SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability | Actively exploited | 2026-11-20 | 8% |
 | [CVE-2024-27834](https://www.cve.org/CVERecord?id=CVE-2024-27834) | Apple Multiple Products - Apple Multiple Products Improper Authentication Vulnerability | Authentication bypass | 2026-11-18 | 1% |
-| [CVE-2026-119977](https://www.cve.org/CVERecord?id=CVE-2026-119977) | WordPress WordPress Core - WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability | Actively exploited | 2026-11-06 | 57% |
-| [CVE-2026-118527](https://www.cve.org/CVERecord?id=CVE-2026-118527) | Ivanti Connect Secure - Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability | Actively exploited | 2026-11-13 | 8% |
-| [CVE-2026-111357](https://www.cve.org/CVERecord?id=CVE-2026-111357) | Ivanti Connect Secure - Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability | Authentication bypass | 2026-11-02 | 1% |
-| [CVE-2026-97229](https://www.cve.org/CVERecord?id=CVE-2026-97229) | GitLab Community Edition and Enterprise Edition - GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability | Remote code execution | 2026-11-01 | 76% |
 
 ## Auto-derived match rules (from NVD data)
 
-18 more KEV flaws carry machine match rules derived from NVD CPE data; rules for CVEs inside the recent window above are attached inline to those kev_recent entries instead. A version inside a rule's range fits the affected range - it is not by itself proof the flaw is exploitable. These rules carry no Vietnam affected count.
+19 more KEV flaws carry machine match rules derived from NVD CPE data; rules for CVEs inside the recent window above are attached inline to those kev_recent entries instead. A version inside a rule's range fits the affected range - it is not by itself proof the flaw is exploitable. These rules carry no Vietnam affected count.
 
 | CVE | Product | Affected range |
 |---|---|---|
@@ -142,6 +142,7 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1863. New KEV this week: 
 | CVE-2021-41773 | Apache | =2.4.49 |
 | CVE-2021-42013 | Apache | =2.4.49; =2.4.50 |
 | CVE-2024-38475 | Apache | >=2.4.0 <2.4.60 |
+| CVE-2026-119977 | WordPress | >=4.7 <4.7.39; >=4.8 <4.8.34; >=4.9 <4.9.35; >=5.0 <5.0.31; >=5.1 <5.1.28; >=5.2 <5.2.30; >=5.3 <5.3.27; >=5.4 <5.4.25; >=5.5 <5.5.24; >=5.6 <5.6.23; >=5.7 <5.7.21; >=5.8 <5.8.19; >=5.9 <5.9.20; >=6.0 <6.0.18; >=6.1 <6.1.16; >=6.2 <6.2.15; >=6.3 <6.3.14; >=6.4 <6.4.14; >=6.5 <6.5.14; >=6.6 <6.6.11; >=6.7 <6.7.11; >=6.8 <6.8.12; >=6.9 <6.9.11; >=7.0 <7.0.8; >=7.1 <7.1.4 |
 | CVE-2026-60137 | WordPress | >=6.8 <6.8.6; >=6.9 <6.9.5; >=7.0 <7.0.2 |
 | CVE-2026-63030 | WordPress | >=6.9 <6.9.5; >=7.0 <7.0.2 |
 | CVE-2026-87902 | WordPress | <4.7.37; >=4.8 <4.8.32; >=4.9 <4.9.33; >=5.0 <5.0.29; >=5.1 <5.1.26; >=5.2 <5.2.28; >=5.3 <5.3.25; >=5.4 <5.4.23; >=5.5 <5.5.22; >=5.6 <5.6.21; >=5.7 <5.7.19; >=5.8 <5.8.17; >=5.9 <5.9.18; >=6.0 <6.0.16; >=6.1 <6.1.14; >=6.2 <6.2.13; >=6.3 <6.3.12; >=6.4 <6.4.12; >=6.5 <6.5.12; >=6.6 <6.6.9; >=6.7 <6.7.9; >=6.8 <6.8.10; >=6.9 <6.9.9; >=7.0 <7.0.6; >=7.1 <7.1.2 |

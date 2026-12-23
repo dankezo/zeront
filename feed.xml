@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Wed, 23 Dec 2026 10:28:57 +0000</lastBuildDate>
+ <lastBuildDate>Wed, 23 Dec 2026 23:16:07 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -25,6 +25,34 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-126187</guid>
    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
    <description>react-server-dom-webpack / parcel / turbopack on React 19.0.0 before fixes 19.0.9, 19.1.10, 19.2.9, 19.3.1 Fix: Upgrade the react-server-dom-* packages to the fixed release for your React branch. Confirmed affected sites in Vietnam (aggregate): 10.</description>
+  </item>
+  <item>
+   <title>CVE-2026-156442 - Quantum CatDV: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-156442</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-156442</guid>
+   <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.</description>
+  </item>
+  <item>
+   <title>CVE-2026-156441 - Quantum CatDV: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-156441</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-156441</guid>
+   <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticat</description>
+  </item>
+  <item>
+   <title>CVE-2026-144980 - Six Apart Movable Type: Six Apart Movable Type Observable Discrepancy Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-144980</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-144980</guid>
+   <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.</description>
+  </item>
+  <item>
+   <title>CVE-2026-125615 - Six Apart Movable Type: Six Apart Movable Type OS Command Injection Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-125615</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-125615</guid>
+   <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.</description>
   </item>
   <item>
    <title>CVE-2026-145459 - Apple iOS and iPadOS: Apple iOS and iPadOS SQL Injection Vulnerability</title>
@@ -697,34 +725,6 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2024-27834</guid>
    <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
    <description>Lỗ hổng nằm ở cơ chế xác thực của các hệ điều hành Apple (iOS, macOS, Safari, tvOS, watchOS). Kẻ xấu đã đọc và ghi được dữ liệu trong máy có thể vượt qua một lớp khóa bảo vệ quan trọng của hệ thống (pointer authentication, cơ chế chống giả mạo địa chỉ trong bộ nhớ). Apple iOS, iPadOS, macOS, Safari, tvOS and watchOS 10.5 contain an improper authentication vulnerability which could allow an attacker with arbitrary read and write capability to bypass pointer authentication.</description>
-  </item>
-  <item>
-   <title>CVE-2026-119977 - WordPress WordPress Core: WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-119977</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-119977</guid>
-   <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Lỗ hổng nằm ở nhân WordPress (phần mềm làm website rất phổ biến), xuất hiện trong lúc trang web đang tự nâng cấp. Kẻ xấu không cần đăng nhập, tranh thủ đúng khoảng thời gian ngắn lúc nâng cấp và đoán trước được vị trí file tạm là chạy được mã trên máy chủ. WordPress WordPress Core contains a time-of-check time-of-use (TOCTOU) race condition vulnerability that could allow unauthenticated attackers to execute code on the server during the upgrade window. This is due to predictable, web-accessib</description>
-  </item>
-  <item>
-   <title>CVE-2026-118527 - Ivanti Connect Secure: Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-118527</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-118527</guid>
-   <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-   <description>Ivanti Connect Secure contains a generation of predictable numbers or identifiers vulnerability that allows a remote authenticated attacker to upload files with attacker-controlled content to a known location on disk. This vulnerability can</description>
-  </item>
-  <item>
-   <title>CVE-2026-111357 - Ivanti Connect Secure: Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-111357</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-111357</guid>
-   <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-   <description>Ivanti Connect Secure contains a missing authentication for critical function vulnerability that could allow a local authenticated attacker to escalate their privileges. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-11</description>
-  </item>
-  <item>
-   <title>CVE-2026-97229 - GitLab Community Edition and Enterprise Edition: GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-97229</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-97229</guid>
-   <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-   <description>GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability that could allow an unauthenticated user to execute arbitrary code on the GitLab server via a specially crafted regular expression in a C</description>
   </item>
   <item>
    <title>[Incident] ServiceNow ServiceNow AI Platform (CVE-2026-138442): exploitation in the wild reported</title>

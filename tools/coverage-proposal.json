@@ -1,9 +1,9 @@
 {
  "schema": "zeront-coverage-proposal/1",
- "generated_at": "2026-12-23T17:58:22Z",
+ "generated_at": "2026-12-23T23:16:07Z",
  "generator": "tools/gen_coverage.py (NVD CPE -> feed match rules)",
  "scope": "all",
- "examined": 1868,
+ "examined": 1872,
  "rules_generated": 26,
  "rules": [
   {
@@ -44532,6 +44532,29 @@
    "reason_detail": "CPE products present but none are banner/generator visible: google:chrome"
   },
   {
+   "cve": "CVE-2026-125615",
+   "kev": {
+    "vendor": "Six Apart",
+    "product": "Movable Type",
+    "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+    "added": "2026-12-23"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "alfasado:powercms",
+     "sixapart:movable_type"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed.",
+    "cpe_products_seen_all_parts": [
+     "a:alfasado:powercms",
+     "a:sixapart:movable_type"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: alfasado:powercms, sixapart:movable_type"
+  },
+  {
    "cve": "CVE-2026-12569",
    "kev": {
     "vendor": "PTC",
@@ -45075,6 +45098,27 @@
    "reason_detail": "CPE products present but none are banner/generator visible: f5:ai_guardrails, f5:ai_red_team"
   },
   {
+   "cve": "CVE-2026-144980",
+   "kev": {
+    "vendor": "Six Apart",
+    "product": "Movable Type",
+    "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+    "added": "2026-12-23"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "sixapart:movable_type"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
+    "cpe_products_seen_all_parts": [
+     "a:sixapart:movable_type"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: sixapart:movable_type"
+  },
+  {
    "cve": "CVE-2026-145459",
    "kev": {
     "vendor": "Apple",
@@ -45435,6 +45479,48 @@
    },
    "reason": "no-configurations",
    "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
+  },
+  {
+   "cve": "CVE-2026-156441",
+   "kev": {
+    "vendor": "Quantum",
+    "product": "CatDV",
+    "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+    "added": "2026-12-23"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "quantum:catdv_server"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly na",
+    "cpe_products_seen_all_parts": [
+     "a:quantum:catdv_server"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: quantum:catdv_server"
+  },
+  {
+   "cve": "CVE-2026-156442",
+   "kev": {
+    "vendor": "Quantum",
+    "product": "CatDV",
+    "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+    "added": "2026-12-23"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "quantum:catdv_server"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
+    "cpe_products_seen_all_parts": [
+     "a:quantum:catdv_server"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: quantum:catdv_server"
   },
   {
    "cve": "CVE-2026-1603",
