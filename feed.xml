@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Wed, 23 Dec 2026 02:36:49 +0000</lastBuildDate>
+ <lastBuildDate>Wed, 23 Dec 2026 10:28:57 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -727,11 +727,18 @@
    <description>GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability that could allow an unauthenticated user to execute arbitrary code on the GitLab server via a specially crafted regular expression in a C</description>
   </item>
   <item>
+   <title>[Incident] ServiceNow ServiceNow AI Platform (CVE-2026-138442): exploitation in the wild reported</title>
+   <link>https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</link>
+   <guid>https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</guid>
+   <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+   <description>2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-138442 (ServiceNow AI Platform Unsafe Reflection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+  </item>
+  <item>
    <title>[Incident] Apple iOS and iPadOS (CVE-2026-145459): exploitation in the wild reported</title>
    <link>https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</link>
    <guid>https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</guid>
    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-   <description>3 report(s) from 3 security outlet(s) in the last 14 days link CVE-2026-145459 (Apple iOS and iPadOS SQL Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+   <description>2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-145459 (Apple iOS and iPadOS SQL Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] Mitel MiCollab (CVE-2026-146888): exploitation in the wild reported</title>
@@ -746,20 +753,6 @@
    <guid>https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html</guid>
    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
    <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-133146 (Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
-  </item>
-  <item>
-   <title>[Incident] ServiceNow ServiceNow AI Platform (CVE-2026-138442): exploitation in the wild reported</title>
-   <link>https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</link>
-   <guid>https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</guid>
-   <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-138442 (ServiceNow AI Platform Unsafe Reflection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
-  </item>
-  <item>
-   <title>[Incident] Fortinet FortiWeb (CVE-2026-142383): exploitation in the wild reported</title>
-   <link>https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html</link>
-   <guid>https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html</guid>
-   <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-142383 (Fortinet FortiWeb Path Traversal Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems</title>

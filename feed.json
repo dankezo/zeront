@@ -1,6 +1,6 @@
 {
  "schema": "zeront-feed/2",
- "generated_at": "2026-12-23T02:36:49Z",
+ "generated_at": "2026-12-23T10:28:57Z",
  "generator": "zeront (by SecuScan)",
  "kev_source": "live",
  "kev_catalog_released": "2026-12-22T17:44:22.387Z",
@@ -1869,12 +1869,27 @@
  ],
  "incidents": [
   {
+   "date": "2026-12-23",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "also_sources": [
+    "SecurityAffairs"
+   ],
+   "cve": "CVE-2026-138442",
+   "auto": true,
+   "tag_en": "Exploitation reported",
+   "tag_vi": "Có báo cáo khai thác",
+   "title_en": "ServiceNow ServiceNow AI Platform (CVE-2026-138442): exploitation in the wild reported",
+   "title_vi": "ServiceNow ServiceNow AI Platform (CVE-2026-138442): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-138442 (ServiceNow AI Platform Unsafe Reflection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "2 tin từ 2 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-138442 (ServiceNow AI Platform Unsafe Reflection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
+  {
    "date": "2026-12-22",
    "source_name": "The Hacker News",
    "source_url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
    "also_sources": [
-    "SecurityAffairs",
-    "SecurityWeek"
+    "SecurityAffairs"
    ],
    "cve": "CVE-2026-145459",
    "auto": true,
@@ -1882,8 +1897,8 @@
    "tag_vi": "Đang bị khai thác",
    "title_en": "Apple iOS and iPadOS (CVE-2026-145459): exploitation in the wild reported",
    "title_vi": "Apple iOS and iPadOS (CVE-2026-145459): có báo cáo đang bị khai thác ngoài thực tế",
-   "summary_en": "3 report(s) from 3 security outlet(s) in the last 14 days link CVE-2026-145459 (Apple iOS and iPadOS SQL Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
-   "summary_vi": "3 tin từ 3 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-145459 (Apple iOS and iPadOS SQL Injection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+   "summary_en": "2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-145459 (Apple iOS and iPadOS SQL Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "2 tin từ 2 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-145459 (Apple iOS and iPadOS SQL Injection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
   },
   {
    "date": "2026-12-18",
@@ -1912,34 +1927,6 @@
    "title_vi": "Ping Identity PingAM (CVE-2026-133146): có báo cáo đang bị khai thác ngoài thực tế",
    "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-133146 (Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
    "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-133146 (Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
-  },
-  {
-   "date": "2026-12-18",
-   "source_name": "The Hacker News",
-   "source_url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "also_sources": [],
-   "cve": "CVE-2026-138442",
-   "auto": true,
-   "tag_en": "Exploitation reported",
-   "tag_vi": "Có báo cáo khai thác",
-   "title_en": "ServiceNow ServiceNow AI Platform (CVE-2026-138442): exploitation in the wild reported",
-   "title_vi": "ServiceNow ServiceNow AI Platform (CVE-2026-138442): có báo cáo đang bị khai thác ngoài thực tế",
-   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-138442 (ServiceNow AI Platform Unsafe Reflection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
-   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-138442 (ServiceNow AI Platform Unsafe Reflection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
-  },
-  {
-   "date": "2026-12-17",
-   "source_name": "The Hacker News",
-   "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-   "also_sources": [],
-   "cve": "CVE-2026-142383",
-   "auto": true,
-   "tag_en": "Exploitation reported",
-   "tag_vi": "Có báo cáo khai thác",
-   "title_en": "Fortinet FortiWeb (CVE-2026-142383): exploitation in the wild reported",
-   "title_vi": "Fortinet FortiWeb (CVE-2026-142383): có báo cáo đang bị khai thác ngoài thực tế",
-   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-142383 (Fortinet FortiWeb Path Traversal Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
-   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-142383 (Fortinet FortiWeb Path Traversal Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
   },
   {
    "date": "2026-12-04",
