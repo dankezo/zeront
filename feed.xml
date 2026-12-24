@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Thu, 24 Dec 2026 03:29:09 +0000</lastBuildDate>
+ <lastBuildDate>Thu, 24 Dec 2026 11:43:09 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -725,6 +725,20 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2024-27834</guid>
    <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
    <description>Lỗ hổng nằm ở cơ chế xác thực của các hệ điều hành Apple (iOS, macOS, Safari, tvOS, watchOS). Kẻ xấu đã đọc và ghi được dữ liệu trong máy có thể vượt qua một lớp khóa bảo vệ quan trọng của hệ thống (pointer authentication, cơ chế chống giả mạo địa chỉ trong bộ nhớ). Apple iOS, iPadOS, macOS, Safari, tvOS and watchOS 10.5 contain an improper authentication vulnerability which could allow an attacker with arbitrary read and write capability to bypass pointer authentication.</description>
+  </item>
+  <item>
+   <title>[Incident] Quantum CatDV (CVE-2026-156441): exploitation in the wild reported</title>
+   <link>https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</link>
+   <guid>https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</guid>
+   <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-156441 (Quantum CatDV Server Missing Authentication for Critical Function Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+  </item>
+  <item>
+   <title>[Incident] Six Apart Movable Type (CVE-2026-125615): exploitation in the wild reported</title>
+   <link>https://securityaffairs.com/206312/security/u-s-cisa-adds-quantum-catdv-server-and-six-apart-movable-type-flaws-to-its-known-exploited-vulnerabilities-catalog.html</link>
+   <guid>https://securityaffairs.com/206312/security/u-s-cisa-adds-quantum-catdv-server-and-six-apart-movable-type-flaws-to-its-known-exploited-vulnerabilities-catalog.html</guid>
+   <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-125615 (Six Apart Movable Type OS Command Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] ServiceNow ServiceNow AI Platform (CVE-2026-138442): exploitation in the wild reported</title>

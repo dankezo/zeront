@@ -1,6 +1,6 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-24T03:29:09Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Updated: 2026-12-24T11:43:09Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
 Websites tracked in Vietnam: 61169. KEV catalog total: 1867. New KEV this week: 19. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
@@ -160,6 +160,14 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1867. New KEV this week: 
 ## Notable incidents & breaches (curated)
 
 Major public security incidents - breaches, supply-chain compromises and platform incidents. These are not CVEs and carry no Vietnam affected count.
+
+### 2026-12-24 - Quantum CatDV (CVE-2026-156441): exploitation in the wild reported
+- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-156441 (Quantum CatDV Server Missing Authentication for Critical Function Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
+- Source: [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
+
+### 2026-12-24 - Six Apart Movable Type (CVE-2026-125615): exploitation in the wild reported
+- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-125615 (Six Apart Movable Type OS Command Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
+- Source: [SecurityAffairs](https://securityaffairs.com/206312/security/u-s-cisa-adds-quantum-catdv-server-and-six-apart-movable-type-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
 
 ### 2026-12-23 - ServiceNow ServiceNow AI Platform (CVE-2026-138442): exploitation in the wild reported
 - 2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-138442 (ServiceNow AI Platform Unsafe Reflection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.

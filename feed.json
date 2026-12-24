@@ -1,6 +1,6 @@
 {
  "schema": "zeront-feed/2",
- "generated_at": "2026-12-24T03:29:09Z",
+ "generated_at": "2026-12-24T11:43:09Z",
  "generator": "zeront (by SecuScan)",
  "kev_source": "live",
  "kev_catalog_released": "2026-12-23T17:48:01.4745Z",
@@ -1832,6 +1832,34 @@
   }
  ],
  "incidents": [
+  {
+   "date": "2026-12-24",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "also_sources": [],
+   "cve": "CVE-2026-156441",
+   "auto": true,
+   "tag_en": "Exploitation reported",
+   "tag_vi": "Có báo cáo khai thác",
+   "title_en": "Quantum CatDV (CVE-2026-156441): exploitation in the wild reported",
+   "title_vi": "Quantum CatDV (CVE-2026-156441): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-156441 (Quantum CatDV Server Missing Authentication for Critical Function Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-156441 (Quantum CatDV Server Missing Authentication for Critical Function Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
+  {
+   "date": "2026-12-24",
+   "source_name": "SecurityAffairs",
+   "source_url": "https://securityaffairs.com/206312/security/u-s-cisa-adds-quantum-catdv-server-and-six-apart-movable-type-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+   "also_sources": [],
+   "cve": "CVE-2026-125615",
+   "auto": true,
+   "tag_en": "Exploitation reported",
+   "tag_vi": "Có báo cáo khai thác",
+   "title_en": "Six Apart Movable Type (CVE-2026-125615): exploitation in the wild reported",
+   "title_vi": "Six Apart Movable Type (CVE-2026-125615): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-125615 (Six Apart Movable Type OS Command Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-125615 (Six Apart Movable Type OS Command Injection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
   {
    "date": "2026-12-23",
    "source_name": "The Hacker News",
