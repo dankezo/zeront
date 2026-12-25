@@ -1,7 +1,7 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-24T11:43:09Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
-Websites tracked in Vietnam: 61169. KEV catalog total: 1867. New KEV this week: 19. Warnings sent: 808.
+Updated: 2026-12-25T06:28:54Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Websites tracked in Vietnam: 61169. KEV catalog total: 1867. New KEV this week: 16. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
 
@@ -21,10 +21,10 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1867. New KEV this week: 
 
 | CVE | Flaw | Impact | CISA due | EPSS |
 |---|---|---|---|---|
-| [CVE-2026-156442](https://www.cve.org/CVERecord?id=CVE-2026-156442) | Quantum CatDV - Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability | Actively exploited | 2026-12-26 | 0% |
+| [CVE-2026-156442](https://www.cve.org/CVERecord?id=CVE-2026-156442) | Quantum CatDV - Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability | Actively exploited | 2026-12-26 | 1% |
 | [CVE-2026-156441](https://www.cve.org/CVERecord?id=CVE-2026-156441) | Quantum CatDV - Quantum CatDV Server Missing Authentication for Critical Function Vulnerability | Authentication bypass | 2026-12-26 | 1% |
 | [CVE-2026-144980](https://www.cve.org/CVERecord?id=CVE-2026-144980) | Six Apart Movable Type - Six Apart Movable Type Observable Discrepancy Vulnerability | Information disclosure | 2026-12-26 | 1% |
-| [CVE-2026-125615](https://www.cve.org/CVERecord?id=CVE-2026-125615) | Six Apart Movable Type - Six Apart Movable Type OS Command Injection Vulnerability | Remote code execution | 2026-12-26 | 26% |
+| [CVE-2026-125615](https://www.cve.org/CVERecord?id=CVE-2026-125615) | Six Apart Movable Type - Six Apart Movable Type OS Command Injection Vulnerability | Remote code execution | 2026-12-26 | 75% |
 | [CVE-2026-145459](https://www.cve.org/CVERecord?id=CVE-2026-145459) | Apple iOS and iPadOS - Apple iOS and iPadOS SQL Injection Vulnerability | Remote code execution | 2026-12-25 | 1% |
 | [CVE-2026-138442](https://www.cve.org/CVERecord?id=CVE-2026-138442) | ServiceNow ServiceNow AI Platform - ServiceNow AI Platform Unsafe Reflection Vulnerability | Remote code execution | 2026-12-25 | 3% |
 | [CVE-2026-155117](https://www.cve.org/CVERecord?id=CVE-2026-155117) | Mitel MiCollab - Mitel MiCollab Untrusted Search Path Vulnerability | Actively exploited | 2026-12-21 | 1% |
@@ -37,7 +37,7 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1867. New KEV this week: 
 | [CVE-2026-146868](https://www.cve.org/CVERecord?id=CVE-2026-146868) | Mitel MiCollab and MiVoice - Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability | Remote code execution | 2026-12-21 | 2% |
 | [CVE-2026-146859](https://www.cve.org/CVERecord?id=CVE-2026-146859) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-12-21 | 3% |
 | [CVE-2026-146857](https://www.cve.org/CVERecord?id=CVE-2026-146857) | Mitel MiCollab - Mitel MiCollab SQL Injection Vulnerability | Query injection | 2026-12-21 | 1% |
-| [CVE-2026-154269](https://www.cve.org/CVERecord?id=CVE-2026-154269) | Drupal Core - Drupal Core Missing Authorization Vulnerability | Broken access control | 2026-12-20 | 2% |
+| [CVE-2026-154269](https://www.cve.org/CVERecord?id=CVE-2026-154269) | Drupal Core - Drupal Core Missing Authorization Vulnerability | Broken access control | 2026-12-20 | 11% |
 | [CVE-2026-151754](https://www.cve.org/CVERecord?id=CVE-2026-151754) | Barracuda Networks Email Security Gateway (ESG) - Barracuda Email Security Gateway OS Command Injection Vulnerability | Remote code execution | 2026-12-20 | 3% |
 | [CVE-2026-133146](https://www.cve.org/CVERecord?id=CVE-2026-133146) | Ping Identity PingAM - Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability | Actively exploited | 2026-12-20 | 3% |
 | [CVE-2026-86934](https://www.cve.org/CVERecord?id=CVE-2026-86934) | Claris FileMaker Server - Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability | Actively exploited | 2026-12-19 | 10% |
@@ -45,7 +45,7 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1867. New KEV this week: 
 | [CVE-2026-58072](https://www.cve.org/CVERecord?id=CVE-2026-58072) | Veeam Service Provider Console - Veeam Service Provider Console Path Traversal Vulnerability | Remote code execution | 2026-12-19 | 1% |
 | [CVE-2026-41225](https://www.cve.org/CVERecord?id=CVE-2026-41225) | F5 BIG-IP - F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability | Actively exploited | 2026-12-19 | 1% |
 | [CVE-2026-145705](https://www.cve.org/CVERecord?id=CVE-2026-145705) | Microsoft Windows - Microsoft Windows Out-of-bounds Read Vulnerability | Actively exploited | 2026-12-19 | 81% |
-| [CVE-2026-142383](https://www.cve.org/CVERecord?id=CVE-2026-142383) | Fortinet FortiWeb - Fortinet FortiWeb Path Traversal Vulnerability | Path traversal | 2026-12-19 | 76% |
+| [CVE-2026-142383](https://www.cve.org/CVERecord?id=CVE-2026-142383) | Fortinet FortiWeb - Fortinet FortiWeb Path Traversal Vulnerability | Path traversal | 2026-12-19 | 72% |
 | [CVE-2026-131524](https://www.cve.org/CVERecord?id=CVE-2026-131524) | Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software - Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability | Remote code execution | 2026-12-19 | 10% |
 | [CVE-2026-120017](https://www.cve.org/CVERecord?id=CVE-2026-120017) | SAP NetWeaver AS ABAP and ABAP Platform - SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability | Actively exploited | 2026-12-19 | 1% |
 | [CVE-2025-54249](https://www.cve.org/CVERecord?id=CVE-2025-54249) | Adobe Experience Manager - Adobe Experience Manager Server-Side Request Forgery Vulnerability | Server-side request forgery | 2026-12-30 | 26% |
@@ -63,7 +63,7 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1867. New KEV this week: 
 | [CVE-2022-26771](https://www.cve.org/CVERecord?id=CVE-2022-26771) | Apple Multiple Products - Apple Multiple Products Out-of-Bounds Write Vulnerability | Remote code execution | 2026-12-19 | 3% |
 | [CVE-2022-0342](https://www.cve.org/CVERecord?id=CVE-2022-0342) | Zyxel Multiple Firewalls - Zyxel Multiple Firewalls Improper Authentication Vulnerability | Authentication bypass | 2026-12-19 | 100% |
 | [CVE-2026-142119](https://www.cve.org/CVERecord?id=CVE-2026-142119) | ONLYOFFICE Workspace - ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability | Actively exploited | 2026-12-18 | 34% |
-| [CVE-2026-123903](https://www.cve.org/CVERecord?id=CVE-2026-123903) | Broadcom VMware vCenter Server - Broadcom VMware vCenter Server Improper Authentication Vulnerability | Authentication bypass | 2026-12-18 | 86% |
+| [CVE-2026-123903](https://www.cve.org/CVERecord?id=CVE-2026-123903) | Broadcom VMware vCenter Server - Broadcom VMware vCenter Server Improper Authentication Vulnerability | Authentication bypass | 2026-12-18 | 84% |
 | [CVE-2026-140097](https://www.cve.org/CVERecord?id=CVE-2026-140097) | Vite Vite - Vite Improper Encoding or Escaping of Output Vulnerability | Remote code execution | 2026-12-14 | 59% |
 | [CVE-2026-147577](https://www.cve.org/CVERecord?id=CVE-2026-147577) | Fortinet FortiAnalyzer and FortiManager - Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability | Authentication bypass | 2026-12-13 | 11% |
 | [CVE-2026-136858](https://www.cve.org/CVERecord?id=CVE-2026-136858) | JetBrains TeamCity - JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability | Actively exploited | 2026-12-13 | 68% |
@@ -154,7 +154,7 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1867. New KEV this week: 
 |---|---|---|
 | [CVE-2026-43284](https://www.cve.org/CVERecord?id=CVE-2026-43284) | Linux Linux - xfrm: esp: avoid in-place decrypt on shared skb frags | 99% |
 | [CVE-2026-43500](https://www.cve.org/CVERecord?id=CVE-2026-43500) | Linux Linux - rxrpc: Also unshare DATA/RESPONSE packets when paged frags are present | 94% |
-| [CVE-2025-59528](https://www.cve.org/CVERecord?id=CVE-2025-59528) | FlowiseAI Flowise - Flowise has Remote Code Execution vulnerability | 94% |
+| [CVE-2025-59528](https://www.cve.org/CVERecord?id=CVE-2025-59528) | FlowiseAI Flowise - Flowise has Remote Code Execution vulnerability | 92% |
 | [CVE-2026-123007](https://www.cve.org/CVERecord?id=CVE-2026-123007) | F5 NGINX Plus - NGINX ngx_http_v2_module vulnerability | 91% |
 
 ## Notable incidents & breaches (curated)
@@ -170,20 +170,16 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 - Source: [SecurityAffairs](https://securityaffairs.com/206312/security/u-s-cisa-adds-quantum-catdv-server-and-six-apart-movable-type-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
 
 ### 2026-12-23 - ServiceNow ServiceNow AI Platform (CVE-2026-138442): exploitation in the wild reported
-- 2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-138442 (ServiceNow AI Platform Unsafe Reflection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
-- Source: [The Hacker News](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html)
+- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-138442 (ServiceNow AI Platform Unsafe Reflection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
+- Source: [SecurityAffairs](https://securityaffairs.com/206230/hacking/u-s-cisa-adds-servicenow-and-apple-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
 
 ### 2026-12-22 - Apple iOS and iPadOS (CVE-2026-145459): exploitation in the wild reported
-- 2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-145459 (Apple iOS and iPadOS SQL Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
+- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-145459 (Apple iOS and iPadOS SQL Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html)
 
 ### 2026-12-18 - Mitel MiCollab (CVE-2026-146888): exploitation in the wild reported
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-146888 (Mitel MiCollab OS Command Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html)
-
-### 2026-12-18 - Ping Identity PingAM (CVE-2026-133146): exploitation in the wild reported
-- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-133146 (Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
-- Source: [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html)
 
 ### 2026-12-04 - Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems
 - Per the New York Times citing US officials, China-linked hackers used Artex - an open-source AI framework built for defence - to automate intrusions into CIA, FBI and US Department of Agriculture systems. The FBI warned about Artex on Nov 13; the extent of the breaches is still unclear.
