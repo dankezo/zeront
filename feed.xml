@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Fri, 25 Dec 2026 06:28:54 +0000</lastBuildDate>
+ <lastBuildDate>Fri, 25 Dec 2026 20:40:09 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -741,25 +741,11 @@
    <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-125615 (Six Apart Movable Type OS Command Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
-   <title>[Incident] ServiceNow ServiceNow AI Platform (CVE-2026-138442): exploitation in the wild reported</title>
-   <link>https://securityaffairs.com/206230/hacking/u-s-cisa-adds-servicenow-and-apple-flaws-to-its-known-exploited-vulnerabilities-catalog.html</link>
-   <guid>https://securityaffairs.com/206230/hacking/u-s-cisa-adds-servicenow-and-apple-flaws-to-its-known-exploited-vulnerabilities-catalog.html</guid>
-   <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-138442 (ServiceNow AI Platform Unsafe Reflection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
-  </item>
-  <item>
    <title>[Incident] Apple iOS and iPadOS (CVE-2026-145459): exploitation in the wild reported</title>
    <link>https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</link>
    <guid>https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</guid>
    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
    <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-145459 (Apple iOS and iPadOS SQL Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
-  </item>
-  <item>
-   <title>[Incident] Mitel MiCollab (CVE-2026-146888): exploitation in the wild reported</title>
-   <link>https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html</link>
-   <guid>https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html</guid>
-   <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-146888 (Mitel MiCollab OS Command Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems</title>

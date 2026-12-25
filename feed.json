@@ -1,6 +1,6 @@
 {
  "schema": "zeront-feed/2",
- "generated_at": "2026-12-25T06:28:54Z",
+ "generated_at": "2026-12-25T20:40:09Z",
  "generator": "zeront (by SecuScan)",
  "kev_source": "live",
  "kev_catalog_released": "2026-12-23T17:48:01.4745Z",
@@ -98,8 +98,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-156442",
-   "epss": 0.0087,
-   "epss_pct": 60.7
+   "epss": 0.0114,
+   "epss_pct": 68.5
   },
   {
    "cve": "CVE-2026-156441",
@@ -115,8 +115,8 @@
    "impact_en": "Authentication bypass",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-156441",
-   "epss": 0.014,
-   "epss_pct": 74.2
+   "epss": 0.0162,
+   "epss_pct": 77.6
   },
   {
    "cve": "CVE-2026-144980",
@@ -132,8 +132,8 @@
    "impact_en": "Information disclosure",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-144980",
-   "epss": 0.0117,
-   "epss_pct": 69.3
+   "epss": 0.013,
+   "epss_pct": 72.1
   },
   {
    "cve": "CVE-2026-125615",
@@ -149,8 +149,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-125615",
-   "epss": 0.7463,
-   "epss_pct": 99.5
+   "epss": 0.8246,
+   "epss_pct": 99.7
   },
   {
    "cve": "CVE-2026-145459",
@@ -166,8 +166,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-145459",
-   "epss": 0.0057,
-   "epss_pct": 49.0
+   "epss": 0.0184,
+   "epss_pct": 80.2
   },
   {
    "cve": "CVE-2026-138442",
@@ -183,8 +183,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-138442",
-   "epss": 0.0284,
-   "epss_pct": 87.5
+   "epss": 0.0313,
+   "epss_pct": 88.6
   },
   {
    "cve": "CVE-2026-155117",
@@ -201,7 +201,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-155117",
    "epss": 0.0057,
-   "epss_pct": 48.8
+   "epss_pct": 48.7
   },
   {
    "cve": "CVE-2026-155112",
@@ -337,7 +337,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-146859",
    "epss": 0.0316,
-   "epss_pct": 88.7
+   "epss_pct": 88.8
   },
   {
    "cve": "CVE-2026-146857",
@@ -387,8 +387,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-151754",
-   "epss": 0.0278,
-   "epss_pct": 87.2
+   "epss": 0.0726,
+   "epss_pct": 94.7
   },
   {
    "cve": "CVE-2026-133146",
@@ -473,7 +473,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-41225",
    "epss": 0.0086,
-   "epss_pct": 60.5
+   "epss_pct": 60.4
   },
   {
    "cve": "CVE-2026-145705",
@@ -523,8 +523,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-131524",
-   "epss": 0.0985,
-   "epss_pct": 95.8
+   "epss": 0.1547,
+   "epss_pct": 97.0
   },
   {
    "cve": "CVE-2026-120017",
@@ -540,8 +540,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-120017",
-   "epss": 0.013,
-   "epss_pct": 72.2
+   "epss": 0.0129,
+   "epss_pct": 71.9
   },
   {
    "cve": "CVE-2025-54249",
@@ -872,7 +872,7 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-136858",
-   "epss": 0.685,
+   "epss": 0.6953,
    "epss_pct": 99.4
   },
   {
@@ -924,7 +924,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-52910",
    "epss": 0.0067,
-   "epss_pct": 53.7
+   "epss_pct": 53.6
   },
   {
    "cve": "CVE-2026-23871",
@@ -1094,7 +1094,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-125160",
    "epss": 0.0092,
-   "epss_pct": 62.3
+   "epss_pct": 62.2
   },
   {
    "cve": "CVE-2026-136716",
@@ -1734,7 +1734,7 @@
    "plain_vi": "Lỗ hổng nằm ở IBM Aspera Faspex (phần mềm truyền file tốc độ cao), ở khâu phân quyền người dùng. Người dùng đã đăng nhập gửi một tin nhắn được chế sẵn là vượt qua được bước kiểm tra quyền, tự nâng quyền của mình lên cao hơn mức được phép.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-123218",
    "epss": 0.0101,
-   "epss_pct": 65.2
+   "epss_pct": 65.1
   },
   {
    "cve": "CVE-2026-123158",
@@ -1861,20 +1861,6 @@
    "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-125615 (Six Apart Movable Type OS Command Injection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
   },
   {
-   "date": "2026-12-23",
-   "source_name": "SecurityAffairs",
-   "source_url": "https://securityaffairs.com/206230/hacking/u-s-cisa-adds-servicenow-and-apple-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-   "also_sources": [],
-   "cve": "CVE-2026-138442",
-   "auto": true,
-   "tag_en": "Exploitation reported",
-   "tag_vi": "Có báo cáo khai thác",
-   "title_en": "ServiceNow ServiceNow AI Platform (CVE-2026-138442): exploitation in the wild reported",
-   "title_vi": "ServiceNow ServiceNow AI Platform (CVE-2026-138442): có báo cáo đang bị khai thác ngoài thực tế",
-   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-138442 (ServiceNow AI Platform Unsafe Reflection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
-   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-138442 (ServiceNow AI Platform Unsafe Reflection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
-  },
-  {
    "date": "2026-12-22",
    "source_name": "The Hacker News",
    "source_url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
@@ -1887,20 +1873,6 @@
    "title_vi": "Apple iOS and iPadOS (CVE-2026-145459): có báo cáo đang bị khai thác ngoài thực tế",
    "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-145459 (Apple iOS and iPadOS SQL Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
    "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-145459 (Apple iOS and iPadOS SQL Injection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
-  },
-  {
-   "date": "2026-12-18",
-   "source_name": "The Hacker News",
-   "source_url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "also_sources": [],
-   "cve": "CVE-2026-146888",
-   "auto": true,
-   "tag_en": "Exploitation reported",
-   "tag_vi": "Có báo cáo khai thác",
-   "title_en": "Mitel MiCollab (CVE-2026-146888): exploitation in the wild reported",
-   "title_vi": "Mitel MiCollab (CVE-2026-146888): có báo cáo đang bị khai thác ngoài thực tế",
-   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-146888 (Mitel MiCollab OS Command Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
-   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-146888 (Mitel MiCollab OS Command Injection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
   },
   {
    "date": "2026-12-04",
