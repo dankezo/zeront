@@ -1,6 +1,6 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-26T01:22:10Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Updated: 2026-12-26T14:59:18Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
 Websites tracked in Vietnam: 61169. KEV catalog total: 1867. New KEV this week: 6. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
@@ -35,9 +35,9 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1867. New KEV this week: 
 | [CVE-2026-146888](https://www.cve.org/CVERecord?id=CVE-2026-146888) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-12-21 | 4% |
 | [CVE-2026-146879](https://www.cve.org/CVERecord?id=CVE-2026-146879) | Mitel MiCollab - Mitel MiCollab Use of Hard-coded Credentials Vulnerability | Hard-coded credentials | 2026-12-21 | 1% |
 | [CVE-2026-146868](https://www.cve.org/CVERecord?id=CVE-2026-146868) | Mitel MiCollab and MiVoice - Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability | Remote code execution | 2026-12-21 | 2% |
-| [CVE-2026-146859](https://www.cve.org/CVERecord?id=CVE-2026-146859) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-12-21 | 3% |
-| [CVE-2026-146857](https://www.cve.org/CVERecord?id=CVE-2026-146857) | Mitel MiCollab - Mitel MiCollab SQL Injection Vulnerability | Query injection | 2026-12-21 | 1% |
-| [CVE-2026-154269](https://www.cve.org/CVERecord?id=CVE-2026-154269) | Drupal Core - Drupal Core Missing Authorization Vulnerability | Broken access control | 2026-12-20 | 11% |
+| [CVE-2026-146859](https://www.cve.org/CVERecord?id=CVE-2026-146859) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-12-21 | 6% |
+| [CVE-2026-146857](https://www.cve.org/CVERecord?id=CVE-2026-146857) | Mitel MiCollab - Mitel MiCollab SQL Injection Vulnerability | Query injection | 2026-12-21 | 2% |
+| [CVE-2026-154269](https://www.cve.org/CVERecord?id=CVE-2026-154269) | Drupal Core - Drupal Core Missing Authorization Vulnerability | Broken access control | 2026-12-20 | 24% |
 | [CVE-2026-151754](https://www.cve.org/CVERecord?id=CVE-2026-151754) | Barracuda Networks Email Security Gateway (ESG) - Barracuda Email Security Gateway OS Command Injection Vulnerability | Remote code execution | 2026-12-20 | 7% |
 | [CVE-2026-133146](https://www.cve.org/CVERecord?id=CVE-2026-133146) | Ping Identity PingAM - Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability | Actively exploited | 2026-12-20 | 3% |
 | [CVE-2026-86934](https://www.cve.org/CVERecord?id=CVE-2026-86934) | Claris FileMaker Server - Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability | Actively exploited | 2026-12-19 | 10% |
@@ -45,81 +45,81 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1867. New KEV this week: 
 | [CVE-2026-58072](https://www.cve.org/CVERecord?id=CVE-2026-58072) | Veeam Service Provider Console - Veeam Service Provider Console Path Traversal Vulnerability | Remote code execution | 2026-12-19 | 1% |
 | [CVE-2026-41225](https://www.cve.org/CVERecord?id=CVE-2026-41225) | F5 BIG-IP - F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability | Actively exploited | 2026-12-19 | 1% |
 | [CVE-2026-145705](https://www.cve.org/CVERecord?id=CVE-2026-145705) | Microsoft Windows - Microsoft Windows Out-of-bounds Read Vulnerability | Actively exploited | 2026-12-19 | 81% |
-| [CVE-2026-142383](https://www.cve.org/CVERecord?id=CVE-2026-142383) | Fortinet FortiWeb - Fortinet FortiWeb Path Traversal Vulnerability | Path traversal | 2026-12-19 | 72% |
+| [CVE-2026-142383](https://www.cve.org/CVERecord?id=CVE-2026-142383) | Fortinet FortiWeb - Fortinet FortiWeb Path Traversal Vulnerability | Path traversal | 2026-12-19 | 78% |
 | [CVE-2026-131524](https://www.cve.org/CVERecord?id=CVE-2026-131524) | Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software - Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability | Remote code execution | 2026-12-19 | 15% |
 | [CVE-2026-120017](https://www.cve.org/CVERecord?id=CVE-2026-120017) | SAP NetWeaver AS ABAP and ABAP Platform - SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability | Actively exploited | 2026-12-19 | 1% |
-| [CVE-2025-54249](https://www.cve.org/CVERecord?id=CVE-2025-54249) | Adobe Experience Manager - Adobe Experience Manager Server-Side Request Forgery Vulnerability | Server-side request forgery | 2026-12-30 | 26% |
+| [CVE-2025-54249](https://www.cve.org/CVERecord?id=CVE-2025-54249) | Adobe Experience Manager - Adobe Experience Manager Server-Side Request Forgery Vulnerability | Server-side request forgery | 2026-12-30 | 29% |
 | [CVE-2025-46337](https://www.cve.org/CVERecord?id=CVE-2025-46337) | ADOdb ADOdb - ADOdb SQL Injection Vulnerability | Query injection | 2026-12-19 | 2% |
 | [CVE-2025-4576](https://www.cve.org/CVERecord?id=CVE-2025-4576) | Liferay Portal and DXP - Liferay Portal and DXP Cross-Site Scripting Vulnerability | Cross-site scripting | 2026-12-19 | 4% |
 | [CVE-2025-4388](https://www.cve.org/CVERecord?id=CVE-2025-4388) | Liferay Portal and DXP - Liferay Portal and DXP Cross-Site Scripting Vulnerability | Cross-site scripting | 2026-12-19 | 17% |
 | [CVE-2025-4123](https://www.cve.org/CVERecord?id=CVE-2025-4123) | Grafana Grafana - Grafana Cross-Site Scripting and Open Redirect Vulnerability | Cross-site scripting | 2026-12-30 | 99% |
-| [CVE-2025-29927](https://www.cve.org/CVERecord?id=CVE-2025-29927) | Vercel Next.js - Vercel Next.js Improper Authorization Vulnerability | Broken access control | 2026-12-19 | 100% |
-| [CVE-2024-38474](https://www.cve.org/CVERecord?id=CVE-2024-38474) | Apache HTTP Server - Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability | Improper output encoding | 2026-12-19 | 4% |
-| [CVE-2024-37152](https://www.cve.org/CVERecord?id=CVE-2024-37152) | Argo Project Argo CD - Argo Project Argo CD Improper Authentication Vulnerability | Authentication bypass | 2026-12-19 | 20% |
+| [CVE-2025-29927](https://www.cve.org/CVERecord?id=CVE-2025-29927) | Vercel Next.js - Vercel Next.js Improper Authorization Vulnerability | Broken access control | 2026-12-19 | 99% |
+| [CVE-2024-38474](https://www.cve.org/CVERecord?id=CVE-2024-38474) | Apache HTTP Server - Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability | Improper output encoding | 2026-12-19 | 5% |
+| [CVE-2024-37152](https://www.cve.org/CVERecord?id=CVE-2024-37152) | Argo Project Argo CD - Argo Project Argo CD Improper Authentication Vulnerability | Authentication bypass | 2026-12-19 | 80% |
 | [CVE-2024-3157](https://www.cve.org/CVERecord?id=CVE-2024-3157) | Google Chromium - Google Chromium Out-of-Bounds Write Vulnerability | Remote code execution | 2026-12-30 | 2% |
 | [CVE-2024-25608](https://www.cve.org/CVERecord?id=CVE-2024-25608) | Liferay Portal and DXP - Liferay Portal and DXP Open Redirect Vulnerability | Actively exploited | 2026-12-30 | 2% |
-| [CVE-2023-45648](https://www.cve.org/CVERecord?id=CVE-2023-45648) | Apache Tomcat - Apache Tomcat Improper Input Validation Vulnerability | Actively exploited | 2026-12-19 | 28% |
+| [CVE-2023-45648](https://www.cve.org/CVERecord?id=CVE-2023-45648) | Apache Tomcat - Apache Tomcat Improper Input Validation Vulnerability | Actively exploited | 2026-12-19 | 35% |
 | [CVE-2022-32793](https://www.cve.org/CVERecord?id=CVE-2022-32793) | Apple Multiple Products - Apple Multiple Products Out-of-Bounds Write Vulnerability | Remote code execution | 2026-12-19 | 2% |
 | [CVE-2022-26771](https://www.cve.org/CVERecord?id=CVE-2022-26771) | Apple Multiple Products - Apple Multiple Products Out-of-Bounds Write Vulnerability | Remote code execution | 2026-12-19 | 3% |
 | [CVE-2022-0342](https://www.cve.org/CVERecord?id=CVE-2022-0342) | Zyxel Multiple Firewalls - Zyxel Multiple Firewalls Improper Authentication Vulnerability | Authentication bypass | 2026-12-19 | 100% |
 | [CVE-2026-142119](https://www.cve.org/CVERecord?id=CVE-2026-142119) | ONLYOFFICE Workspace - ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability | Actively exploited | 2026-12-18 | 34% |
-| [CVE-2026-123903](https://www.cve.org/CVERecord?id=CVE-2026-123903) | Broadcom VMware vCenter Server - Broadcom VMware vCenter Server Improper Authentication Vulnerability | Authentication bypass | 2026-12-18 | 84% |
+| [CVE-2026-123903](https://www.cve.org/CVERecord?id=CVE-2026-123903) | Broadcom VMware vCenter Server - Broadcom VMware vCenter Server Improper Authentication Vulnerability | Authentication bypass | 2026-12-18 | 83% |
 | [CVE-2026-140097](https://www.cve.org/CVERecord?id=CVE-2026-140097) | Vite Vite - Vite Improper Encoding or Escaping of Output Vulnerability | Remote code execution | 2026-12-14 | 59% |
-| [CVE-2026-147577](https://www.cve.org/CVERecord?id=CVE-2026-147577) | Fortinet FortiAnalyzer and FortiManager - Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability | Authentication bypass | 2026-12-13 | 11% |
+| [CVE-2026-147577](https://www.cve.org/CVERecord?id=CVE-2026-147577) | Fortinet FortiAnalyzer and FortiManager - Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability | Authentication bypass | 2026-12-13 | 12% |
 | [CVE-2026-136858](https://www.cve.org/CVERecord?id=CVE-2026-136858) | JetBrains TeamCity - JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability | Actively exploited | 2026-12-13 | 70% |
-| [CVE-2026-105519](https://www.cve.org/CVERecord?id=CVE-2026-105519) | Microsoft Windows - Microsoft Windows Improper Resolution of Path Equivalence Vulnerability | Actively exploited | 2026-12-13 | 99% |
-| [CVE-2026-0342](https://www.cve.org/CVERecord?id=CVE-2026-0342) | Palo Alto Networks PAN-OS - Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability | Actively exploited | 2026-12-24 | 4% |
+| [CVE-2026-105519](https://www.cve.org/CVERecord?id=CVE-2026-105519) | Microsoft Windows - Microsoft Windows Improper Resolution of Path Equivalence Vulnerability | Actively exploited | 2026-12-13 | 100% |
+| [CVE-2026-0342](https://www.cve.org/CVERecord?id=CVE-2026-0342) | Palo Alto Networks PAN-OS - Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability | Actively exploited | 2026-12-24 | 5% |
 | [CVE-2026-52910](https://www.cve.org/CVERecord?id=CVE-2026-52910) | Linux Kernel - Linux Kernel BPF Reuseport Race Condition Vulnerability | Remote code execution | 2026-12-12 | 1% |
 | [CVE-2026-23871](https://www.cve.org/CVERecord?id=CVE-2026-23871) | Meta Platforms WhatsApp - Meta Platforms WhatsApp Improper Input Validation Vulnerability | Actively exploited | 2026-12-23 | 3% |
-| [CVE-2026-145717](https://www.cve.org/CVERecord?id=CVE-2026-145717) | F5 BIG-IP APM - F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability | Actively exploited | 2026-12-12 | 14% |
+| [CVE-2026-145717](https://www.cve.org/CVERecord?id=CVE-2026-145717) | F5 BIG-IP APM - F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability | Actively exploited | 2026-12-12 | 21% |
 | [CVE-2026-144435](https://www.cve.org/CVERecord?id=CVE-2026-144435) | F5 AI Guardrails and Red Team - F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability | Server-side request forgery | 2026-12-23 | 5% |
 | [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748) | Microsoft .NET Framework - Microsoft .NET Framework Code Injection Vulnerability | Remote code execution | 2026-12-12 | 100% |
-| [CVE-2026-131530](https://www.cve.org/CVERecord?id=CVE-2026-131530) | Cisco Secure Email Gateway - Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability | Actively exploited | 2026-12-12 | 10% |
-| [CVE-2026-145693](https://www.cve.org/CVERecord?id=CVE-2026-145693) | Microsoft Exchange Server - Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability | Cross-site scripting | 2026-12-10 | 30% |
+| [CVE-2026-131530](https://www.cve.org/CVERecord?id=CVE-2026-131530) | Cisco Secure Email Gateway - Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability | Actively exploited | 2026-12-12 | 12% |
+| [CVE-2026-145693](https://www.cve.org/CVERecord?id=CVE-2026-145693) | Microsoft Exchange Server - Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability | Cross-site scripting | 2026-12-10 | 37% |
 | [CVE-2026-139934](https://www.cve.org/CVERecord?id=CVE-2026-139934) | Microsoft Azure API Management (APIM) - Microsoft Azure API Management Incorrect Authorization Vulnerability | Actively exploited | 2026-12-07 | 12% |
 | [CVE-2026-87887](https://www.cve.org/CVERecord?id=CVE-2026-87887) | Acronis Acronis Backup - Acronis Acronis Backup Incorrect Authorization Vulnerability | Information disclosure | 2026-12-17 | 5% |
-| [CVE-2026-61500](https://www.cve.org/CVERecord?id=CVE-2026-61500) | Rejetto HTTP File Server (HFS) - Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability | Remote code execution | 2026-12-03 | 56% |
+| [CVE-2026-61500](https://www.cve.org/CVERecord?id=CVE-2026-61500) | Rejetto HTTP File Server (HFS) - Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability | Remote code execution | 2026-12-03 | 64% |
 | [CVE-2026-125160](https://www.cve.org/CVERecord?id=CVE-2026-125160) | TYPO3 TYPO3 CMS - TYPO3 CMS Information Disclosure Vulnerability | Cross-site scripting | 2026-12-14 | 1% |
-| [CVE-2026-136716](https://www.cve.org/CVERecord?id=CVE-2026-136716) | Drupal Core - Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability | Actively exploited | 2026-11-30 | 55% |
+| [CVE-2026-136716](https://www.cve.org/CVERecord?id=CVE-2026-136716) | Drupal Core - Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability | Actively exploited | 2026-11-30 | 65% |
 | [CVE-2026-129243](https://www.cve.org/CVERecord?id=CVE-2026-129243) | OSGeo GeoServer - OSGeo GeoServer Incorrect Authorization Vulnerability | Remote code execution | 2026-11-30 | 40% |
 | [CVE-2026-120705](https://www.cve.org/CVERecord?id=CVE-2026-120705) | OSGeo GeoServer - OSGeo GeoServer XML Injection Vulnerability | Remote code execution | 2026-11-30 | 72% |
-| [CVE-2026-133469](https://www.cve.org/CVERecord?id=CVE-2026-133469) | Vates Xen Orchestra - Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability | Actively exploited | 2026-11-28 | 33% |
+| [CVE-2026-133469](https://www.cve.org/CVERecord?id=CVE-2026-133469) | Vates Xen Orchestra - Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability | Actively exploited | 2026-11-28 | 52% |
 | [CVE-2026-133324](https://www.cve.org/CVERecord?id=CVE-2026-133324) | Mitel MiCollab - Mitel MiCollab Not Failing Securely Vulnerability | Actively exploited | 2026-11-28 | 1% |
-| [CVE-2026-133323](https://www.cve.org/CVERecord?id=CVE-2026-133323) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-11-28 | 12% |
+| [CVE-2026-133323](https://www.cve.org/CVERecord?id=CVE-2026-133323) | Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability | Remote code execution | 2026-11-28 | 14% |
 | [CVE-2026-133311](https://www.cve.org/CVERecord?id=CVE-2026-133311) | Mitel MiCollab - Mitel MiCollab Weak Authentication Vulnerability | Information disclosure | 2026-12-09 | 1% |
 | [CVE-2026-133303](https://www.cve.org/CVERecord?id=CVE-2026-133303) | Mitel MiCollab - Mitel MiCollab XML Injection Vulnerability | Actively exploited | 2026-11-28 | 2% |
 | [CVE-2026-133275](https://www.cve.org/CVERecord?id=CVE-2026-133275) | Mitel MiCollab - Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability | Actively exploited | 2026-11-28 | 1% |
 | [CVE-2026-103406](https://www.cve.org/CVERecord?id=CVE-2026-103406) | Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router - Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability | Remote code execution | 2026-11-28 | 2% |
-| [CVE-2025-41450](https://www.cve.org/CVERecord?id=CVE-2025-41450) | Danfoss AK-SM 800A Series - Danfoss AK-SM 800A Series Improper Authentication Vulnerability | Authentication bypass | 2026-12-09 | 5% |
-| [CVE-2023-25915](https://www.cve.org/CVERecord?id=CVE-2023-25915) | Danfoss AK-SM 800A Series - Danfoss AK-SM 800A Series Improper Input Validation Vulnerability | Actively exploited | 2026-11-28 | 28% |
-| [CVE-2023-25914](https://www.cve.org/CVERecord?id=CVE-2023-25914) | Danfoss AK-SM 800A Series - Danfoss AK-SM 800A Series Path Traversal Vulnerability | Path traversal | 2026-11-28 | 22% |
+| [CVE-2025-41450](https://www.cve.org/CVERecord?id=CVE-2025-41450) | Danfoss AK-SM 800A Series - Danfoss AK-SM 800A Series Improper Authentication Vulnerability | Authentication bypass | 2026-12-09 | 6% |
+| [CVE-2023-25915](https://www.cve.org/CVERecord?id=CVE-2023-25915) | Danfoss AK-SM 800A Series - Danfoss AK-SM 800A Series Improper Input Validation Vulnerability | Actively exploited | 2026-11-28 | 29% |
+| [CVE-2023-25914](https://www.cve.org/CVERecord?id=CVE-2023-25914) | Danfoss AK-SM 800A Series - Danfoss AK-SM 800A Series Path Traversal Vulnerability | Path traversal | 2026-11-28 | 23% |
 | [CVE-2026-132224](https://www.cve.org/CVERecord?id=CVE-2026-132224) | Optimizely Web Experimentation - Optimizely Web Experimentation External Control of Critical State Data Vulnerability | Actively exploited | 2026-11-27 | 1% |
-| [CVE-2026-132165](https://www.cve.org/CVERecord?id=CVE-2026-132165) | Drupal Core - Drupal Core Remote Code Execution Vulnerability | Remote code execution | 2026-11-27 | 77% |
-| [CVE-2026-131914](https://www.cve.org/CVERecord?id=CVE-2026-131914) | Idunno AntiCsrf - Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability | Remote code execution | 2026-11-27 | 4% |
-| [CVE-2026-134624](https://www.cve.org/CVERecord?id=CVE-2026-134624) | N-able MailAssure - N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability | Server-side request forgery | 2026-11-26 | 2% |
+| [CVE-2026-132165](https://www.cve.org/CVERecord?id=CVE-2026-132165) | Drupal Core - Drupal Core Remote Code Execution Vulnerability | Remote code execution | 2026-11-27 | 94% |
+| [CVE-2026-131914](https://www.cve.org/CVERecord?id=CVE-2026-131914) | Idunno AntiCsrf - Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability | Remote code execution | 2026-11-27 | 26% |
+| [CVE-2026-134624](https://www.cve.org/CVERecord?id=CVE-2026-134624) | N-able MailAssure - N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability | Server-side request forgery | 2026-11-26 | 9% |
 | [CVE-2026-133968](https://www.cve.org/CVERecord?id=CVE-2026-133968) | Project MONAI MONAI Label - Project MONAI MONAI Label Path Traversal Vulnerability | Remote code execution | 2026-11-26 | 78% |
-| [CVE-2026-76466](https://www.cve.org/CVERecord?id=CVE-2026-76466) | Cisco Expressway Series - Cisco Expressway Series Use of Hard-coded Credentials Vulnerability | Hard-coded credentials | 2026-11-23 | 3% |
-| [CVE-2026-129448](https://www.cve.org/CVERecord?id=CVE-2026-129448) | Apache Roller - Apache Roller Deserialization of Untrusted Data Vulnerability | Remote code execution | 2026-11-23 | 52% |
-| [CVE-2026-123890](https://www.cve.org/CVERecord?id=CVE-2026-123890) | Broadcom VMware vCenter - VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2026-11-23 | 14% |
+| [CVE-2026-76466](https://www.cve.org/CVERecord?id=CVE-2026-76466) | Cisco Expressway Series - Cisco Expressway Series Use of Hard-coded Credentials Vulnerability | Hard-coded credentials | 2026-11-23 | 19% |
+| [CVE-2026-129448](https://www.cve.org/CVERecord?id=CVE-2026-129448) | Apache Roller - Apache Roller Deserialization of Untrusted Data Vulnerability | Remote code execution | 2026-11-23 | 62% |
+| [CVE-2026-123890](https://www.cve.org/CVERecord?id=CVE-2026-123890) | Broadcom VMware vCenter - VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2026-11-23 | 75% |
 | [CVE-2025-42884](https://www.cve.org/CVERecord?id=CVE-2025-42884) | SAP NetWeaver - SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability | Query injection | 2026-11-23 | 1% |
-| [CVE-2026-90817](https://www.cve.org/CVERecord?id=CVE-2026-90817) | Vanderbilt University Research Electronic Data Capture (REDCap) - Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability | Remote code execution | 2026-11-21 | 38% |
+| [CVE-2026-90817](https://www.cve.org/CVERecord?id=CVE-2026-90817) | Vanderbilt University Research Electronic Data Capture (REDCap) - Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability | Remote code execution | 2026-11-21 | 52% |
 | [CVE-2026-90436](https://www.cve.org/CVERecord?id=CVE-2026-90436) | Apache Axis - Apache Axis Unsafe Reflection Vulnerability | Remote code execution | 2026-11-21 | 72% |
-| [CVE-2026-40217](https://www.cve.org/CVERecord?id=CVE-2026-40217) | BerriAI LiteLLM - BerriAI LiteLLM Unprotected Alternate Channel Vulnerability | Remote code execution | 2026-12-02 | 84% |
+| [CVE-2026-40217](https://www.cve.org/CVERecord?id=CVE-2026-40217) | BerriAI LiteLLM - BerriAI LiteLLM Unprotected Alternate Channel Vulnerability | Remote code execution | 2026-12-02 | 97% |
 | [CVE-2024-10441](https://www.cve.org/CVERecord?id=CVE-2024-10441) | Synology DiskStation Manager (DSM) - Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability | Remote code execution | 2026-11-21 | 3% |
 | [CVE-2026-115731](https://www.cve.org/CVERecord?id=CVE-2026-115731) | Perforce Puppet Enterprise - Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability | Remote code execution | 2026-12-01 | 12% |
 | [CVE-2026-123039](https://www.cve.org/CVERecord?id=CVE-2026-123039) | Check Point Multiple Products - Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability | Actively exploited | 2026-11-16 | 3% |
-| [CVE-2026-114713](https://www.cve.org/CVERecord?id=CVE-2026-114713) | UnrealIRCd UnrealIRCd - UnrealIRCd Improper Neutralization of Delimiters Vulnerability | Actively exploited | 2026-11-16 | 10% |
-| [CVE-2026-20320](https://www.cve.org/CVERecord?id=CVE-2026-20320) | Cisco BroadWorks - Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability | Actively exploited | 2026-11-24 | 3% |
-| [CVE-2026-125350](https://www.cve.org/CVERecord?id=CVE-2026-125350) | Google Chromium - Google Chromium Use-After-Free Vulnerability | Remote code execution | 2026-11-24 | 7% |
-| [CVE-2026-124194](https://www.cve.org/CVERecord?id=CVE-2026-124194) | Microsoft Office - Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability | Actively exploited | 2026-11-24 | 25% |
-| [CVE-2026-116606](https://www.cve.org/CVERecord?id=CVE-2026-116606) | Barracuda Networks Barracuda Email Security Gateway (ESG) - Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2026-11-13 | 77% |
+| [CVE-2026-114713](https://www.cve.org/CVERecord?id=CVE-2026-114713) | UnrealIRCd UnrealIRCd - UnrealIRCd Improper Neutralization of Delimiters Vulnerability | Actively exploited | 2026-11-16 | 11% |
+| [CVE-2026-20320](https://www.cve.org/CVERecord?id=CVE-2026-20320) | Cisco BroadWorks - Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability | Actively exploited | 2026-11-24 | 2% |
+| [CVE-2026-125350](https://www.cve.org/CVERecord?id=CVE-2026-125350) | Google Chromium - Google Chromium Use-After-Free Vulnerability | Remote code execution | 2026-11-24 | 6% |
+| [CVE-2026-124194](https://www.cve.org/CVERecord?id=CVE-2026-124194) | Microsoft Office - Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability | Actively exploited | 2026-11-24 | 28% |
+| [CVE-2026-116606](https://www.cve.org/CVERecord?id=CVE-2026-116606) | Barracuda Networks Barracuda Email Security Gateway (ESG) - Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2026-11-13 | 73% |
 | [CVE-2026-111793](https://www.cve.org/CVERecord?id=CVE-2026-111793) | Openwave Messaging Limited Webtop Media Transcoder - Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability | Actively exploited | 2026-11-24 | 1% |
 | [CVE-2026-111560](https://www.cve.org/CVERecord?id=CVE-2026-111560) | Barracuda Networks Multiple Products - Barracuda Networks Multiple Products OS Command Injection Vulnerability | Remote code execution | 2026-11-13 | 66% |
 | [CVE-2026-123218](https://www.cve.org/CVERecord?id=CVE-2026-123218) | IBM Aspera Faspex - IBM Aspera Faspex Incorrect Authorization Vulnerability | Privilege escalation | 2026-11-12 | 1% |
-| [CVE-2026-123158](https://www.cve.org/CVERecord?id=CVE-2026-123158) | OpenBSD OpenSSH - OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability | Authentication bypass | 2026-11-12 | 90% |
-| [CVE-2026-116779](https://www.cve.org/CVERecord?id=CVE-2026-116779) | SignalWire FreeSwitch - SignalWire FreeSwitch Code Injection Vulnerability | Actively exploited | 2026-11-12 | 44% |
-| [CVE-2026-102895](https://www.cve.org/CVERecord?id=CVE-2026-102895) | GPUStack GPUStack - GPUStack Improper Authentication Vulnerability | Remote code execution | 2026-11-12 | 20% |
-| [CVE-2026-19868](https://www.cve.org/CVERecord?id=CVE-2026-19868) | SonicWall SonicOS SSLVPN - SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability | Actively exploited | 2026-11-20 | 8% |
+| [CVE-2026-123158](https://www.cve.org/CVERecord?id=CVE-2026-123158) | OpenBSD OpenSSH - OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability | Authentication bypass | 2026-11-12 | 92% |
+| [CVE-2026-116779](https://www.cve.org/CVERecord?id=CVE-2026-116779) | SignalWire FreeSwitch - SignalWire FreeSwitch Code Injection Vulnerability | Actively exploited | 2026-11-12 | 45% |
+| [CVE-2026-102895](https://www.cve.org/CVERecord?id=CVE-2026-102895) | GPUStack GPUStack - GPUStack Improper Authentication Vulnerability | Remote code execution | 2026-11-12 | 22% |
+| [CVE-2026-19868](https://www.cve.org/CVERecord?id=CVE-2026-19868) | SonicWall SonicOS SSLVPN - SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability | Actively exploited | 2026-11-20 | 9% |
 | [CVE-2024-27834](https://www.cve.org/CVERecord?id=CVE-2024-27834) | Apple Multiple Products - Apple Multiple Products Improper Authentication Vulnerability | Authentication bypass | 2026-11-18 | 1% |
 
 ## Auto-derived match rules (from NVD data)
@@ -154,7 +154,6 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1867. New KEV this week: 
 |---|---|---|
 | [CVE-2026-43284](https://www.cve.org/CVERecord?id=CVE-2026-43284) | Linux Linux - xfrm: esp: avoid in-place decrypt on shared skb frags | 99% |
 | [CVE-2026-43500](https://www.cve.org/CVERecord?id=CVE-2026-43500) | Linux Linux - rxrpc: Also unshare DATA/RESPONSE packets when paged frags are present | 94% |
-| [CVE-2025-59528](https://www.cve.org/CVERecord?id=CVE-2025-59528) | FlowiseAI Flowise - Flowise has Remote Code Execution vulnerability | 92% |
 | [CVE-2026-123007](https://www.cve.org/CVERecord?id=CVE-2026-123007) | F5 NGINX Plus - NGINX ngx_http_v2_module vulnerability | 91% |
 
 ## Notable incidents & breaches (curated)
@@ -164,10 +163,6 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 ### 2026-12-24 - Quantum CatDV (CVE-2026-156441): exploitation in the wild reported
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-156441 (Quantum CatDV Server Missing Authentication for Critical Function Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
-
-### 2026-12-24 - Six Apart Movable Type (CVE-2026-125615): exploitation in the wild reported
-- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-125615 (Six Apart Movable Type OS Command Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
-- Source: [SecurityAffairs](https://securityaffairs.com/206312/security/u-s-cisa-adds-quantum-catdv-server-and-six-apart-movable-type-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
 
 ### 2026-12-22 - Apple iOS and iPadOS (CVE-2026-145459): exploitation in the wild reported
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-145459 (Apple iOS and iPadOS SQL Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.

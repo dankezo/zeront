@@ -1,6 +1,6 @@
 {
  "schema": "zeront-feed/2",
- "generated_at": "2026-12-26T01:22:10Z",
+ "generated_at": "2026-12-26T14:59:18Z",
  "generator": "zeront (by SecuScan)",
  "kev_source": "live",
  "kev_catalog_released": "2026-12-23T17:48:01.4745Z",
@@ -183,8 +183,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-138442",
-   "epss": 0.0313,
-   "epss_pct": 88.6
+   "epss": 0.0333,
+   "epss_pct": 89.3
   },
   {
    "cve": "CVE-2026-155117",
@@ -201,7 +201,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-155117",
    "epss": 0.0057,
-   "epss_pct": 48.7
+   "epss_pct": 48.4
   },
   {
    "cve": "CVE-2026-155112",
@@ -251,8 +251,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-152079",
-   "epss": 0.0346,
-   "epss_pct": 89.7
+   "epss": 0.0317,
+   "epss_pct": 88.8
   },
   {
    "cve": "CVE-2026-152070",
@@ -268,8 +268,8 @@
    "impact_en": "Privilege escalation",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-152070",
-   "epss": 0.01,
-   "epss_pct": 64.7
+   "epss": 0.0092,
+   "epss_pct": 62.0
   },
   {
    "cve": "CVE-2026-146888",
@@ -336,8 +336,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-146859",
-   "epss": 0.0316,
-   "epss_pct": 88.8
+   "epss": 0.0556,
+   "epss_pct": 93.3
   },
   {
    "cve": "CVE-2026-146857",
@@ -353,8 +353,8 @@
    "impact_en": "Query injection",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-146857",
-   "epss": 0.0149,
-   "epss_pct": 75.6
+   "epss": 0.0163,
+   "epss_pct": 77.7
   },
   {
    "cve": "CVE-2026-154269",
@@ -370,8 +370,8 @@
    "impact_en": "Broken access control",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-154269",
-   "epss": 0.113,
-   "epss_pct": 96.2
+   "epss": 0.2396,
+   "epss_pct": 98.0
   },
   {
    "cve": "CVE-2026-151754",
@@ -473,7 +473,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-41225",
    "epss": 0.0086,
-   "epss_pct": 60.4
+   "epss_pct": 60.3
   },
   {
    "cve": "CVE-2026-145705",
@@ -506,8 +506,8 @@
    "impact_en": "Path traversal",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-142383",
-   "epss": 0.7191,
-   "epss_pct": 99.5
+   "epss": 0.7819,
+   "epss_pct": 99.6
   },
   {
    "cve": "CVE-2026-131524",
@@ -541,7 +541,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-120017",
    "epss": 0.0129,
-   "epss_pct": 71.9
+   "epss_pct": 71.8
   },
   {
    "cve": "CVE-2025-54249",
@@ -557,8 +557,8 @@
    "impact_en": "Server-side request forgery",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2025-54249",
-   "epss": 0.2579,
-   "epss_pct": 98.1
+   "epss": 0.2887,
+   "epss_pct": 98.2
   },
   {
    "cve": "CVE-2025-46337",
@@ -592,7 +592,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2025-4576",
    "epss": 0.0351,
-   "epss_pct": 89.9
+   "epss_pct": 89.8
   },
   {
    "cve": "CVE-2025-4388",
@@ -642,8 +642,8 @@
    "impact_en": "Broken access control",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2025-29927",
-   "epss": 0.997,
-   "epss_pct": 100.0
+   "epss": 0.9903,
+   "epss_pct": 99.9
   },
   {
    "cve": "CVE-2024-38474",
@@ -659,8 +659,8 @@
    "impact_en": "Improper output encoding",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2024-38474",
-   "epss": 0.0445,
-   "epss_pct": 91.9,
+   "epss": 0.0502,
+   "epss_pct": 92.7,
    "match": {
     "type": "server-version",
     "product": "Apache",
@@ -685,8 +685,8 @@
    "impact_en": "Authentication bypass",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2024-37152",
-   "epss": 0.2001,
-   "epss_pct": 97.6
+   "epss": 0.8011,
+   "epss_pct": 99.6
   },
   {
    "cve": "CVE-2024-3157",
@@ -736,8 +736,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2023-45648",
-   "epss": 0.2781,
-   "epss_pct": 98.2
+   "epss": 0.3546,
+   "epss_pct": 98.5
   },
   {
    "cve": "CVE-2022-32793",
@@ -821,7 +821,7 @@
    "impact_en": "Authentication bypass",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-123903",
-   "epss": 0.8359,
+   "epss": 0.8314,
    "epss_pct": 99.7
   },
   {
@@ -855,8 +855,8 @@
    "impact_en": "Authentication bypass",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-147577",
-   "epss": 0.1061,
-   "epss_pct": 96.0
+   "epss": 0.1242,
+   "epss_pct": 96.4
   },
   {
    "cve": "CVE-2026-136858",
@@ -889,8 +889,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-105519",
-   "epss": 0.9918,
-   "epss_pct": 99.9
+   "epss": 0.9991,
+   "epss_pct": 100.0
   },
   {
    "cve": "CVE-2026-0342",
@@ -906,8 +906,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-0342",
-   "epss": 0.0434,
-   "epss_pct": 91.7
+   "epss": 0.051,
+   "epss_pct": 92.8
   },
   {
    "cve": "CVE-2026-52910",
@@ -924,7 +924,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-52910",
    "epss": 0.0067,
-   "epss_pct": 53.6
+   "epss_pct": 53.4
   },
   {
    "cve": "CVE-2026-23871",
@@ -957,8 +957,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-145717",
-   "epss": 0.1386,
-   "epss_pct": 96.7
+   "epss": 0.2149,
+   "epss_pct": 97.7
   },
   {
    "cve": "CVE-2026-144435",
@@ -1008,8 +1008,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-131530",
-   "epss": 0.1018,
-   "epss_pct": 95.9
+   "epss": 0.1192,
+   "epss_pct": 96.3
   },
   {
    "cve": "CVE-2026-145693",
@@ -1025,8 +1025,8 @@
    "impact_en": "Cross-site scripting",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-145693",
-   "epss": 0.3028,
-   "epss_pct": 98.3
+   "epss": 0.3738,
+   "epss_pct": 98.6
   },
   {
    "cve": "CVE-2026-139934",
@@ -1076,8 +1076,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-61500",
-   "epss": 0.5559,
-   "epss_pct": 99.1
+   "epss": 0.6428,
+   "epss_pct": 99.3
   },
   {
    "cve": "CVE-2026-125160",
@@ -1093,8 +1093,8 @@
    "impact_en": "Cross-site scripting",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-125160",
-   "epss": 0.0092,
-   "epss_pct": 62.2
+   "epss": 0.0091,
+   "epss_pct": 61.9
   },
   {
    "cve": "CVE-2026-136716",
@@ -1110,8 +1110,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-136716",
-   "epss": 0.5534,
-   "epss_pct": 99.1,
+   "epss": 0.6512,
+   "epss_pct": 99.3,
    "match": {
     "type": "server-version",
     "product": "Drupal",
@@ -1159,7 +1159,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-120705",
    "epss": 0.7181,
-   "epss_pct": 99.5
+   "epss_pct": 99.4
   },
   {
    "cve": "CVE-2026-133469",
@@ -1175,8 +1175,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-133469",
-   "epss": 0.3332,
-   "epss_pct": 98.5
+   "epss": 0.5227,
+   "epss_pct": 99.0
   },
   {
    "cve": "CVE-2026-133324",
@@ -1192,8 +1192,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-133324",
-   "epss": 0.0097,
-   "epss_pct": 64.0
+   "epss": 0.011,
+   "epss_pct": 67.5
   },
   {
    "cve": "CVE-2026-133323",
@@ -1209,8 +1209,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-133323",
-   "epss": 0.1242,
-   "epss_pct": 96.4
+   "epss": 0.1403,
+   "epss_pct": 96.8
   },
   {
    "cve": "CVE-2026-133311",
@@ -1226,8 +1226,8 @@
    "impact_en": "Information disclosure",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-133311",
-   "epss": 0.0113,
-   "epss_pct": 68.2
+   "epss": 0.0127,
+   "epss_pct": 71.6
   },
   {
    "cve": "CVE-2026-133303",
@@ -1243,8 +1243,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-133303",
-   "epss": 0.0155,
-   "epss_pct": 76.6
+   "epss": 0.0186,
+   "epss_pct": 80.5
   },
   {
    "cve": "CVE-2026-133275",
@@ -1260,8 +1260,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-133275",
-   "epss": 0.009,
-   "epss_pct": 61.7
+   "epss": 0.0102,
+   "epss_pct": 65.2
   },
   {
    "cve": "CVE-2026-103406",
@@ -1277,8 +1277,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-103406",
-   "epss": 0.0182,
-   "epss_pct": 80.1
+   "epss": 0.019,
+   "epss_pct": 80.9
   },
   {
    "cve": "CVE-2025-41450",
@@ -1294,8 +1294,8 @@
    "impact_en": "Authentication bypass",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2025-41450",
-   "epss": 0.0509,
-   "epss_pct": 92.8
+   "epss": 0.0554,
+   "epss_pct": 93.3
   },
   {
    "cve": "CVE-2023-25915",
@@ -1311,8 +1311,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2023-25915",
-   "epss": 0.2832,
-   "epss_pct": 98.2
+   "epss": 0.2908,
+   "epss_pct": 98.3
   },
   {
    "cve": "CVE-2023-25914",
@@ -1328,7 +1328,7 @@
    "impact_en": "Path traversal",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2023-25914",
-   "epss": 0.2205,
+   "epss": 0.2268,
    "epss_pct": 97.8
   },
   {
@@ -1345,8 +1345,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-132224",
-   "epss": 0.0112,
-   "epss_pct": 68.1
+   "epss": 0.0122,
+   "epss_pct": 70.3
   },
   {
    "cve": "CVE-2026-132165",
@@ -1362,8 +1362,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-132165",
-   "epss": 0.773,
-   "epss_pct": 99.6,
+   "epss": 0.9387,
+   "epss_pct": 99.8,
    "match": {
     "type": "server-version",
     "product": "Drupal",
@@ -1393,8 +1393,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-131914",
-   "epss": 0.0424,
-   "epss_pct": 91.6
+   "epss": 0.2574,
+   "epss_pct": 98.1
   },
   {
    "cve": "CVE-2026-134624",
@@ -1410,8 +1410,8 @@
    "impact_en": "Server-side request forgery",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-134624",
-   "epss": 0.0186,
-   "epss_pct": 80.5
+   "epss": 0.0911,
+   "epss_pct": 95.6
   },
   {
    "cve": "CVE-2026-133968",
@@ -1427,7 +1427,7 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-133968",
-   "epss": 0.7821,
+   "epss": 0.7798,
    "epss_pct": 99.6
   },
   {
@@ -1444,8 +1444,8 @@
    "impact_en": "Hard-coded credentials",
    "plain_vi": "Thiết bị Cisco Expressway (dùng cho họp và gọi video) bị cài sẵn một thông tin đăng nhập cố định không thay được. Kẻ xấu biết thông tin này và kết nối được vào mạng là chạy được lệnh với quyền cao nhất (root) trên thiết bị trong cụm.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-76466",
-   "epss": 0.027,
-   "epss_pct": 86.8
+   "epss": 0.1893,
+   "epss_pct": 97.5
   },
   {
    "cve": "CVE-2026-129448",
@@ -1461,8 +1461,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": "Lỗ hổng nằm ở Apache Roller (phần mềm làm trang blog/tin tức), tại cổng nhận dữ liệu XML-RPC. Kẻ xấu không cần đăng nhập, chỉ cần gửi dữ liệu giả mạo là chạy được lệnh tùy ý trên máy chủ.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-129448",
-   "epss": 0.5177,
-   "epss_pct": 99.0
+   "epss": 0.6218,
+   "epss_pct": 99.2
   },
   {
    "cve": "CVE-2026-123890",
@@ -1478,8 +1478,8 @@
    "impact_en": "Authentication bypass",
    "plain_vi": "Lỗ hổng nằm ở VMware vCenter (phần mềm quản lý các máy chủ ảo), ở khâu kiểm tra đăng nhập. Kẻ xấu chỉ cần kết nối được vào mạng là qua mặt được bước đăng nhập, vào hệ thống mà không cần mật khẩu.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-123890",
-   "epss": 0.1379,
-   "epss_pct": 96.7
+   "epss": 0.7464,
+   "epss_pct": 99.5
   },
   {
    "cve": "CVE-2025-42884",
@@ -1496,7 +1496,7 @@
    "plain_vi": "Lỗ hổng nằm ở SAP NetWeaver (phần mềm quản lý doanh nghiệp), ở khâu xử lý câu truy vấn dữ liệu. Kẻ xấu không cần đăng nhập, chèn dữ liệu giả vào câu truy vấn là xem được hoặc sửa đổi thông tin trên máy chủ.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2025-42884",
    "epss": 0.0138,
-   "epss_pct": 73.8
+   "epss_pct": 73.7
   },
   {
    "cve": "CVE-2026-90817",
@@ -1512,8 +1512,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": "Lỗ hổng nằm ở REDCap (phần mềm thu thập dữ liệu nghiên cứu). Kẻ xấu không cần đăng nhập, chỉ cần gửi yêu cầu web được chế sẵn là chèn và chạy được lệnh tùy ý trên máy chủ.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-90817",
-   "epss": 0.3758,
-   "epss_pct": 98.6
+   "epss": 0.525,
+   "epss_pct": 99.0
   },
   {
    "cve": "CVE-2026-90436",
@@ -1546,8 +1546,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": "Lỗ hổng nằm ở LiteLLM (cổng kết nối tới các dịch vụ AI), tại một địa chỉ chức năng thử nghiệm không được bảo vệ. Kẻ xấu từ xa truy cập vào địa chỉ đó là chạy được lệnh tùy ý trên máy chủ.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-40217",
-   "epss": 0.8403,
-   "epss_pct": 99.7
+   "epss": 0.9699,
+   "epss_pct": 99.9
   },
   {
    "cve": "CVE-2024-10441",
@@ -1563,8 +1563,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": "Lỗ hổng nằm trong phần mềm quản lý ổ lưu trữ mạng Synology, ở một tiến trình chạy nền của hệ thống. Kẻ xấu từ xa gửi dữ liệu giả mạo là chạy được lệnh tùy ý trên thiết bị lưu trữ.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2024-10441",
-   "epss": 0.0307,
-   "epss_pct": 88.4
+   "epss": 0.0327,
+   "epss_pct": 89.1
   },
   {
    "cve": "CVE-2026-115731",
@@ -1614,8 +1614,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": "Lỗ hổng nằm ở UnrealIRCd (phần mềm chạy phòng chat IRC). Khi mạng chat có từ hai máy chủ liên kết trở lên, người dùng bình thường cũng chèn được lệnh vốn chỉ dành cho máy chủ, và lệnh đó được chạy với quyền của máy chủ.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-114713",
-   "epss": 0.102,
-   "epss_pct": 95.9
+   "epss": 0.1065,
+   "epss_pct": 96.0
   },
   {
    "cve": "CVE-2026-20320",
@@ -1631,8 +1631,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": "Lỗ hổng nằm ở Cisco BroadWorks (hệ thống tổng đài điện thoại qua mạng), ở khâu đọc dữ liệu XML. Kẻ xấu không cần đăng nhập, gửi file XML giả mạo là đọc được thông tin cấu hình nhạy cảm của hệ thống.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-20320",
-   "epss": 0.0268,
-   "epss_pct": 86.7
+   "epss": 0.0207,
+   "epss_pct": 82.5
   },
   {
    "cve": "CVE-2026-125350",
@@ -1648,8 +1648,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": "Lỗ hổng nằm ở nhân trình duyệt Chromium (nền của Chrome và nhiều trình duyệt khác), ở phần xử lý XML. Kẻ xấu tạo một trang web được chế sẵn, ai mở trang đó có thể bị chạy mã độc ngay bên trong trình duyệt.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-125350",
-   "epss": 0.0651,
-   "epss_pct": 94.1
+   "epss": 0.0621,
+   "epss_pct": 93.9
   },
   {
    "cve": "CVE-2026-124194",
@@ -1665,8 +1665,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": "Lỗ hổng nằm ở Microsoft Outlook (phần mềm đọc email): một hành động nguy hiểm được thực hiện mà không hề hỏi ý kiến người dùng trước. Kẻ xấu lợi dụng điều này để giả mạo danh tính qua mạng.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-124194",
-   "epss": 0.2489,
-   "epss_pct": 98.0
+   "epss": 0.278,
+   "epss_pct": 98.2
   },
   {
    "cve": "CVE-2026-116606",
@@ -1682,8 +1682,8 @@
    "impact_en": "Authentication bypass",
    "plain_vi": "Lỗ hổng nằm ở Barracuda Email Security Gateway (thiết bị lọc email), ở khâu kiểm tra đăng nhập. Kẻ xấu không cần tài khoản, đi đường vòng để gọi chức năng nhập cấu hình và nạp một bản cấu hình giả mạo vào thiết bị.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-116606",
-   "epss": 0.7709,
-   "epss_pct": 99.6
+   "epss": 0.734,
+   "epss_pct": 99.5
   },
   {
    "cve": "CVE-2026-111793",
@@ -1699,8 +1699,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": "Lỗ hổng nằm ở công cụ chuyển đổi file media đi kèm hộp thư webmail của Openwave. Người dùng đã đăng nhập, nếu đi đường vòng ngoài giao diện webmail, có thể bắt hệ thống xử lý và chuyển đổi cả những loại tài liệu vốn không được phép.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-111793",
-   "epss": 0.0132,
-   "epss_pct": 72.5
+   "epss": 0.0138,
+   "epss_pct": 73.7
   },
   {
    "cve": "CVE-2026-111560",
@@ -1716,7 +1716,7 @@
    "impact_en": "Remote code execution",
    "plain_vi": "Lỗ hổng nằm ở nhiều thiết bị bảo mật của Barracuda (lọc email, tường lửa web, cân bằng tải, lưu trữ email...). Kẻ xấu chèn được lệnh của hệ điều hành vào dữ liệu gửi lên, khiến thiết bị thực thi lệnh đó.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-111560",
-   "epss": 0.6646,
+   "epss": 0.6632,
    "epss_pct": 99.3
   },
   {
@@ -1733,8 +1733,8 @@
    "impact_en": "Privilege escalation",
    "plain_vi": "Lỗ hổng nằm ở IBM Aspera Faspex (phần mềm truyền file tốc độ cao), ở khâu phân quyền người dùng. Người dùng đã đăng nhập gửi một tin nhắn được chế sẵn là vượt qua được bước kiểm tra quyền, tự nâng quyền của mình lên cao hơn mức được phép.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-123218",
-   "epss": 0.0101,
-   "epss_pct": 65.1
+   "epss": 0.0106,
+   "epss_pct": 66.4
   },
   {
    "cve": "CVE-2026-123158",
@@ -1750,7 +1750,7 @@
    "impact_en": "Authentication bypass",
    "plain_vi": "Lỗ hổng nằm ở OpenSSH (công cụ đăng nhập vào máy chủ từ xa) khi chạy trên Linux. Do chương trình xử lý sai một mã kết quả trả về, kẻ xấu có thể qua mặt được bước kiểm tra đăng nhập.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-123158",
-   "epss": 0.8963,
+   "epss": 0.9153,
    "epss_pct": 99.8,
    "match": {
     "type": "server-version",
@@ -1776,7 +1776,7 @@
    "impact_en": "Actively exploited",
    "plain_vi": "Lỗ hổng nằm ở FreeSWITCH (phần mềm tổng đài điện thoại qua mạng). Kẻ xấu chèn được mã độc để xem trộm cấu hình và thông tin đăng nhập, điều khiển các cuộc gọi tùy ý và chạy lệnh trên hệ thống.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-116779",
-   "epss": 0.4369,
+   "epss": 0.4514,
    "epss_pct": 98.8
   },
   {
@@ -1793,8 +1793,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": "Lỗ hổng nằm ở GPUStack (phần mềm quản lý cụm máy chạy AI), ở khâu kiểm tra đăng nhập. Kẻ xấu không cần tài khoản vẫn vào được với quyền quản trị: sửa người dùng và mô hình AI, tự tạo khóa truy cập quản trị dùng lâu dài, và xem được bí mật của các máy con lẫn của nhà cung cấp đám mây.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-102895",
-   "epss": 0.2014,
-   "epss_pct": 97.6
+   "epss": 0.2177,
+   "epss_pct": 97.8
   },
   {
    "cve": "CVE-2026-19868",
@@ -1810,8 +1810,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": "Lỗ hổng nằm ở SonicOS SSLVPN (cổng kết nối làm việc từ xa của tường lửa SonicWall): hệ thống chỉ kiểm tra một lớp xác thực duy nhất. Người có thông tin đăng nhập của một cách đăng nhập khác có thể vòng qua lớp kiểm soát đăng nhập tập trung (SAML) của công ty.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-19868",
-   "epss": 0.0804,
-   "epss_pct": 95.1
+   "epss": 0.0862,
+   "epss_pct": 95.4
   },
   {
    "cve": "CVE-2024-27834",
@@ -1827,8 +1827,8 @@
    "impact_en": "Authentication bypass",
    "plain_vi": "Lỗ hổng nằm ở cơ chế xác thực của các hệ điều hành Apple (iOS, macOS, Safari, tvOS, watchOS). Kẻ xấu đã đọc và ghi được dữ liệu trong máy có thể vượt qua một lớp khóa bảo vệ quan trọng của hệ thống (pointer authentication, cơ chế chống giả mạo địa chỉ trong bộ nhớ).",
    "link": "https://www.cve.org/CVERecord?id=CVE-2024-27834",
-   "epss": 0.0103,
-   "epss_pct": 65.6
+   "epss": 0.0121,
+   "epss_pct": 70.3
   }
  ],
  "incidents": [
@@ -1845,20 +1845,6 @@
    "title_vi": "Quantum CatDV (CVE-2026-156441): có báo cáo đang bị khai thác ngoài thực tế",
    "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-156441 (Quantum CatDV Server Missing Authentication for Critical Function Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
    "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-156441 (Quantum CatDV Server Missing Authentication for Critical Function Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
-  },
-  {
-   "date": "2026-12-24",
-   "source_name": "SecurityAffairs",
-   "source_url": "https://securityaffairs.com/206312/security/u-s-cisa-adds-quantum-catdv-server-and-six-apart-movable-type-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-   "also_sources": [],
-   "cve": "CVE-2026-125615",
-   "auto": true,
-   "tag_en": "Exploitation reported",
-   "tag_vi": "Có báo cáo khai thác",
-   "title_en": "Six Apart Movable Type (CVE-2026-125615): exploitation in the wild reported",
-   "title_vi": "Six Apart Movable Type (CVE-2026-125615): có báo cáo đang bị khai thác ngoài thực tế",
-   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-125615 (Six Apart Movable Type OS Command Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
-   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-125615 (Six Apart Movable Type OS Command Injection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
   },
   {
    "date": "2026-12-22",
@@ -2283,17 +2269,6 @@
    "epss": 0.943,
    "epss_pct": 99.9,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-43500"
-  },
-  {
-   "cve": "CVE-2025-59528",
-   "title": "Flowise has Remote Code Execution vulnerability",
-   "desc": "Flowise is a drag & drop user interface to build a customized large language model flow. In version 3.0.5, Flowise is vulnerable to remote code execution. The CustomMCP node allows users to input configuration settings f",
-   "vendor": "FlowiseAI",
-   "product": "Flowise",
-   "published": "2025-09-22",
-   "epss": 0.9176,
-   "epss_pct": 99.8,
-   "link": "https://www.cve.org/CVERecord?id=CVE-2025-59528"
   },
   {
    "cve": "CVE-2026-123007",
