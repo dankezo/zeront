@@ -1,9 +1,9 @@
 {
  "schema": "zeront-coverage-proposal/1",
- "generated_at": "2026-12-28T11:54:13Z",
+ "generated_at": "2026-12-28T22:44:03Z",
  "generator": "tools/gen_coverage.py (NVD CPE -> feed match rules)",
  "scope": "all",
- "examined": 1872,
+ "examined": 1875,
  "rules_generated": 26,
  "rules": [
   {
@@ -44995,6 +44995,27 @@
    "reason_detail": "CPE products present but none are banner/generator visible: microsoft:azure_api_management"
   },
   {
+   "cve": "CVE-2026-139968",
+   "kev": {
+    "vendor": "Six Apart",
+    "product": "Movable Type",
+    "name": "Six Apart Movable Type Code Injection Vulnerability",
+    "added": "2026-12-28"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "sixapart:movable_type"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+    "cpe_products_seen_all_parts": [
+     "a:sixapart:movable_type"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: sixapart:movable_type"
+  },
+  {
    "cve": "CVE-2026-140097",
    "kev": {
     "vendor": "Vite",
@@ -45367,6 +45388,29 @@
    "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
   },
   {
+   "cve": "CVE-2026-152654",
+   "kev": {
+    "vendor": "SonicWall",
+    "product": "SMA1000 Appliances",
+    "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "added": "2026-12-28"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "sonicwall:sma8200v"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant s",
+    "cpe_products_seen_all_parts": [
+     "a:sonicwall:sma8200v",
+     "o:sonicwall:sma6210_firmware",
+     "o:sonicwall:sma7210_firmware"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: sonicwall:sma8200v"
+  },
+  {
    "cve": "CVE-2026-15409",
    "kev": {
     "vendor": "SonicWall",
@@ -45479,6 +45523,27 @@
    },
    "reason": "no-configurations",
    "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
+  },
+  {
+   "cve": "CVE-2026-155261",
+   "kev": {
+    "vendor": "Rocket Software",
+    "product": "Rocket Terminal Emulator",
+    "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+    "added": "2026-12-28"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "rocketsoftware:rocket_terminal_emulator"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "Rocket Terminal Emulator Web Edition (RTE Web)  allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versi",
+    "cpe_products_seen_all_parts": [
+     "a:rocketsoftware:rocket_terminal_emulator"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: rocketsoftware:rocket_terminal_emulator"
   },
   {
    "cve": "CVE-2026-156441",

@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Mon, 28 Dec 2026 11:54:13 +0000</lastBuildDate>
+ <lastBuildDate>Mon, 28 Dec 2026 22:44:03 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -25,6 +25,27 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-126187</guid>
    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
    <description>react-server-dom-webpack / parcel / turbopack on React 19.0.0 before fixes 19.0.9, 19.1.10, 19.2.9, 19.3.1 Fix: Upgrade the react-server-dom-* packages to the fixed release for your React branch. Confirmed affected sites in Vietnam (aggregate): 10.</description>
+  </item>
+  <item>
+   <title>CVE-2026-155261 - Rocket Software Rocket Terminal Emulator: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-155261</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-155261</guid>
+   <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establi</description>
+  </item>
+  <item>
+   <title>CVE-2026-152654 - SonicWall SMA1000 Appliances: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-152654</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-152654</guid>
+   <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+   <description>SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance </description>
+  </item>
+  <item>
+   <title>CVE-2026-139968 - Six Apart Movable Type: Six Apart Movable Type Code Injection Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-139968</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-139968</guid>
+   <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.</description>
   </item>
   <item>
    <title>CVE-2026-156442 - Quantum CatDV: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability</title>
@@ -704,27 +725,6 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-116779</guid>
    <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
    <description>Lỗ hổng nằm ở FreeSWITCH (phần mềm tổng đài điện thoại qua mạng). Kẻ xấu chèn được mã độc để xem trộm cấu hình và thông tin đăng nhập, điều khiển các cuộc gọi tùy ý và chạy lệnh trên hệ thống. SignalWire FreeSwitch contains a code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution.</description>
-  </item>
-  <item>
-   <title>CVE-2026-102895 - GPUStack GPUStack: GPUStack Improper Authentication Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-102895</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-102895</guid>
-   <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Lỗ hổng nằm ở GPUStack (phần mềm quản lý cụm máy chạy AI), ở khâu kiểm tra đăng nhập. Kẻ xấu không cần tài khoản vẫn vào được với quyền quản trị: sửa người dùng và mô hình AI, tự tạo khóa truy cập quản trị dùng lâu dài, và xem được bí mật của các máy con lẫn của nhà cung cấp đám mây. GPUStack contains an improper authentication vulnerability which could allow unauthenticated administrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker and cloud-provider secrets</description>
-  </item>
-  <item>
-   <title>CVE-2026-19868 - SonicWall SonicOS SSLVPN: SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-19868</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-19868</guid>
-   <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Lỗ hổng nằm ở SonicOS SSLVPN (cổng kết nối làm việc từ xa của tường lửa SonicWall): hệ thống chỉ kiểm tra một lớp xác thực duy nhất. Người có thông tin đăng nhập của một cách đăng nhập khác có thể vòng qua lớp kiểm soát đăng nhập tập trung (SAML) của công ty. SonicWall SonicOS SSLVPN contains a use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may al</description>
-  </item>
-  <item>
-   <title>CVE-2024-27834 - Apple Multiple Products: Apple Multiple Products Improper Authentication Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2024-27834</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2024-27834</guid>
-   <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Lỗ hổng nằm ở cơ chế xác thực của các hệ điều hành Apple (iOS, macOS, Safari, tvOS, watchOS). Kẻ xấu đã đọc và ghi được dữ liệu trong máy có thể vượt qua một lớp khóa bảo vệ quan trọng của hệ thống (pointer authentication, cơ chế chống giả mạo địa chỉ trong bộ nhớ). Apple iOS, iPadOS, macOS, Safari, tvOS and watchOS 10.5 contain an improper authentication vulnerability which could allow an attacker with arbitrary read and write capability to bypass pointer authentication.</description>
   </item>
   <item>
    <title>[Incident] Quantum CatDV (CVE-2026-156441): exploitation in the wild reported</title>

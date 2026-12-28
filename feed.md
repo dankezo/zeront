@@ -1,7 +1,7 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-28T11:54:13Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
-Websites tracked in Vietnam: 61169. KEV catalog total: 1867. New KEV this week: 6. Warnings sent: 808.
+Updated: 2026-12-28T22:44:03Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Websites tracked in Vietnam: 61169. KEV catalog total: 1870. New KEV this week: 9. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
 
@@ -17,12 +17,15 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1867. New KEV this week: 
 - Recorded in the 23 Nov 2026 morning scan. Exploitation conditions are narrow (only specific React Server Components data patterns) - each site needs individual checking.
 - Fix: Upgrade the react-server-dom-* packages to the fixed release for your React branch.
 
-## Newest 100 in CISA KEV (added 2026-11-04 to 2026-12-23)
+## Newest 100 in CISA KEV (added 2026-11-09 to 2026-12-28)
 
 | CVE | Flaw | Impact | CISA due | EPSS |
 |---|---|---|---|---|
-| [CVE-2026-156442](https://www.cve.org/CVERecord?id=CVE-2026-156442) | Quantum CatDV - Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability | Actively exploited | 2026-12-26 | 1% |
-| [CVE-2026-156441](https://www.cve.org/CVERecord?id=CVE-2026-156441) | Quantum CatDV - Quantum CatDV Server Missing Authentication for Critical Function Vulnerability | Authentication bypass | 2026-12-26 | 2% |
+| [CVE-2026-155261](https://www.cve.org/CVERecord?id=CVE-2026-155261) | Rocket Software Rocket Terminal Emulator - Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability | Authentication bypass | 2026-12-31 | 1% |
+| [CVE-2026-152654](https://www.cve.org/CVERecord?id=CVE-2026-152654) | SonicWall SMA1000 Appliances - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2026-12-31 | 2% |
+| [CVE-2026-139968](https://www.cve.org/CVERecord?id=CVE-2026-139968) | Six Apart Movable Type - Six Apart Movable Type Code Injection Vulnerability | Actively exploited | 2026-12-31 | 2% |
+| [CVE-2026-156442](https://www.cve.org/CVERecord?id=CVE-2026-156442) | Quantum CatDV - Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability | Actively exploited | 2026-12-26 | 2% |
+| [CVE-2026-156441](https://www.cve.org/CVERecord?id=CVE-2026-156441) | Quantum CatDV - Quantum CatDV Server Missing Authentication for Critical Function Vulnerability | Authentication bypass | 2026-12-26 | 3% |
 | [CVE-2026-144980](https://www.cve.org/CVERecord?id=CVE-2026-144980) | Six Apart Movable Type - Six Apart Movable Type Observable Discrepancy Vulnerability | Information disclosure | 2026-12-26 | 1% |
 | [CVE-2026-125615](https://www.cve.org/CVERecord?id=CVE-2026-125615) | Six Apart Movable Type - Six Apart Movable Type OS Command Injection Vulnerability | Remote code execution | 2026-12-26 | 82% |
 | [CVE-2026-145459](https://www.cve.org/CVERecord?id=CVE-2026-145459) | Apple iOS and iPadOS - Apple iOS and iPadOS SQL Injection Vulnerability | Remote code execution | 2026-12-25 | 2% |
@@ -118,9 +121,6 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1867. New KEV this week: 
 | [CVE-2026-123218](https://www.cve.org/CVERecord?id=CVE-2026-123218) | IBM Aspera Faspex - IBM Aspera Faspex Incorrect Authorization Vulnerability | Privilege escalation | 2026-11-12 | 1% |
 | [CVE-2026-123158](https://www.cve.org/CVERecord?id=CVE-2026-123158) | OpenBSD OpenSSH - OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability | Authentication bypass | 2026-11-12 | 92% |
 | [CVE-2026-116779](https://www.cve.org/CVERecord?id=CVE-2026-116779) | SignalWire FreeSwitch - SignalWire FreeSwitch Code Injection Vulnerability | Actively exploited | 2026-11-12 | 45% |
-| [CVE-2026-102895](https://www.cve.org/CVERecord?id=CVE-2026-102895) | GPUStack GPUStack - GPUStack Improper Authentication Vulnerability | Remote code execution | 2026-11-12 | 22% |
-| [CVE-2026-19868](https://www.cve.org/CVERecord?id=CVE-2026-19868) | SonicWall SonicOS SSLVPN - SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability | Actively exploited | 2026-11-20 | 9% |
-| [CVE-2024-27834](https://www.cve.org/CVERecord?id=CVE-2024-27834) | Apple Multiple Products - Apple Multiple Products Improper Authentication Vulnerability | Authentication bypass | 2026-11-18 | 1% |
 
 ## Auto-derived match rules (from NVD data)
 
