@@ -1,6 +1,6 @@
 {
  "schema": "zeront-feed/2",
- "generated_at": "2026-12-29T04:43:47Z",
+ "generated_at": "2026-12-29T13:43:24Z",
  "generator": "zeront (by SecuScan)",
  "kev_source": "live",
  "kev_catalog_released": "2026-12-28T18:50:03.3861Z",
@@ -1832,6 +1832,20 @@
   }
  ],
  "incidents": [
+  {
+   "date": "2026-12-29",
+   "source_name": "SecurityAffairs",
+   "source_url": "https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+   "also_sources": [],
+   "cve": "CVE-2026-139968",
+   "auto": true,
+   "tag_en": "Exploitation reported",
+   "tag_vi": "Có báo cáo khai thác",
+   "title_en": "Six Apart Movable Type (CVE-2026-139968): exploitation in the wild reported",
+   "title_vi": "Six Apart Movable Type (CVE-2026-139968): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-139968 (Six Apart Movable Type Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-139968 (Six Apart Movable Type Code Injection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
   {
    "date": "2026-12-24",
    "source_name": "The Hacker News",

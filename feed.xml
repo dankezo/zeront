@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Tue, 29 Dec 2026 04:43:47 +0000</lastBuildDate>
+ <lastBuildDate>Tue, 29 Dec 2026 13:43:24 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -725,6 +725,13 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-116779</guid>
    <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
    <description>Lỗ hổng nằm ở FreeSWITCH (phần mềm tổng đài điện thoại qua mạng). Kẻ xấu chèn được mã độc để xem trộm cấu hình và thông tin đăng nhập, điều khiển các cuộc gọi tùy ý và chạy lệnh trên hệ thống. SignalWire FreeSwitch contains a code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution.</description>
+  </item>
+  <item>
+   <title>[Incident] Six Apart Movable Type (CVE-2026-139968): exploitation in the wild reported</title>
+   <link>https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html</link>
+   <guid>https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html</guid>
+   <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-139968 (Six Apart Movable Type Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] Quantum CatDV (CVE-2026-156441): exploitation in the wild reported</title>
