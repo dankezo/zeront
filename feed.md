@@ -1,7 +1,7 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-29T13:43:24Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
-Websites tracked in Vietnam: 61169. KEV catalog total: 1870. New KEV this week: 9. Warnings sent: 808.
+Updated: 2026-12-29T21:21:25Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Websites tracked in Vietnam: 61169. KEV catalog total: 1874. New KEV this week: 13. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
 
@@ -17,13 +17,17 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1870. New KEV this week: 
 - Recorded in the 23 Nov 2026 morning scan. Exploitation conditions are narrow (only specific React Server Components data patterns) - each site needs individual checking.
 - Fix: Upgrade the react-server-dom-* packages to the fixed release for your React branch.
 
-## Newest 100 in CISA KEV (added 2026-11-09 to 2026-12-28)
+## Newest 100 in CISA KEV (added 2026-11-10 to 2026-12-29)
 
 | CVE | Flaw | Impact | CISA due | EPSS |
 |---|---|---|---|---|
+| [CVE-2026-52728](https://www.cve.org/CVERecord?id=CVE-2026-52728) | pluginsGLPI GenericObject - pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability | Remote code execution | 2027-01-01 | 1% |
+| [CVE-2026-161211](https://www.cve.org/CVERecord?id=CVE-2026-161211) | Validator Nu.Validator - Validator Nu.Validator Improper Control of Generation of Code Vulnerability | Actively exploited | 2027-01-01 | 3% |
+| [CVE-2026-149358](https://www.cve.org/CVERecord?id=CVE-2026-149358) | CAREL boss Supervisors - CAREL boss Supervisors Use of Weak Credentials Vulnerability | Actively exploited | 2027-01-01 | - |
+| [CVE-2020-15175](https://www.cve.org/CVERecord?id=CVE-2020-15175) | GLPI Project / Teclib GLPI - Teclib GLPI Files or Directories Accessible to External Parties Vulnerability | Actively exploited | 2027-01-01 | 70% |
 | [CVE-2026-155261](https://www.cve.org/CVERecord?id=CVE-2026-155261) | Rocket Software Rocket Terminal Emulator - Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability | Authentication bypass | 2026-12-31 | 1% |
-| [CVE-2026-152654](https://www.cve.org/CVERecord?id=CVE-2026-152654) | SonicWall SMA1000 Appliances - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2026-12-31 | 2% |
-| [CVE-2026-139968](https://www.cve.org/CVERecord?id=CVE-2026-139968) | Six Apart Movable Type - Six Apart Movable Type Code Injection Vulnerability | Actively exploited | 2026-12-31 | 2% |
+| [CVE-2026-152654](https://www.cve.org/CVERecord?id=CVE-2026-152654) | SonicWall SMA1000 Appliances - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2026-12-31 | 3% |
+| [CVE-2026-139968](https://www.cve.org/CVERecord?id=CVE-2026-139968) | Six Apart Movable Type - Six Apart Movable Type Code Injection Vulnerability | Actively exploited | 2026-12-31 | 9% |
 | [CVE-2026-156442](https://www.cve.org/CVERecord?id=CVE-2026-156442) | Quantum CatDV - Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability | Actively exploited | 2026-12-26 | 2% |
 | [CVE-2026-156441](https://www.cve.org/CVERecord?id=CVE-2026-156441) | Quantum CatDV - Quantum CatDV Server Missing Authentication for Critical Function Vulnerability | Authentication bypass | 2026-12-26 | 3% |
 | [CVE-2026-144980](https://www.cve.org/CVERecord?id=CVE-2026-144980) | Six Apart Movable Type - Six Apart Movable Type Observable Discrepancy Vulnerability | Information disclosure | 2026-12-26 | 1% |
@@ -70,7 +74,7 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1870. New KEV this week: 
 | [CVE-2026-140097](https://www.cve.org/CVERecord?id=CVE-2026-140097) | Vite Vite - Vite Improper Encoding or Escaping of Output Vulnerability | Remote code execution | 2026-12-14 | 59% |
 | [CVE-2026-147577](https://www.cve.org/CVERecord?id=CVE-2026-147577) | Fortinet FortiAnalyzer and FortiManager - Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability | Authentication bypass | 2026-12-13 | 12% |
 | [CVE-2026-136858](https://www.cve.org/CVERecord?id=CVE-2026-136858) | JetBrains TeamCity - JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability | Actively exploited | 2026-12-13 | 70% |
-| [CVE-2026-105519](https://www.cve.org/CVERecord?id=CVE-2026-105519) | Microsoft Windows - Microsoft Windows Improper Resolution of Path Equivalence Vulnerability | Actively exploited | 2026-12-13 | 100% |
+| [CVE-2026-105519](https://www.cve.org/CVERecord?id=CVE-2026-105519) | Microsoft Windows - Microsoft Windows Improper Resolution of Path Equivalence Vulnerability | Actively exploited | 2026-12-13 | 99% |
 | [CVE-2026-0342](https://www.cve.org/CVERecord?id=CVE-2026-0342) | Palo Alto Networks PAN-OS - Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability | Actively exploited | 2026-12-24 | 5% |
 | [CVE-2026-52910](https://www.cve.org/CVERecord?id=CVE-2026-52910) | Linux Kernel - Linux Kernel BPF Reuseport Race Condition Vulnerability | Remote code execution | 2026-12-12 | 1% |
 | [CVE-2026-23871](https://www.cve.org/CVERecord?id=CVE-2026-23871) | Meta Platforms WhatsApp - Meta Platforms WhatsApp Improper Input Validation Vulnerability | Actively exploited | 2026-12-23 | 3% |
@@ -106,7 +110,7 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1870. New KEV this week: 
 | [CVE-2026-123890](https://www.cve.org/CVERecord?id=CVE-2026-123890) | Broadcom VMware vCenter - VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2026-11-23 | 75% |
 | [CVE-2025-42884](https://www.cve.org/CVERecord?id=CVE-2025-42884) | SAP NetWeaver - SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability | Query injection | 2026-11-23 | 1% |
 | [CVE-2026-90817](https://www.cve.org/CVERecord?id=CVE-2026-90817) | Vanderbilt University Research Electronic Data Capture (REDCap) - Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability | Remote code execution | 2026-11-21 | 52% |
-| [CVE-2026-90436](https://www.cve.org/CVERecord?id=CVE-2026-90436) | Apache Axis - Apache Axis Unsafe Reflection Vulnerability | Remote code execution | 2026-11-21 | 72% |
+| [CVE-2026-90436](https://www.cve.org/CVERecord?id=CVE-2026-90436) | Apache Axis - Apache Axis Unsafe Reflection Vulnerability | Remote code execution | 2026-11-21 | 99% |
 | [CVE-2026-40217](https://www.cve.org/CVERecord?id=CVE-2026-40217) | BerriAI LiteLLM - BerriAI LiteLLM Unprotected Alternate Channel Vulnerability | Remote code execution | 2026-12-02 | 97% |
 | [CVE-2024-10441](https://www.cve.org/CVERecord?id=CVE-2024-10441) | Synology DiskStation Manager (DSM) - Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability | Remote code execution | 2026-11-21 | 3% |
 | [CVE-2026-115731](https://www.cve.org/CVERecord?id=CVE-2026-115731) | Perforce Puppet Enterprise - Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability | Remote code execution | 2026-12-01 | 12% |
@@ -117,14 +121,10 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1870. New KEV this week: 
 | [CVE-2026-124194](https://www.cve.org/CVERecord?id=CVE-2026-124194) | Microsoft Office - Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability | Actively exploited | 2026-11-24 | 28% |
 | [CVE-2026-116606](https://www.cve.org/CVERecord?id=CVE-2026-116606) | Barracuda Networks Barracuda Email Security Gateway (ESG) - Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2026-11-13 | 73% |
 | [CVE-2026-111793](https://www.cve.org/CVERecord?id=CVE-2026-111793) | Openwave Messaging Limited Webtop Media Transcoder - Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability | Actively exploited | 2026-11-24 | 1% |
-| [CVE-2026-111560](https://www.cve.org/CVERecord?id=CVE-2026-111560) | Barracuda Networks Multiple Products - Barracuda Networks Multiple Products OS Command Injection Vulnerability | Remote code execution | 2026-11-13 | 66% |
-| [CVE-2026-123218](https://www.cve.org/CVERecord?id=CVE-2026-123218) | IBM Aspera Faspex - IBM Aspera Faspex Incorrect Authorization Vulnerability | Privilege escalation | 2026-11-12 | 1% |
-| [CVE-2026-123158](https://www.cve.org/CVERecord?id=CVE-2026-123158) | OpenBSD OpenSSH - OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability | Authentication bypass | 2026-11-12 | 92% |
-| [CVE-2026-116779](https://www.cve.org/CVERecord?id=CVE-2026-116779) | SignalWire FreeSwitch - SignalWire FreeSwitch Code Injection Vulnerability | Actively exploited | 2026-11-12 | 45% |
 
 ## Auto-derived match rules (from NVD data)
 
-19 more KEV flaws carry machine match rules derived from NVD CPE data; rules for CVEs inside the recent window above are attached inline to those kev_recent entries instead. A version inside a rule's range fits the affected range - it is not by itself proof the flaw is exploitable. These rules carry no Vietnam affected count.
+20 more KEV flaws carry machine match rules derived from NVD CPE data; rules for CVEs inside the recent window above are attached inline to those kev_recent entries instead. A version inside a rule's range fits the affected range - it is not by itself proof the flaw is exploitable. These rules carry no Vietnam affected count.
 
 | CVE | Product | Affected range |
 |---|---|---|
@@ -143,6 +143,7 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1870. New KEV this week: 
 | CVE-2021-42013 | Apache | =2.4.49; =2.4.50 |
 | CVE-2024-38475 | Apache | >=2.4.0 <2.4.60 |
 | CVE-2026-119977 | WordPress | >=4.7 <4.7.39; >=4.8 <4.8.34; >=4.9 <4.9.35; >=5.0 <5.0.31; >=5.1 <5.1.28; >=5.2 <5.2.30; >=5.3 <5.3.27; >=5.4 <5.4.25; >=5.5 <5.5.24; >=5.6 <5.6.23; >=5.7 <5.7.21; >=5.8 <5.8.19; >=5.9 <5.9.20; >=6.0 <6.0.18; >=6.1 <6.1.16; >=6.2 <6.2.15; >=6.3 <6.3.14; >=6.4 <6.4.14; >=6.5 <6.5.14; >=6.6 <6.6.11; >=6.7 <6.7.11; >=6.8 <6.8.12; >=6.9 <6.9.11; >=7.0 <7.0.8; >=7.1 <7.1.4 |
+| CVE-2026-123158 | OpenSSH | <=10.6 |
 | CVE-2026-60137 | WordPress | >=6.8 <6.8.6; >=6.9 <6.9.5; >=7.0 <7.0.2 |
 | CVE-2026-63030 | WordPress | >=6.9 <6.9.5; >=7.0 <7.0.2 |
 | CVE-2026-87902 | WordPress | <4.7.37; >=4.8 <4.8.32; >=4.9 <4.9.33; >=5.0 <5.0.29; >=5.1 <5.1.26; >=5.2 <5.2.28; >=5.3 <5.3.25; >=5.4 <5.4.23; >=5.5 <5.5.22; >=5.6 <5.6.21; >=5.7 <5.7.19; >=5.8 <5.8.17; >=5.9 <5.9.18; >=6.0 <6.0.16; >=6.1 <6.1.14; >=6.2 <6.2.13; >=6.3 <6.3.12; >=6.4 <6.4.12; >=6.5 <6.5.12; >=6.6 <6.6.9; >=6.7 <6.7.9; >=6.8 <6.8.10; >=6.9 <6.9.9; >=7.0 <7.0.6; >=7.1 <7.1.2 |

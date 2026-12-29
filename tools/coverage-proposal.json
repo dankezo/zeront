@@ -1,9 +1,9 @@
 {
  "schema": "zeront-coverage-proposal/1",
- "generated_at": "2026-12-29T13:43:24Z",
+ "generated_at": "2026-12-29T21:21:25Z",
  "generator": "tools/gen_coverage.py (NVD CPE -> feed match rules)",
  "scope": "all",
- "examined": 1875,
+ "examined": 1879,
  "rules_generated": 26,
  "rules": [
   {
@@ -17043,6 +17043,27 @@
    },
    "reason": "no-application-cpe",
    "reason_detail": "CPEs are OS/hardware parts only, no application CPE: o:sophos:xg_firewall_firmware"
+  },
+  {
+   "cve": "CVE-2020-15175",
+   "kev": {
+    "vendor": "GLPI Project / Teclib",
+    "product": "GLPI",
+    "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+    "added": "2026-12-29"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "glpi-project:glpi"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "In GLPI before version 9.5.2, the `​pluginimage.send.php​` endpoint allows a user to specify an image from a plugin. The parameters can be maliciously crafted to instead delete the .htaccess file for the files directory. Any user becomes able to read all the files and folders contained in “/files/”.",
+    "cpe_products_seen_all_parts": [
+     "a:glpi-project:glpi"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: glpi-project:glpi"
   },
   {
    "cve": "CVE-2020-15415",
@@ -45331,6 +45352,21 @@
    "reason_detail": "CPE products present but none are banner/generator visible: fortinet:fortianalyzer, fortinet:fortianalyzer_cloud, fortinet:fortimanager"
   },
   {
+   "cve": "CVE-2026-149358",
+   "kev": {
+    "vendor": "CAREL",
+    "product": "boss Supervisors",
+    "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+    "added": "2026-12-29"
+   },
+   "derivation": {
+    "cpe_products_seen": [],
+    "dropped": []
+   },
+   "reason": "no-nvd-record",
+   "reason_detail": "NVD API returned no record"
+  },
+  {
    "cve": "CVE-2026-151754",
    "kev": {
     "vendor": "Barracuda Networks",
@@ -45607,6 +45643,27 @@
    },
    "reason": "no-banner-product",
    "reason_detail": "CPE products present but none are banner/generator visible: ivanti:endpoint_manager"
+  },
+  {
+   "cve": "CVE-2026-161211",
+   "kev": {
+    "vendor": "Validator",
+    "product": "Nu.Validator",
+    "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+    "added": "2026-12-29"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "validator:the_nu_html_checker"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compil",
+    "cpe_products_seen_all_parts": [
+     "a:validator:the_nu_html_checker"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: validator:the_nu_html_checker"
   },
   {
    "cve": "CVE-2026-16232",
@@ -48628,6 +48685,27 @@
    },
    "reason": "no-application-cpe",
    "reason_detail": "CPEs are OS/hardware parts only, no application CPE: o:checkpoint:gaia_embedded, o:checkpoint:gaia_os"
+  },
+  {
+   "cve": "CVE-2026-52728",
+   "kev": {
+    "vendor": "pluginsGLPI",
+    "product": "GenericObject",
+    "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+    "added": "2026-12-29"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "glpi-project:genericobject"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission",
+    "cpe_products_seen_all_parts": [
+     "a:glpi-project:genericobject"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: glpi-project:genericobject"
   },
   {
    "cve": "CVE-2026-5281",

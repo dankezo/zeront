@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Tue, 29 Dec 2026 13:43:24 +0000</lastBuildDate>
+ <lastBuildDate>Tue, 29 Dec 2026 21:21:25 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -25,6 +25,34 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-126187</guid>
    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
    <description>react-server-dom-webpack / parcel / turbopack on React 19.0.0 before fixes 19.0.9, 19.1.10, 19.2.9, 19.3.1 Fix: Upgrade the react-server-dom-* packages to the fixed release for your React branch. Confirmed affected sites in Vietnam (aggregate): 10.</description>
+  </item>
+  <item>
+   <title>CVE-2026-52728 - pluginsGLPI GenericObject: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-52728</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-52728</guid>
+   <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+   <description>pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale fi</description>
+  </item>
+  <item>
+   <title>CVE-2026-161211 - Validator Nu.Validator: Validator Nu.Validator Improper Control of Generation of Code Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-161211</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-161211</guid>
+   <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary comman</description>
+  </item>
+  <item>
+   <title>CVE-2026-149358 - CAREL boss Supervisors: CAREL boss Supervisors Use of Weak Credentials Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-149358</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-149358</guid>
+   <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+   <description>CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can p</description>
+  </item>
+  <item>
+   <title>CVE-2020-15175 - GLPI Project / Teclib GLPI: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2020-15175</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2020-15175</guid>
+   <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's</description>
   </item>
   <item>
    <title>CVE-2026-155261 - Rocket Software Rocket Terminal Emulator: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability</title>
@@ -697,34 +725,6 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-111793</guid>
    <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
    <description>Lỗ hổng nằm ở công cụ chuyển đổi file media đi kèm hộp thư webmail của Openwave. Người dùng đã đăng nhập, nếu đi đường vòng ngoài giao diện webmail, có thể bắt hệ thống xử lý và chuyển đổi cả những loại tài liệu vốn không được phép. Openwave Messaging Limited Webtop Media Transcoder contains an incorrect resource transfer between spheres vulnerability that may allow an authenticated user to process and convert unintended document types if bypassing the Webmail experien</description>
-  </item>
-  <item>
-   <title>CVE-2026-111560 - Barracuda Networks Multiple Products: Barracuda Networks Multiple Products OS Command Injection Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-111560</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-111560</guid>
-   <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Lỗ hổng nằm ở nhiều thiết bị bảo mật của Barracuda (lọc email, tường lửa web, cân bằng tải, lưu trữ email...). Kẻ xấu chèn được lệnh của hệ điều hành vào dữ liệu gửi lên, khiến thiết bị thực thi lệnh đó. Barracuda Networks Email Security Gateway (ESG), Load Balancer, Application Delivery Controller (ADC), Message Archiver (BMA), WAF Control Center (WCC), Web Application Firewall (WAF), and Web Security Gateway (WSG) contain an OS command in</description>
-  </item>
-  <item>
-   <title>CVE-2026-123218 - IBM Aspera Faspex: IBM Aspera Faspex Incorrect Authorization Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-123218</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-123218</guid>
-   <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Lỗ hổng nằm ở IBM Aspera Faspex (phần mềm truyền file tốc độ cao), ở khâu phân quyền người dùng. Người dùng đã đăng nhập gửi một tin nhắn được chế sẵn là vượt qua được bước kiểm tra quyền, tự nâng quyền của mình lên cao hơn mức được phép. IBM Aspera Faspex contains an incorrect authorization vulnerability that could allow an authenticated user to craft a specific message to bypass authorization, causing privilege escalations.</description>
-  </item>
-  <item>
-   <title>CVE-2026-123158 - OpenBSD OpenSSH: OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-123158</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-123158</guid>
-   <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Lỗ hổng nằm ở OpenSSH (công cụ đăng nhập vào máy chủ từ xa) khi chạy trên Linux. Do chương trình xử lý sai một mã kết quả trả về, kẻ xấu có thể qua mặt được bước kiểm tra đăng nhập. OpenBSD OpenSSH on Linux contains an unexpected status code or return value vulnerability that could allow for authentication bypass.</description>
-  </item>
-  <item>
-   <title>CVE-2026-116779 - SignalWire FreeSwitch: SignalWire FreeSwitch Code Injection Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2026-116779</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2026-116779</guid>
-   <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Lỗ hổng nằm ở FreeSWITCH (phần mềm tổng đài điện thoại qua mạng). Kẻ xấu chèn được mã độc để xem trộm cấu hình và thông tin đăng nhập, điều khiển các cuộc gọi tùy ý và chạy lệnh trên hệ thống. SignalWire FreeSwitch contains a code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution.</description>
   </item>
   <item>
    <title>[Incident] Six Apart Movable Type (CVE-2026-139968): exploitation in the wild reported</title>
