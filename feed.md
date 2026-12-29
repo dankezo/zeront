@@ -1,6 +1,6 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-28T22:44:03Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Updated: 2026-12-29T04:43:47Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
 Websites tracked in Vietnam: 61169. KEV catalog total: 1870. New KEV this week: 9. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
@@ -163,10 +163,6 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 ### 2026-12-24 - Quantum CatDV (CVE-2026-156441): exploitation in the wild reported
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-156441 (Quantum CatDV Server Missing Authentication for Critical Function Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
-
-### 2026-12-22 - Apple iOS and iPadOS (CVE-2026-145459): exploitation in the wild reported
-- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-145459 (Apple iOS and iPadOS SQL Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
-- Source: [The Hacker News](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html)
 
 ### 2026-12-04 - Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems
 - Per the New York Times citing US officials, China-linked hackers used Artex - an open-source AI framework built for defence - to automate intrusions into CIA, FBI and US Department of Agriculture systems. The FBI warned about Artex on Nov 13; the extent of the breaches is still unclear.
