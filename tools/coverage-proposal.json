@@ -1,6 +1,6 @@
 {
  "schema": "zeront-coverage-proposal/1",
- "generated_at": "2026-12-30T17:48:10Z",
+ "generated_at": "2026-12-30T23:48:04Z",
  "generator": "tools/gen_coverage.py (NVD CPE -> feed match rules)",
  "scope": "all",
  "examined": 1887,
@@ -43867,10 +43867,12 @@
     "cpe_products_seen": [],
     "dropped": [],
     "nvd_description_excerpt": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
-    "cpe_products_seen_all_parts": []
+    "cpe_products_seen_all_parts": [
+     "o:trellix:endpoint_security_hx_server"
+    ]
    },
-   "reason": "no-configurations",
-   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
+   "reason": "no-application-cpe",
+   "reason_detail": "CPEs are OS/hardware parts only, no application CPE: o:trellix:endpoint_security_hx_server"
   },
   {
    "cve": "CVE-2026-107105",
@@ -43884,10 +43886,12 @@
     "cpe_products_seen": [],
     "dropped": [],
     "nvd_description_excerpt": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
-    "cpe_products_seen_all_parts": []
+    "cpe_products_seen_all_parts": [
+     "o:trellix:endpoint_security_hx_server"
+    ]
    },
-   "reason": "no-configurations",
-   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
+   "reason": "no-application-cpe",
+   "reason_detail": "CPEs are OS/hardware parts only, no application CPE: o:trellix:endpoint_security_hx_server"
   },
   {
    "cve": "CVE-2026-109618",
@@ -44977,10 +44981,12 @@
     "cpe_products_seen": [],
     "dropped": [],
     "nvd_description_excerpt": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
-    "cpe_products_seen_all_parts": []
+    "cpe_products_seen_all_parts": [
+     "o:trellix:endpoint_security_hx_server"
+    ]
    },
-   "reason": "no-configurations",
-   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
+   "reason": "no-application-cpe",
+   "reason_detail": "CPEs are OS/hardware parts only, no application CPE: o:trellix:endpoint_security_hx_server"
   },
   {
    "cve": "CVE-2026-134624",
@@ -45426,13 +45432,23 @@
     "added": "2026-12-30"
    },
    "derivation": {
-    "cpe_products_seen": [],
+    "cpe_products_seen": [
+     "vmware:cloud_foundation",
+     "vmware:telco_cloud_infrastructure",
+     "vmware:telco_cloud_platform",
+     "vmware:vcenter_server"
+    ],
     "dropped": [],
     "nvd_description_excerpt": "VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow. A malicious actor with network access to vCenter and administrative privileges may be able to run arbitrary commands on vCenter.\nVMware vCenter 9.1.x.x: fixed in 9.1.2.0100\nVMware vCenter 9.0.x.x: affe",
-    "cpe_products_seen_all_parts": []
+    "cpe_products_seen_all_parts": [
+     "a:vmware:cloud_foundation",
+     "a:vmware:telco_cloud_infrastructure",
+     "a:vmware:telco_cloud_platform",
+     "a:vmware:vcenter_server"
+    ]
    },
-   "reason": "no-configurations",
-   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: vmware:cloud_foundation, vmware:telco_cloud_infrastructure, vmware:telco_cloud_platform, vmware:vcenter_server"
   },
   {
    "cve": "CVE-2026-151754",
@@ -45721,13 +45737,19 @@
     "added": "2026-12-30"
    },
    "derivation": {
-    "cpe_products_seen": [],
+    "cpe_products_seen": [
+     "papercut:papercut_mf",
+     "papercut:papercut_ng"
+    ],
     "dropped": [],
     "nvd_description_excerpt": "An external API in PaperCut MF/NG doesn’t enforce all permission checks.\nThis can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.",
-    "cpe_products_seen_all_parts": []
+    "cpe_products_seen_all_parts": [
+     "a:papercut:papercut_mf",
+     "a:papercut:papercut_ng"
+    ]
    },
-   "reason": "no-configurations",
-   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: papercut:papercut_mf, papercut:papercut_ng"
   },
   {
    "cve": "CVE-2026-160618",
@@ -45738,13 +45760,19 @@
     "added": "2026-12-30"
    },
    "derivation": {
-    "cpe_products_seen": [],
+    "cpe_products_seen": [
+     "papercut:papercut_mf",
+     "papercut:papercut_ng"
+    ],
     "dropped": [],
     "nvd_description_excerpt": "PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API.\nOn servers with a scan-to-folder action configured, this allows an attacker with privileged access and network access to the API to write files with attacker-controlled content ",
-    "cpe_products_seen_all_parts": []
+    "cpe_products_seen_all_parts": [
+     "a:papercut:papercut_mf",
+     "a:papercut:papercut_ng"
+    ]
    },
-   "reason": "no-configurations",
-   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: papercut:papercut_mf, papercut:papercut_ng"
   },
   {
    "cve": "CVE-2026-160619",
@@ -45755,13 +45783,19 @@
     "added": "2026-12-30"
    },
    "derivation": {
-    "cpe_products_seen": [],
+    "cpe_products_seen": [
+     "papercut:papercut_mf",
+     "papercut:papercut_ng"
+    ],
     "dropped": [],
     "nvd_description_excerpt": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.\nThis allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
-    "cpe_products_seen_all_parts": []
+    "cpe_products_seen_all_parts": [
+     "a:papercut:papercut_mf",
+     "a:papercut:papercut_ng"
+    ]
    },
-   "reason": "no-configurations",
-   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: papercut:papercut_mf, papercut:papercut_ng"
   },
   {
    "cve": "CVE-2026-161211",
@@ -50464,13 +50498,19 @@
     "added": "2026-12-30"
    },
    "derivation": {
-    "cpe_products_seen": [],
+    "cpe_products_seen": [
+     "papercut:papercut_mf",
+     "papercut:papercut_ng"
+    ],
     "dropped": [],
     "nvd_description_excerpt": "A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality.",
-    "cpe_products_seen_all_parts": []
+    "cpe_products_seen_all_parts": [
+     "a:papercut:papercut_mf",
+     "a:papercut:papercut_ng"
+    ]
    },
-   "reason": "no-configurations",
-   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: papercut:papercut_mf, papercut:papercut_ng"
   },
   {
    "cve": "CVE-2026-9586",
