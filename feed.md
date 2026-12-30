@@ -1,6 +1,6 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-30T01:59:25Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Updated: 2026-12-30T09:34:43Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
 Websites tracked in Vietnam: 61169. KEV catalog total: 1874. New KEV this week: 11. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
@@ -160,6 +160,10 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1874. New KEV this week: 
 ## Notable incidents & breaches (curated)
 
 Major public security incidents - breaches, supply-chain compromises and platform incidents. These are not CVEs and carry no Vietnam affected count.
+
+### 2026-12-30 - GLPI Project / Teclib GLPI (CVE-2020-15175): exploitation in the wild reported
+- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2020-15175 (Teclib GLPI Files or Directories Accessible to External Parties Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
+- Source: [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
 
 ### 2026-12-29 - Six Apart Movable Type (CVE-2026-139968): exploitation in the wild reported
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-139968 (Six Apart Movable Type Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.

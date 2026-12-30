@@ -1,6 +1,6 @@
 {
  "schema": "zeront-feed/2",
- "generated_at": "2026-12-30T01:59:25Z",
+ "generated_at": "2026-12-30T09:34:43Z",
  "generator": "zeront (by SecuScan)",
  "kev_source": "live",
  "kev_catalog_released": "2026-12-29T17:48:43.0698Z",
@@ -1823,6 +1823,20 @@
   }
  ],
  "incidents": [
+  {
+   "date": "2026-12-30",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "also_sources": [],
+   "cve": "CVE-2020-15175",
+   "auto": true,
+   "tag_en": "Active exploitation",
+   "tag_vi": "Đang bị khai thác",
+   "title_en": "GLPI Project / Teclib GLPI (CVE-2020-15175): exploitation in the wild reported",
+   "title_vi": "GLPI Project / Teclib GLPI (CVE-2020-15175): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2020-15175 (Teclib GLPI Files or Directories Accessible to External Parties Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2020-15175 (Teclib GLPI Files or Directories Accessible to External Parties Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
   {
    "date": "2026-12-29",
    "source_name": "SecurityAffairs",

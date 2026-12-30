@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Wed, 30 Dec 2026 01:59:25 +0000</lastBuildDate>
+ <lastBuildDate>Wed, 30 Dec 2026 09:34:43 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -725,6 +725,13 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-111793</guid>
    <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
    <description>Lỗ hổng nằm ở công cụ chuyển đổi file media đi kèm hộp thư webmail của Openwave. Người dùng đã đăng nhập, nếu đi đường vòng ngoài giao diện webmail, có thể bắt hệ thống xử lý và chuyển đổi cả những loại tài liệu vốn không được phép. Openwave Messaging Limited Webtop Media Transcoder contains an incorrect resource transfer between spheres vulnerability that may allow an authenticated user to process and convert unintended document types if bypassing the Webmail experien</description>
+  </item>
+  <item>
+   <title>[Incident] GLPI Project / Teclib GLPI (CVE-2020-15175): exploitation in the wild reported</title>
+   <link>https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html</link>
+   <guid>https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html</guid>
+   <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2020-15175 (Teclib GLPI Files or Directories Accessible to External Parties Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] Six Apart Movable Type (CVE-2026-139968): exploitation in the wild reported</title>
