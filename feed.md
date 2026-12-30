@@ -1,7 +1,7 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-30T09:34:43Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
-Websites tracked in Vietnam: 61169. KEV catalog total: 1874. New KEV this week: 11. Warnings sent: 808.
+Updated: 2026-12-30T17:48:10Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Websites tracked in Vietnam: 61169. KEV catalog total: 1882. New KEV this week: 19. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
 
@@ -17,15 +17,23 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1874. New KEV this week: 
 - Recorded in the 23 Nov 2026 morning scan. Exploitation conditions are narrow (only specific React Server Components data patterns) - each site needs individual checking.
 - Fix: Upgrade the react-server-dom-* packages to the fixed release for your React branch.
 
-## Newest 100 in CISA KEV (added 2026-11-10 to 2026-12-29)
+## Newest 100 in CISA KEV (added 2026-11-18 to 2026-12-30)
 
 | CVE | Flaw | Impact | CISA due | EPSS |
 |---|---|---|---|---|
-| [CVE-2026-52728](https://www.cve.org/CVERecord?id=CVE-2026-52728) | pluginsGLPI GenericObject - pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability | Remote code execution | 2027-01-01 | 1% |
-| [CVE-2026-161211](https://www.cve.org/CVERecord?id=CVE-2026-161211) | Validator Nu.Validator - Validator Nu.Validator Improper Control of Generation of Code Vulnerability | Actively exploited | 2027-01-01 | 3% |
+| [CVE-2026-94182](https://www.cve.org/CVERecord?id=CVE-2026-94182) | PaperCut PaperCut NG/MF - PaperCut NG/MF Weak Authentication Vulnerability | Actively exploited | 2027-01-02 | 1% |
+| [CVE-2026-160619](https://www.cve.org/CVERecord?id=CVE-2026-160619) | PaperCut MF - PaperCut MF Deserialization of Untrusted Data Vulnerability | Remote code execution | 2027-01-02 | 1% |
+| [CVE-2026-160618](https://www.cve.org/CVERecord?id=CVE-2026-160618) | PaperCut NG/MF - PaperCut MF External Control of File Name or Path Vulnerability | Actively exploited | 2027-01-13 | 1% |
+| [CVE-2026-160616](https://www.cve.org/CVERecord?id=CVE-2026-160616) | PaperCut PaperCut NG/MF - PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability | Actively exploited | 2027-01-13 | 1% |
+| [CVE-2026-149566](https://www.cve.org/CVERecord?id=CVE-2026-149566) | Broadcom VMware vCenter - Broadcom VMware vCenter OS Command Injection Vulnerability | Remote code execution | 2027-01-02 | 1% |
+| [CVE-2026-13403](https://www.cve.org/CVERecord?id=CVE-2026-13403) | Trellix Trellix HX Console - Trellix HX Console Server-Side Request Forgery Vulnerability | Server-side request forgery | 2027-01-02 | 1% |
+| [CVE-2026-107105](https://www.cve.org/CVERecord?id=CVE-2026-107105) | Trellix Trellix HX Console - Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2027-01-02 | 1% |
+| [CVE-2026-107101](https://www.cve.org/CVERecord?id=CVE-2026-107101) | Trellix Trellix HX Console - Trellix HX Console Authentication Bypass by Spoofing Vulnerability | Authentication bypass | 2027-01-02 | 1% |
+| [CVE-2026-52728](https://www.cve.org/CVERecord?id=CVE-2026-52728) | pluginsGLPI GenericObject - pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability | Remote code execution | 2027-01-01 | 2% |
+| [CVE-2026-161211](https://www.cve.org/CVERecord?id=CVE-2026-161211) | Validator Nu.Validator - Validator Nu.Validator Improper Control of Generation of Code Vulnerability | Actively exploited | 2027-01-01 | 6% |
 | [CVE-2026-149358](https://www.cve.org/CVERecord?id=CVE-2026-149358) | CAREL boss Supervisors - CAREL boss Supervisors Use of Weak Credentials Vulnerability | Actively exploited | 2027-01-01 | - |
 | [CVE-2020-15175](https://www.cve.org/CVERecord?id=CVE-2020-15175) | GLPI Project / Teclib GLPI - Teclib GLPI Files or Directories Accessible to External Parties Vulnerability | Actively exploited | 2027-01-01 | 70% |
-| [CVE-2026-155261](https://www.cve.org/CVERecord?id=CVE-2026-155261) | Rocket Software Rocket Terminal Emulator - Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability | Authentication bypass | 2026-12-31 | 1% |
+| [CVE-2026-155261](https://www.cve.org/CVERecord?id=CVE-2026-155261) | Rocket Software Rocket Terminal Emulator - Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability | Authentication bypass | 2026-12-31 | 2% |
 | [CVE-2026-152654](https://www.cve.org/CVERecord?id=CVE-2026-152654) | SonicWall SMA1000 Appliances - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2026-12-31 | 3% |
 | [CVE-2026-139968](https://www.cve.org/CVERecord?id=CVE-2026-139968) | Six Apart Movable Type - Six Apart Movable Type Code Injection Vulnerability | Actively exploited | 2026-12-31 | 9% |
 | [CVE-2026-156442](https://www.cve.org/CVERecord?id=CVE-2026-156442) | Quantum CatDV - Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability | Actively exploited | 2026-12-26 | 2% |
@@ -110,17 +118,9 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1874. New KEV this week: 
 | [CVE-2026-123890](https://www.cve.org/CVERecord?id=CVE-2026-123890) | Broadcom VMware vCenter - VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2026-11-23 | 75% |
 | [CVE-2025-42884](https://www.cve.org/CVERecord?id=CVE-2025-42884) | SAP NetWeaver - SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability | Query injection | 2026-11-23 | 1% |
 | [CVE-2026-90817](https://www.cve.org/CVERecord?id=CVE-2026-90817) | Vanderbilt University Research Electronic Data Capture (REDCap) - Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability | Remote code execution | 2026-11-21 | 52% |
-| [CVE-2026-90436](https://www.cve.org/CVERecord?id=CVE-2026-90436) | Apache Axis - Apache Axis Unsafe Reflection Vulnerability | Remote code execution | 2026-11-21 | 99% |
+| [CVE-2026-90436](https://www.cve.org/CVERecord?id=CVE-2026-90436) | Apache Axis - Apache Axis Unsafe Reflection Vulnerability | Remote code execution | 2026-11-21 | 100% |
 | [CVE-2026-40217](https://www.cve.org/CVERecord?id=CVE-2026-40217) | BerriAI LiteLLM - BerriAI LiteLLM Unprotected Alternate Channel Vulnerability | Remote code execution | 2026-12-02 | 97% |
 | [CVE-2024-10441](https://www.cve.org/CVERecord?id=CVE-2024-10441) | Synology DiskStation Manager (DSM) - Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability | Remote code execution | 2026-11-21 | 3% |
-| [CVE-2026-115731](https://www.cve.org/CVERecord?id=CVE-2026-115731) | Perforce Puppet Enterprise - Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability | Remote code execution | 2026-12-01 | 12% |
-| [CVE-2026-123039](https://www.cve.org/CVERecord?id=CVE-2026-123039) | Check Point Multiple Products - Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability | Actively exploited | 2026-11-16 | 3% |
-| [CVE-2026-114713](https://www.cve.org/CVERecord?id=CVE-2026-114713) | UnrealIRCd UnrealIRCd - UnrealIRCd Improper Neutralization of Delimiters Vulnerability | Actively exploited | 2026-11-16 | 11% |
-| [CVE-2026-20320](https://www.cve.org/CVERecord?id=CVE-2026-20320) | Cisco BroadWorks - Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability | Actively exploited | 2026-11-24 | 2% |
-| [CVE-2026-125350](https://www.cve.org/CVERecord?id=CVE-2026-125350) | Google Chromium - Google Chromium Use-After-Free Vulnerability | Remote code execution | 2026-11-24 | 6% |
-| [CVE-2026-124194](https://www.cve.org/CVERecord?id=CVE-2026-124194) | Microsoft Office - Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability | Actively exploited | 2026-11-24 | 28% |
-| [CVE-2026-116606](https://www.cve.org/CVERecord?id=CVE-2026-116606) | Barracuda Networks Barracuda Email Security Gateway (ESG) - Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2026-11-13 | 73% |
-| [CVE-2026-111793](https://www.cve.org/CVERecord?id=CVE-2026-111793) | Openwave Messaging Limited Webtop Media Transcoder - Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability | Actively exploited | 2026-11-24 | 1% |
 
 ## Auto-derived match rules (from NVD data)
 
@@ -153,7 +153,7 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1874. New KEV this week: 
 
 | CVE | Flaw | EPSS (30-day exploitation probability) |
 |---|---|---|
-| [CVE-2026-43284](https://www.cve.org/CVERecord?id=CVE-2026-43284) | Linux Linux - xfrm: esp: avoid in-place decrypt on shared skb frags | 99% |
+| [CVE-2026-43284](https://www.cve.org/CVERecord?id=CVE-2026-43284) | Linux Linux - xfrm: esp: avoid in-place decrypt on shared skb frags | 100% |
 | [CVE-2026-43500](https://www.cve.org/CVERecord?id=CVE-2026-43500) | Linux Linux - rxrpc: Also unshare DATA/RESPONSE packets when paged frags are present | 94% |
 | [CVE-2026-123007](https://www.cve.org/CVERecord?id=CVE-2026-123007) | F5 NGINX Plus - NGINX ngx_http_v2_module vulnerability | 91% |
 
@@ -168,6 +168,10 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 ### 2026-12-29 - Six Apart Movable Type (CVE-2026-139968): exploitation in the wild reported
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-139968 (Six Apart Movable Type Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [SecurityAffairs](https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
+
+### 2026-12-24 - Trellix Trellix HX Console (CVE-2026-107101): exploitation in the wild reported
+- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-107101 (Trellix HX Console Authentication Bypass by Spoofing Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
+- Source: [The Hacker News](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
 
 ### 2026-12-24 - Quantum CatDV (CVE-2026-156441): exploitation in the wild reported
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-156441 (Quantum CatDV Server Missing Authentication for Critical Function Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.

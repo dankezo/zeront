@@ -1,19 +1,19 @@
 {
  "schema": "zeront-feed/2",
- "generated_at": "2026-12-30T09:34:43Z",
+ "generated_at": "2026-12-30T17:48:10Z",
  "generator": "zeront (by SecuScan)",
  "kev_source": "live",
- "kev_catalog_released": "2026-12-29T17:48:43.0698Z",
+ "kev_catalog_released": "2026-12-30T15:51:05.4745Z",
  "data_policy": "Aggregates only. Individual websites are never named or scored in public data.",
  "stats": {
   "sites_tracked_vn": 61169,
   "warnings_sent": 808,
   "replies_received": 76,
-  "kev_total": 1874,
-  "kev_new_this_week": 11,
+  "kev_total": 1882,
+  "kev_new_this_week": 19,
   "kev_recent_count": 100,
-  "kev_recent_newest_added": "2026-12-29",
-  "kev_recent_oldest_added": "2026-11-10",
+  "kev_recent_newest_added": "2026-12-30",
+  "kev_recent_oldest_added": "2026-11-18",
   "aggregates_updated": "2026-11-23"
  },
  "featured": [
@@ -85,6 +85,142 @@
  ],
  "kev_recent": [
   {
+   "cve": "CVE-2026-94182",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality",
+   "impact_vi": "Đang bị khai thác thật",
+   "impact_en": "Actively exploited",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-94182",
+   "epss": 0.0076,
+   "epss_pct": 57.1
+  },
+  {
+   "cve": "CVE-2026-160619",
+   "vendor": "PaperCut",
+   "product": "MF",
+   "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+   "impact_vi": "Chiếm quyền chạy mã từ xa",
+   "impact_en": "Remote code execution",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-160619",
+   "epss": 0.0148,
+   "epss_pct": 75.5
+  },
+  {
+   "cve": "CVE-2026-160618",
+   "vendor": "PaperCut",
+   "product": "NG/MF",
+   "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-13",
+   "due_in_days": 14,
+   "ransomware": "Unknown",
+   "desc": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+   "impact_vi": "Đang bị khai thác thật",
+   "impact_en": "Actively exploited",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-160618",
+   "epss": 0.0061,
+   "epss_pct": 50.8
+  },
+  {
+   "cve": "CVE-2026-160616",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-13",
+   "due_in_days": 14,
+   "ransomware": "Unknown",
+   "desc": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+   "impact_vi": "Đang bị khai thác thật",
+   "impact_en": "Actively exploited",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-160616",
+   "epss": 0.0054,
+   "epss_pct": 46.7
+  },
+  {
+   "cve": "CVE-2026-149566",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter",
+   "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+   "impact_vi": "Chiếm quyền chạy mã từ xa",
+   "impact_en": "Remote code execution",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-149566",
+   "epss": 0.0126,
+   "epss_pct": 71.4
+  },
+  {
+   "cve": "CVE-2026-13403",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and perm",
+   "impact_vi": "Lừa máy chủ gọi vào mạng nội bộ",
+   "impact_en": "Server-side request forgery",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-13403",
+   "epss": 0.0068,
+   "epss_pct": 54.0
+  },
+  {
+   "cve": "CVE-2026-107105",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application au",
+   "impact_vi": "Vượt qua đăng nhập",
+   "impact_en": "Authentication bypass",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-107105",
+   "epss": 0.008,
+   "epss_pct": 58.4
+  },
+  {
+   "cve": "CVE-2026-107101",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protec",
+   "impact_vi": "Vượt qua đăng nhập",
+   "impact_en": "Authentication bypass",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-107101",
+   "epss": 0.0081,
+   "epss_pct": 58.7
+  },
+  {
    "cve": "CVE-2026-52728",
    "vendor": "pluginsGLPI",
    "product": "GenericObject",
@@ -98,8 +234,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-52728",
-   "epss": 0.0069,
-   "epss_pct": 54.2
+   "epss": 0.0211,
+   "epss_pct": 83.0
   },
   {
    "cve": "CVE-2026-161211",
@@ -115,8 +251,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-161211",
-   "epss": 0.0295,
-   "epss_pct": 88.0
+   "epss": 0.0626,
+   "epss_pct": 94.0
   },
   {
    "cve": "CVE-2026-149358",
@@ -149,7 +285,7 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2020-15175",
-   "epss": 0.6986,
+   "epss": 0.6975,
    "epss_pct": 99.4
   },
   {
@@ -166,8 +302,8 @@
    "impact_en": "Authentication bypass",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-155261",
-   "epss": 0.014,
-   "epss_pct": 74.1
+   "epss": 0.016,
+   "epss_pct": 77.3
   },
   {
    "cve": "CVE-2026-152654",
@@ -183,8 +319,8 @@
    "impact_en": "Authentication bypass",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-152654",
-   "epss": 0.0267,
-   "epss_pct": 86.6
+   "epss": 0.027,
+   "epss_pct": 86.9
   },
   {
    "cve": "CVE-2026-139968",
@@ -200,8 +336,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-139968",
-   "epss": 0.0881,
-   "epss_pct": 95.5
+   "epss": 0.0936,
+   "epss_pct": 95.7
   },
   {
    "cve": "CVE-2026-156442",
@@ -252,7 +388,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-144980",
    "epss": 0.013,
-   "epss_pct": 72.1
+   "epss_pct": 72.2
   },
   {
    "cve": "CVE-2026-125615",
@@ -286,7 +422,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-145459",
    "epss": 0.0184,
-   "epss_pct": 80.2
+   "epss_pct": 80.3
   },
   {
    "cve": "CVE-2026-138442",
@@ -337,7 +473,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-155112",
    "epss": 0.0313,
-   "epss_pct": 88.6
+   "epss_pct": 88.7
   },
   {
    "cve": "CVE-2026-155111",
@@ -405,7 +541,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-146888",
    "epss": 0.0384,
-   "epss_pct": 90.7
+   "epss_pct": 90.8
   },
   {
    "cve": "CVE-2026-146879",
@@ -422,7 +558,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-146879",
    "epss": 0.0138,
-   "epss_pct": 73.7
+   "epss_pct": 73.8
   },
   {
    "cve": "CVE-2026-146868",
@@ -524,7 +660,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-133146",
    "epss": 0.0287,
-   "epss_pct": 87.6
+   "epss_pct": 87.7
   },
   {
    "cve": "CVE-2026-86934",
@@ -591,8 +727,8 @@
    "impact_en": "Actively exploited",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-41225",
-   "epss": 0.0086,
-   "epss_pct": 60.4
+   "epss": 0.0088,
+   "epss_pct": 61.0
   },
   {
    "cve": "CVE-2026-145705",
@@ -822,7 +958,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2024-3157",
    "epss": 0.0189,
-   "epss_pct": 80.8
+   "epss_pct": 80.9
   },
   {
    "cve": "CVE-2024-25608",
@@ -975,7 +1111,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-147577",
    "epss": 0.1242,
-   "epss_pct": 96.4
+   "epss_pct": 96.5
   },
   {
    "cve": "CVE-2026-136858",
@@ -1077,7 +1213,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-145717",
    "epss": 0.2149,
-   "epss_pct": 97.7
+   "epss_pct": 97.8
   },
   {
    "cve": "CVE-2026-144435",
@@ -1128,7 +1264,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-131530",
    "epss": 0.1192,
-   "epss_pct": 96.3
+   "epss_pct": 96.4
   },
   {
    "cve": "CVE-2026-145693",
@@ -1213,7 +1349,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-125160",
    "epss": 0.0091,
-   "epss_pct": 61.9
+   "epss_pct": 62.0
   },
   {
    "cve": "CVE-2026-136716",
@@ -1465,7 +1601,7 @@
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-132224",
    "epss": 0.0122,
-   "epss_pct": 70.3
+   "epss_pct": 70.4
   },
   {
    "cve": "CVE-2026-132165",
@@ -1481,8 +1617,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": null,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-132165",
-   "epss": 0.9387,
-   "epss_pct": 99.8,
+   "epss": 0.9423,
+   "epss_pct": 99.9,
    "match": {
     "type": "server-version",
     "product": "Drupal",
@@ -1648,8 +1784,8 @@
    "impact_en": "Remote code execution",
    "plain_vi": "Lỗ hổng nằm ở Apache Axis (thư viện dùng để các hệ thống trao đổi dữ liệu với nhau). Kẻ xấu không cần đăng nhập, gửi một tin nhắn lỗi giả mạo là bắt hệ thống nạp và chạy mã theo ý mình.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-90436",
-   "epss": 0.9948,
-   "epss_pct": 99.9
+   "epss": 0.9969,
+   "epss_pct": 100.0
   },
   {
    "cve": "CVE-2026-40217",
@@ -1683,143 +1819,7 @@
    "plain_vi": "Lỗ hổng nằm trong phần mềm quản lý ổ lưu trữ mạng Synology, ở một tiến trình chạy nền của hệ thống. Kẻ xấu từ xa gửi dữ liệu giả mạo là chạy được lệnh tùy ý trên thiết bị lưu trữ.",
    "link": "https://www.cve.org/CVERecord?id=CVE-2024-10441",
    "epss": 0.0327,
-   "epss_pct": 89.1
-  },
-  {
-   "cve": "CVE-2026-115731",
-   "vendor": "Perforce",
-   "product": "Puppet Enterprise",
-   "name": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
-   "added": "2026-11-17",
-   "due": "2026-12-01",
-   "due_in_days": -29,
-   "ransomware": "Unknown",
-   "desc": "Perforce Puppet Enterprise contains a deserialization of untrusted data vulnerability in Puppet’s report-processing code that allows a client with any CA-signed agent certificate to execute arbitrary code on the Puppet Server as the service",
-   "impact_vi": "Chiếm máy chủ quản lý chính",
-   "impact_en": "Remote code execution",
-   "plain_vi": "Lỗ hổng nằm ở Puppet Enterprise (phần mềm quản lý cấu hình cho nhiều máy chủ), ở khâu xử lý báo cáo từ các máy con. Một máy con có chứng chỉ hợp lệ gửi dữ liệu giả mạo là chạy được lệnh trên máy chủ quản lý trung tâm.",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-115731",
-   "epss": 0.1227,
-   "epss_pct": 96.4
-  },
-  {
-   "cve": "CVE-2026-123039",
-   "vendor": "Check Point",
-   "product": "Multiple Products",
-   "name": "Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability",
-   "added": "2026-11-13",
-   "due": "2026-11-16",
-   "due_in_days": -44,
-   "ransomware": "Unknown",
-   "desc": "Check Point Firewall, Multi-Domain Security Management Server, Scalable Platforms, Security Gateway, and Security Management Server contain an incorrect permissions assignment for critical resources vulnerability when the Gaia OS DynamicCLI",
-   "impact_vi": "Vào phần không được phép",
-   "impact_en": "Actively exploited",
-   "plain_vi": "Lỗ hổng nằm ở nhiều sản phẩm tường lửa và quản lý bảo mật của Check Point: hệ thống cấp quyền sai cho những phần quan trọng vốn phải được bảo vệ chặt. Nhờ đó, kẻ xấu có thể chạm tới những phần mà bình thường không được phép truy cập.",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-123039",
-   "epss": 0.0327,
-   "epss_pct": 89.1
-  },
-  {
-   "cve": "CVE-2026-114713",
-   "vendor": "UnrealIRCd",
-   "product": "UnrealIRCd",
-   "name": "UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
-   "added": "2026-11-13",
-   "due": "2026-11-16",
-   "due_in_days": -44,
-   "ransomware": "Unknown",
-   "desc": "UnrealIRCd UnrealIRCd contains an improper neutralization of delimiters vulnerability that allows any user on a network with two or more linked servers to inject server-to-server commands that are executed with server authority.",
-   "impact_vi": "Chèn lệnh với quyền máy chủ",
-   "impact_en": "Actively exploited",
-   "plain_vi": "Lỗ hổng nằm ở UnrealIRCd (phần mềm chạy phòng chat IRC). Khi mạng chat có từ hai máy chủ liên kết trở lên, người dùng bình thường cũng chèn được lệnh vốn chỉ dành cho máy chủ, và lệnh đó được chạy với quyền của máy chủ.",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-114713",
-   "epss": 0.1065,
-   "epss_pct": 96.1
-  },
-  {
-   "cve": "CVE-2026-20320",
-   "vendor": "Cisco",
-   "product": "BroadWorks",
-   "name": "Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
-   "added": "2026-11-10",
-   "due": "2026-11-24",
-   "due_in_days": -36,
-   "ransomware": "Unknown",
-   "desc": "Cisco BroadWorks contains an improper restriction of XML external entity reference vulnerability that could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system.",
-   "impact_vi": "Đọc trộm thông tin cấu hình",
-   "impact_en": "Actively exploited",
-   "plain_vi": "Lỗ hổng nằm ở Cisco BroadWorks (hệ thống tổng đài điện thoại qua mạng), ở khâu đọc dữ liệu XML. Kẻ xấu không cần đăng nhập, gửi file XML giả mạo là đọc được thông tin cấu hình nhạy cảm của hệ thống.",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-20320",
-   "epss": 0.0207,
-   "epss_pct": 82.5
-  },
-  {
-   "cve": "CVE-2026-125350",
-   "vendor": "Google",
-   "product": "Chromium",
-   "name": "Google Chromium Use-After-Free Vulnerability",
-   "added": "2026-11-10",
-   "due": "2026-11-24",
-   "due_in_days": -36,
-   "ransomware": "Unknown",
-   "desc": "Google Chromium contains a use-after-free vulnerability in the XML component that could allow a remote attacker to execute arbitrary code inside the sandbox via a specially crafted webpage. This vulnerability could affect multiple web brows",
-   "impact_vi": "Chạy mã độc qua trang web",
-   "impact_en": "Remote code execution",
-   "plain_vi": "Lỗ hổng nằm ở nhân trình duyệt Chromium (nền của Chrome và nhiều trình duyệt khác), ở phần xử lý XML. Kẻ xấu tạo một trang web được chế sẵn, ai mở trang đó có thể bị chạy mã độc ngay bên trong trình duyệt.",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-125350",
-   "epss": 0.0621,
-   "epss_pct": 93.9
-  },
-  {
-   "cve": "CVE-2026-124194",
-   "vendor": "Microsoft",
-   "product": "Office",
-   "name": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
-   "added": "2026-11-10",
-   "due": "2026-11-24",
-   "due_in_days": -36,
-   "ransomware": "Unknown",
-   "desc": "Microsoft Office Outlook contains a missing user interaction for potentially unsafe action vulnerability that allows an unauthorized attacker to perform spoofing over a network.",
-   "impact_vi": "Giả mạo danh tính qua mạng",
-   "impact_en": "Actively exploited",
-   "plain_vi": "Lỗ hổng nằm ở Microsoft Outlook (phần mềm đọc email): một hành động nguy hiểm được thực hiện mà không hề hỏi ý kiến người dùng trước. Kẻ xấu lợi dụng điều này để giả mạo danh tính qua mạng.",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-124194",
-   "epss": 0.278,
-   "epss_pct": 98.2
-  },
-  {
-   "cve": "CVE-2026-116606",
-   "vendor": "Barracuda Networks",
-   "product": "Barracuda Email Security Gateway (ESG)",
-   "name": "Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "added": "2026-11-10",
-   "due": "2026-11-13",
-   "due_in_days": -47,
-   "ransomware": "Unknown",
-   "desc": "Barracuda Networks Email Security Gateway (ESG) contains an authentication bypass using an alternate path or channel that could allow an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compat",
-   "impact_vi": "Qua mặt đăng nhập trái phép",
-   "impact_en": "Authentication bypass",
-   "plain_vi": "Lỗ hổng nằm ở Barracuda Email Security Gateway (thiết bị lọc email), ở khâu kiểm tra đăng nhập. Kẻ xấu không cần tài khoản, đi đường vòng để gọi chức năng nhập cấu hình và nạp một bản cấu hình giả mạo vào thiết bị.",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-116606",
-   "epss": 0.734,
-   "epss_pct": 99.5
-  },
-  {
-   "cve": "CVE-2026-111793",
-   "vendor": "Openwave Messaging Limited",
-   "product": "Webtop Media Transcoder",
-   "name": "Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability",
-   "added": "2026-11-10",
-   "due": "2026-11-24",
-   "due_in_days": -36,
-   "ransomware": "Unknown",
-   "desc": "Openwave Messaging Limited Webtop Media Transcoder contains an incorrect resource transfer between spheres vulnerability that may allow an authenticated user to process and convert unintended document types if bypassing the Webmail experien",
-   "impact_vi": "Chuyển đổi loại tài liệu cấm",
-   "impact_en": "Actively exploited",
-   "plain_vi": "Lỗ hổng nằm ở công cụ chuyển đổi file media đi kèm hộp thư webmail của Openwave. Người dùng đã đăng nhập, nếu đi đường vòng ngoài giao diện webmail, có thể bắt hệ thống xử lý và chuyển đổi cả những loại tài liệu vốn không được phép.",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-111793",
-   "epss": 0.0138,
-   "epss_pct": 73.7
+   "epss_pct": 89.2
   }
  ],
  "incidents": [
@@ -1850,6 +1850,20 @@
    "title_vi": "Six Apart Movable Type (CVE-2026-139968): có báo cáo đang bị khai thác ngoài thực tế",
    "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-139968 (Six Apart Movable Type Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
    "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-139968 (Six Apart Movable Type Code Injection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
+  {
+   "date": "2026-12-24",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "also_sources": [],
+   "cve": "CVE-2026-107101",
+   "auto": true,
+   "tag_en": "Exploitation reported",
+   "tag_vi": "Có báo cáo khai thác",
+   "title_en": "Trellix Trellix HX Console (CVE-2026-107101): exploitation in the wild reported",
+   "title_vi": "Trellix Trellix HX Console (CVE-2026-107101): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-107101 (Trellix HX Console Authentication Bypass by Spoofing Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-107101 (Trellix HX Console Authentication Bypass by Spoofing Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
   },
   {
    "date": "2026-12-24",
@@ -2272,8 +2286,8 @@
    "vendor": "Linux",
    "product": "Linux",
    "published": "2026-05-08",
-   "epss": 0.9941,
-   "epss_pct": 99.9,
+   "epss": 0.9976,
+   "epss_pct": 100.0,
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-43284"
   },
   {
