@@ -1,9 +1,9 @@
 {
  "schema": "zeront-coverage-proposal/1",
- "generated_at": "2026-12-31T15:28:46Z",
+ "generated_at": "2026-12-31T21:58:09Z",
  "generator": "tools/gen_coverage.py (NVD CPE -> feed match rules)",
  "scope": "all",
- "examined": 1887,
+ "examined": 1888,
  "rules_generated": 26,
  "rules": [
   {
@@ -45796,6 +45796,27 @@
    },
    "reason": "no-banner-product",
    "reason_detail": "CPE products present but none are banner/generator visible: papercut:papercut_mf, papercut:papercut_ng"
+  },
+  {
+   "cve": "CVE-2026-160777",
+   "kev": {
+    "vendor": "Halo Service Solutions",
+    "product": "HaloPSA",
+    "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "added": "2026-12-31"
+   },
+   "derivation": {
+    "cpe_products_seen": [
+     "usehalo:halopsa"
+    ],
+    "dropped": [],
+    "nvd_description_excerpt": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers",
+    "cpe_products_seen_all_parts": [
+     "a:usehalo:halopsa"
+    ]
+   },
+   "reason": "no-banner-product",
+   "reason_detail": "CPE products present but none are banner/generator visible: usehalo:halopsa"
   },
   {
    "cve": "CVE-2026-161211",

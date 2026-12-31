@@ -1,7 +1,7 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-31T15:28:46Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
-Websites tracked in Vietnam: 61169. KEV catalog total: 1882. New KEV this week: 15. Warnings sent: 808.
+Updated: 2026-12-31T21:58:09Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Websites tracked in Vietnam: 61169. KEV catalog total: 1883. New KEV this week: 16. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
 
@@ -17,10 +17,11 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1882. New KEV this week: 
 - Recorded in the 23 Nov 2026 morning scan. Exploitation conditions are narrow (only specific React Server Components data patterns) - each site needs individual checking.
 - Fix: Upgrade the react-server-dom-* packages to the fixed release for your React branch.
 
-## Newest 100 in CISA KEV (added 2026-11-18 to 2026-12-30)
+## Newest 100 in CISA KEV (added 2026-11-18 to 2026-12-31)
 
 | CVE | Flaw | Impact | CISA due | EPSS |
 |---|---|---|---|---|
+| [CVE-2026-160777](https://www.cve.org/CVERecord?id=CVE-2026-160777) | Halo Service Solutions HaloPSA - Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2027-01-03 | 1% |
 | [CVE-2026-94182](https://www.cve.org/CVERecord?id=CVE-2026-94182) | PaperCut PaperCut NG/MF - PaperCut NG/MF Weak Authentication Vulnerability | Actively exploited | 2027-01-02 | 2% |
 | [CVE-2026-160619](https://www.cve.org/CVERecord?id=CVE-2026-160619) | PaperCut MF - PaperCut MF Deserialization of Untrusted Data Vulnerability | Remote code execution | 2027-01-02 | 4% |
 | [CVE-2026-160618](https://www.cve.org/CVERecord?id=CVE-2026-160618) | PaperCut NG/MF - PaperCut MF External Control of File Name or Path Vulnerability | Actively exploited | 2027-01-13 | 1% |
@@ -120,7 +121,6 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1882. New KEV this week: 
 | [CVE-2026-90817](https://www.cve.org/CVERecord?id=CVE-2026-90817) | Vanderbilt University Research Electronic Data Capture (REDCap) - Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability | Remote code execution | 2026-11-21 | 52% |
 | [CVE-2026-90436](https://www.cve.org/CVERecord?id=CVE-2026-90436) | Apache Axis - Apache Axis Unsafe Reflection Vulnerability | Remote code execution | 2026-11-21 | 100% |
 | [CVE-2026-40217](https://www.cve.org/CVERecord?id=CVE-2026-40217) | BerriAI LiteLLM - BerriAI LiteLLM Unprotected Alternate Channel Vulnerability | Remote code execution | 2026-12-02 | 97% |
-| [CVE-2024-10441](https://www.cve.org/CVERecord?id=CVE-2024-10441) | Synology DiskStation Manager (DSM) - Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability | Remote code execution | 2026-11-21 | 3% |
 
 ## Auto-derived match rules (from NVD data)
 
@@ -165,6 +165,10 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-107101 (Trellix HX Console Authentication Bypass by Spoofing Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)
 
+### 2026-12-31 - Trellix Trellix HX Console (CVE-2026-13403): exploitation in the wild reported
+- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-13403 (Trellix HX Console Server-Side Request Forgery Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
+- Source: [SecurityAffairs](https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
+
 ### 2026-12-31 - Broadcom VMware vCenter (CVE-2026-149566): exploitation in the wild reported
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-149566 (Broadcom VMware vCenter OS Command Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [SecurityWeek](https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/)
@@ -172,10 +176,6 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 ### 2026-12-30 - GLPI Project / Teclib GLPI (CVE-2020-15175): exploitation in the wild reported
 - 2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2020-15175 (Teclib GLPI Files or Directories Accessible to External Parties Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
-
-### 2026-12-29 - Six Apart Movable Type (CVE-2026-139968): exploitation in the wild reported
-- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-139968 (Six Apart Movable Type Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
-- Source: [SecurityAffairs](https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
 
 ### 2026-12-04 - Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems
 - Per the New York Times citing US officials, China-linked hackers used Artex - an open-source AI framework built for defence - to automate intrusions into CIA, FBI and US Department of Agriculture systems. The FBI warned about Artex on Nov 13; the extent of the breaches is still unclear.

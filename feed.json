@@ -1,18 +1,18 @@
 {
  "schema": "zeront-feed/2",
- "generated_at": "2026-12-31T15:28:46Z",
+ "generated_at": "2026-12-31T21:58:09Z",
  "generator": "zeront (by SecuScan)",
  "kev_source": "live",
- "kev_catalog_released": "2026-12-31T14:44:20.9052Z",
+ "kev_catalog_released": "2026-12-31T16:00:17.7836Z",
  "data_policy": "Aggregates only. Individual websites are never named or scored in public data.",
  "stats": {
   "sites_tracked_vn": 61169,
   "warnings_sent": 808,
   "replies_received": 76,
-  "kev_total": 1882,
-  "kev_new_this_week": 15,
+  "kev_total": 1883,
+  "kev_new_this_week": 16,
   "kev_recent_count": 100,
-  "kev_recent_newest_added": "2026-12-30",
+  "kev_recent_newest_added": "2026-12-31",
   "kev_recent_oldest_added": "2026-11-18",
   "aggregates_updated": "2026-11-23"
  },
@@ -84,6 +84,23 @@
   }
  ],
  "kev_recent": [
+  {
+   "cve": "CVE-2026-160777",
+   "vendor": "Halo Service Solutions",
+   "product": "HaloPSA",
+   "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-31",
+   "due": "2027-01-03",
+   "due_in_days": 3,
+   "ransomware": "Unknown",
+   "desc": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute",
+   "impact_vi": "Vượt qua đăng nhập",
+   "impact_en": "Authentication bypass",
+   "plain_vi": null,
+   "link": "https://www.cve.org/CVERecord?id=CVE-2026-160777",
+   "epss": 0.0145,
+   "epss_pct": 74.9
+  },
   {
    "cve": "CVE-2026-94182",
    "vendor": "PaperCut",
@@ -1803,23 +1820,6 @@
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-40217",
    "epss": 0.9699,
    "epss_pct": 99.9
-  },
-  {
-   "cve": "CVE-2024-10441",
-   "vendor": "Synology",
-   "product": "DiskStation Manager (DSM)",
-   "name": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
-   "added": "2026-11-18",
-   "due": "2026-11-21",
-   "due_in_days": -40,
-   "ransomware": "Known",
-   "desc": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
-   "impact_vi": "Chạy lệnh từ xa trên máy",
-   "impact_en": "Remote code execution",
-   "plain_vi": "Lỗ hổng nằm trong phần mềm quản lý ổ lưu trữ mạng Synology, ở một tiến trình chạy nền của hệ thống. Kẻ xấu từ xa gửi dữ liệu giả mạo là chạy được lệnh tùy ý trên thiết bị lưu trữ.",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2024-10441",
-   "epss": 0.0327,
-   "epss_pct": 89.2
   }
  ],
  "incidents": [
@@ -1836,6 +1836,20 @@
    "title_vi": "Trellix Trellix HX Console (CVE-2026-107101): có báo cáo đang bị khai thác ngoài thực tế",
    "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-107101 (Trellix HX Console Authentication Bypass by Spoofing Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
    "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-107101 (Trellix HX Console Authentication Bypass by Spoofing Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
+  },
+  {
+   "date": "2026-12-31",
+   "source_name": "SecurityAffairs",
+   "source_url": "https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+   "also_sources": [],
+   "cve": "CVE-2026-13403",
+   "auto": true,
+   "tag_en": "Exploitation reported",
+   "tag_vi": "Có báo cáo khai thác",
+   "title_en": "Trellix Trellix HX Console (CVE-2026-13403): exploitation in the wild reported",
+   "title_vi": "Trellix Trellix HX Console (CVE-2026-13403): có báo cáo đang bị khai thác ngoài thực tế",
+   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-13403 (Trellix HX Console Server-Side Request Forgery Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
+   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-13403 (Trellix HX Console Server-Side Request Forgery Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
   },
   {
    "date": "2026-12-31",
@@ -1866,20 +1880,6 @@
    "title_vi": "GLPI Project / Teclib GLPI (CVE-2020-15175): có báo cáo đang bị khai thác ngoài thực tế",
    "summary_en": "2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2020-15175 (Teclib GLPI Files or Directories Accessible to External Parties Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
    "summary_vi": "2 tin từ 2 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2020-15175 (Teclib GLPI Files or Directories Accessible to External Parties Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
-  },
-  {
-   "date": "2026-12-29",
-   "source_name": "SecurityAffairs",
-   "source_url": "https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-   "also_sources": [],
-   "cve": "CVE-2026-139968",
-   "auto": true,
-   "tag_en": "Exploitation reported",
-   "tag_vi": "Có báo cáo khai thác",
-   "title_en": "Six Apart Movable Type (CVE-2026-139968): exploitation in the wild reported",
-   "title_vi": "Six Apart Movable Type (CVE-2026-139968): có báo cáo đang bị khai thác ngoài thực tế",
-   "summary_en": "1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-139968 (Six Apart Movable Type Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.",
-   "summary_vi": "1 tin từ 1 nguồn báo chí bảo mật trong 14 ngày qua gắn CVE-2026-139968 (Six Apart Movable Type Code Injection Vulnerability) với khai thác ngoài thực tế. Zeront đang theo dõi lỗ hổng này trên radar KEV; hãy vá hoặc giảm thiểu theo hướng dẫn của hãng."
   },
   {
    "date": "2026-12-04",

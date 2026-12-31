@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Thu, 31 Dec 2026 15:28:46 +0000</lastBuildDate>
+ <lastBuildDate>Thu, 31 Dec 2026 21:58:09 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -25,6 +25,13 @@
    <guid>https://www.cve.org/CVERecord?id=CVE-2026-126187</guid>
    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
    <description>react-server-dom-webpack / parcel / turbopack on React 19.0.0 before fixes 19.0.9, 19.1.10, 19.2.9, 19.3.1 Fix: Upgrade the react-server-dom-* packages to the fixed release for your React branch. Confirmed affected sites in Vietnam (aggregate): 10.</description>
+  </item>
+  <item>
+   <title>CVE-2026-160777 - Halo Service Solutions HaloPSA: Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability</title>
+   <link>https://www.cve.org/CVERecord?id=CVE-2026-160777</link>
+   <guid>https://www.cve.org/CVERecord?id=CVE-2026-160777</guid>
+   <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+   <description>Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute</description>
   </item>
   <item>
    <title>CVE-2026-94182 - PaperCut PaperCut NG/MF: PaperCut NG/MF Weak Authentication Vulnerability</title>
@@ -720,18 +727,18 @@
    <description>Lỗ hổng nằm ở LiteLLM (cổng kết nối tới các dịch vụ AI), tại một địa chỉ chức năng thử nghiệm không được bảo vệ. Kẻ xấu từ xa truy cập vào địa chỉ đó là chạy được lệnh tùy ý trên máy chủ. BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.</description>
   </item>
   <item>
-   <title>CVE-2024-10441 - Synology DiskStation Manager (DSM): Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability</title>
-   <link>https://www.cve.org/CVERecord?id=CVE-2024-10441</link>
-   <guid>https://www.cve.org/CVERecord?id=CVE-2024-10441</guid>
-   <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-   <description>Lỗ hổng nằm trong phần mềm quản lý ổ lưu trữ mạng Synology, ở một tiến trình chạy nền của hệ thống. Kẻ xấu từ xa gửi dữ liệu giả mạo là chạy được lệnh tùy ý trên thiết bị lưu trữ. Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.</description>
-  </item>
-  <item>
    <title>[Incident] Trellix Trellix HX Console (CVE-2026-107101): exploitation in the wild reported</title>
    <link>https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html</link>
    <guid>https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html</guid>
    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
    <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-107101 (Trellix HX Console Authentication Bypass by Spoofing Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+  </item>
+  <item>
+   <title>[Incident] Trellix Trellix HX Console (CVE-2026-13403): exploitation in the wild reported</title>
+   <link>https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html</link>
+   <guid>https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html</guid>
+   <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-13403 (Trellix HX Console Server-Side Request Forgery Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] Broadcom VMware vCenter (CVE-2026-149566): exploitation in the wild reported</title>
@@ -746,13 +753,6 @@
    <guid>https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html</guid>
    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
    <description>2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2020-15175 (Teclib GLPI Files or Directories Accessible to External Parties Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
-  </item>
-  <item>
-   <title>[Incident] Six Apart Movable Type (CVE-2026-139968): exploitation in the wild reported</title>
-   <link>https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html</link>
-   <guid>https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html</guid>
-   <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-139968 (Six Apart Movable Type Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems</title>
