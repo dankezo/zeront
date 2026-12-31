@@ -1,7 +1,7 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-30T17:48:10Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
-Websites tracked in Vietnam: 61169. KEV catalog total: 1882. New KEV this week: 19. Warnings sent: 808.
+Updated: 2026-12-31T06:53:05Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Websites tracked in Vietnam: 61169. KEV catalog total: 1882. New KEV this week: 15. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
 
@@ -162,7 +162,7 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1882. New KEV this week: 
 Major public security incidents - breaches, supply-chain compromises and platform incidents. These are not CVEs and carry no Vietnam affected count.
 
 ### 2026-12-30 - GLPI Project / Teclib GLPI (CVE-2020-15175): exploitation in the wild reported
-- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2020-15175 (Teclib GLPI Files or Directories Accessible to External Parties Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
+- 2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2020-15175 (Teclib GLPI Files or Directories Accessible to External Parties Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
 
 ### 2026-12-29 - Six Apart Movable Type (CVE-2026-139968): exploitation in the wild reported
@@ -172,10 +172,6 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 ### 2026-12-24 - Trellix Trellix HX Console (CVE-2026-107101): exploitation in the wild reported
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-107101 (Trellix HX Console Authentication Bypass by Spoofing Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
-
-### 2026-12-24 - Quantum CatDV (CVE-2026-156441): exploitation in the wild reported
-- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-156441 (Quantum CatDV Server Missing Authentication for Critical Function Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
-- Source: [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
 
 ### 2026-12-04 - Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems
 - Per the New York Times citing US officials, China-linked hackers used Artex - an open-source AI framework built for defence - to automate intrusions into CIA, FBI and US Department of Agriculture systems. The FBI warned about Artex on Nov 13; the extent of the breaches is still unclear.
