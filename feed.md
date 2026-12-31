@@ -1,6 +1,6 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-31T06:53:05Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Updated: 2026-12-31T15:28:46Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
 Websites tracked in Vietnam: 61169. KEV catalog total: 1882. New KEV this week: 15. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
@@ -21,12 +21,12 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1882. New KEV this week: 
 
 | CVE | Flaw | Impact | CISA due | EPSS |
 |---|---|---|---|---|
-| [CVE-2026-94182](https://www.cve.org/CVERecord?id=CVE-2026-94182) | PaperCut PaperCut NG/MF - PaperCut NG/MF Weak Authentication Vulnerability | Actively exploited | 2027-01-02 | 1% |
-| [CVE-2026-160619](https://www.cve.org/CVERecord?id=CVE-2026-160619) | PaperCut MF - PaperCut MF Deserialization of Untrusted Data Vulnerability | Remote code execution | 2027-01-02 | 1% |
+| [CVE-2026-94182](https://www.cve.org/CVERecord?id=CVE-2026-94182) | PaperCut PaperCut NG/MF - PaperCut NG/MF Weak Authentication Vulnerability | Actively exploited | 2027-01-02 | 2% |
+| [CVE-2026-160619](https://www.cve.org/CVERecord?id=CVE-2026-160619) | PaperCut MF - PaperCut MF Deserialization of Untrusted Data Vulnerability | Remote code execution | 2027-01-02 | 4% |
 | [CVE-2026-160618](https://www.cve.org/CVERecord?id=CVE-2026-160618) | PaperCut NG/MF - PaperCut MF External Control of File Name or Path Vulnerability | Actively exploited | 2027-01-13 | 1% |
 | [CVE-2026-160616](https://www.cve.org/CVERecord?id=CVE-2026-160616) | PaperCut PaperCut NG/MF - PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability | Actively exploited | 2027-01-13 | 1% |
-| [CVE-2026-149566](https://www.cve.org/CVERecord?id=CVE-2026-149566) | Broadcom VMware vCenter - Broadcom VMware vCenter OS Command Injection Vulnerability | Remote code execution | 2027-01-02 | 1% |
-| [CVE-2026-13403](https://www.cve.org/CVERecord?id=CVE-2026-13403) | Trellix Trellix HX Console - Trellix HX Console Server-Side Request Forgery Vulnerability | Server-side request forgery | 2027-01-02 | 1% |
+| [CVE-2026-149566](https://www.cve.org/CVERecord?id=CVE-2026-149566) | Broadcom VMware vCenter - Broadcom VMware vCenter OS Command Injection Vulnerability | Remote code execution | 2027-01-02 | 2% |
+| [CVE-2026-13403](https://www.cve.org/CVERecord?id=CVE-2026-13403) | Trellix Trellix HX Console - Trellix HX Console Server-Side Request Forgery Vulnerability | Server-side request forgery | 2027-01-02 | 2% |
 | [CVE-2026-107105](https://www.cve.org/CVERecord?id=CVE-2026-107105) | Trellix Trellix HX Console - Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2027-01-02 | 1% |
 | [CVE-2026-107101](https://www.cve.org/CVERecord?id=CVE-2026-107101) | Trellix Trellix HX Console - Trellix HX Console Authentication Bypass by Spoofing Vulnerability | Authentication bypass | 2027-01-02 | 1% |
 | [CVE-2026-52728](https://www.cve.org/CVERecord?id=CVE-2026-52728) | pluginsGLPI GenericObject - pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability | Remote code execution | 2027-01-01 | 2% |
@@ -34,7 +34,7 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1882. New KEV this week: 
 | [CVE-2026-149358](https://www.cve.org/CVERecord?id=CVE-2026-149358) | CAREL boss Supervisors - CAREL boss Supervisors Use of Weak Credentials Vulnerability | Actively exploited | 2027-01-01 | - |
 | [CVE-2020-15175](https://www.cve.org/CVERecord?id=CVE-2020-15175) | GLPI Project / Teclib GLPI - Teclib GLPI Files or Directories Accessible to External Parties Vulnerability | Actively exploited | 2027-01-01 | 70% |
 | [CVE-2026-155261](https://www.cve.org/CVERecord?id=CVE-2026-155261) | Rocket Software Rocket Terminal Emulator - Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability | Authentication bypass | 2026-12-31 | 2% |
-| [CVE-2026-152654](https://www.cve.org/CVERecord?id=CVE-2026-152654) | SonicWall SMA1000 Appliances - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2026-12-31 | 3% |
+| [CVE-2026-152654](https://www.cve.org/CVERecord?id=CVE-2026-152654) | SonicWall SMA1000 Appliances - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2026-12-31 | 7% |
 | [CVE-2026-139968](https://www.cve.org/CVERecord?id=CVE-2026-139968) | Six Apart Movable Type - Six Apart Movable Type Code Injection Vulnerability | Actively exploited | 2026-12-31 | 9% |
 | [CVE-2026-156442](https://www.cve.org/CVERecord?id=CVE-2026-156442) | Quantum CatDV - Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability | Actively exploited | 2026-12-26 | 2% |
 | [CVE-2026-156441](https://www.cve.org/CVERecord?id=CVE-2026-156441) | Quantum CatDV - Quantum CatDV Server Missing Authentication for Critical Function Vulnerability | Authentication bypass | 2026-12-26 | 3% |
@@ -161,6 +161,14 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1882. New KEV this week: 
 
 Major public security incidents - breaches, supply-chain compromises and platform incidents. These are not CVEs and carry no Vietnam affected count.
 
+### 2026-12-31 - Trellix Trellix HX Console (CVE-2026-107101): exploitation in the wild reported
+- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-107101 (Trellix HX Console Authentication Bypass by Spoofing Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
+- Source: [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)
+
+### 2026-12-31 - Broadcom VMware vCenter (CVE-2026-149566): exploitation in the wild reported
+- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-149566 (Broadcom VMware vCenter OS Command Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
+- Source: [SecurityWeek](https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/)
+
 ### 2026-12-30 - GLPI Project / Teclib GLPI (CVE-2020-15175): exploitation in the wild reported
 - 2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2020-15175 (Teclib GLPI Files or Directories Accessible to External Parties Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
@@ -168,10 +176,6 @@ Major public security incidents - breaches, supply-chain compromises and platfor
 ### 2026-12-29 - Six Apart Movable Type (CVE-2026-139968): exploitation in the wild reported
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-139968 (Six Apart Movable Type Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [SecurityAffairs](https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
-
-### 2026-12-24 - Trellix Trellix HX Console (CVE-2026-107101): exploitation in the wild reported
-- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-107101 (Trellix HX Console Authentication Bypass by Spoofing Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
-- Source: [The Hacker News](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
 
 ### 2026-12-04 - Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems
 - Per the New York Times citing US officials, China-linked hackers used Artex - an open-source AI framework built for defence - to automate intrusions into CIA, FBI and US Department of Agriculture systems. The FBI warned about Artex on Nov 13; the extent of the breaches is still unclear.

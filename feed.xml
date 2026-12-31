@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Thu, 31 Dec 2026 06:53:05 +0000</lastBuildDate>
+ <lastBuildDate>Thu, 31 Dec 2026 15:28:46 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -727,6 +727,20 @@
    <description>Lỗ hổng nằm trong phần mềm quản lý ổ lưu trữ mạng Synology, ở một tiến trình chạy nền của hệ thống. Kẻ xấu từ xa gửi dữ liệu giả mạo là chạy được lệnh tùy ý trên thiết bị lưu trữ. Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.</description>
   </item>
   <item>
+   <title>[Incident] Trellix Trellix HX Console (CVE-2026-107101): exploitation in the wild reported</title>
+   <link>https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html</link>
+   <guid>https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html</guid>
+   <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-107101 (Trellix HX Console Authentication Bypass by Spoofing Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+  </item>
+  <item>
+   <title>[Incident] Broadcom VMware vCenter (CVE-2026-149566): exploitation in the wild reported</title>
+   <link>https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/</link>
+   <guid>https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/</guid>
+   <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-149566 (Broadcom VMware vCenter OS Command Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+  </item>
+  <item>
    <title>[Incident] GLPI Project / Teclib GLPI (CVE-2020-15175): exploitation in the wild reported</title>
    <link>https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html</link>
    <guid>https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html</guid>
@@ -739,13 +753,6 @@
    <guid>https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html</guid>
    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
    <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-139968 (Six Apart Movable Type Code Injection Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
-  </item>
-  <item>
-   <title>[Incident] Trellix Trellix HX Console (CVE-2026-107101): exploitation in the wild reported</title>
-   <link>https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html</link>
-   <guid>https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html</guid>
-   <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-107101 (Trellix HX Console Authentication Bypass by Spoofing Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] Open-source AI tool Artex used in breaches of CIA, FBI and USDA systems</title>
