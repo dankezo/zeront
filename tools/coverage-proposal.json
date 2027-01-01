@@ -1,6 +1,6 @@
 {
  "schema": "zeront-coverage-proposal/1",
- "generated_at": "2027-01-01T11:27:33Z",
+ "generated_at": "2027-01-01T20:05:08Z",
  "generator": "tools/gen_coverage.py (NVD CPE -> feed match rules)",
  "scope": "all",
  "examined": 1888,
@@ -45418,10 +45418,12 @@
    },
    "derivation": {
     "cpe_products_seen": [],
-    "dropped": []
+    "dropped": [],
+    "nvd_description_excerpt": "CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 20260501, contain a built-in privileged service account with predictable credentials. An unauthenticated remote attacker with network access to the web management interface can obtai",
+    "cpe_products_seen_all_parts": []
    },
-   "reason": "no-nvd-record",
-   "reason_detail": "NVD API returned no record"
+   "reason": "no-configurations",
+   "reason_detail": "NVD record has no CPE configurations (range, if any, is prose-only)"
   },
   {
    "cve": "CVE-2026-149566",
