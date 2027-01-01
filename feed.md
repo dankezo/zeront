@@ -1,6 +1,6 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2026-12-31T21:58:09Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Updated: 2027-01-01T11:27:33Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
 Websites tracked in Vietnam: 61169. KEV catalog total: 1883. New KEV this week: 16. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
@@ -160,6 +160,10 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1883. New KEV this week: 
 ## Notable incidents & breaches (curated)
 
 Major public security incidents - breaches, supply-chain compromises and platform incidents. These are not CVEs and carry no Vietnam affected count.
+
+### 2027-01-01 - Halo Service Solutions HaloPSA (CVE-2026-160777): exploitation in the wild reported
+- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-160777 (Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
+- Source: [The Hacker News](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html)
 
 ### 2026-12-31 - Trellix Trellix HX Console (CVE-2026-107101): exploitation in the wild reported
 - 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-107101 (Trellix HX Console Authentication Bypass by Spoofing Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
