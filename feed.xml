@@ -4,7 +4,7 @@
  <link>https://secuscan.dannyphan.me/radar/</link>
  <description>New exploited vulnerabilities (CISA KEV), tracked flaws in Vietnam with aggregate impact figures, and fixes. Aggregates only - individual websites are never named.</description>
  <language>vi</language>
- <lastBuildDate>Fri, 01 Jan 2027 11:27:33 +0000</lastBuildDate>
+ <lastBuildDate>Sat, 02 Jan 2027 07:53:43 +0000</lastBuildDate>
   <item>
    <title>[Tracked in Vietnam] CVE-2026-123007 - nginx HTTP/2 - 'nginx2root' privilege escalation</title>
    <link>https://www.cve.org/CVERecord?id=CVE-2026-123007</link>
@@ -731,7 +731,7 @@
    <link>https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html</link>
    <guid>https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html</guid>
    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-   <description>1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-160777 (Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
+   <description>2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-160777 (Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.</description>
   </item>
   <item>
    <title>[Incident] Trellix Trellix HX Console (CVE-2026-107101): exploitation in the wild reported</title>

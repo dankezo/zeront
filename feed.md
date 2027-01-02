@@ -1,6 +1,6 @@
 # Zeront - Vulnerability Radar (by SecuScan)
 
-Updated: 2027-01-01T11:27:33Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
+Updated: 2027-01-02T07:53:43Z (UTC). Sources: CISA KEV, FIRST EPSS, SecuScan Vietnam scan aggregates.
 Websites tracked in Vietnam: 61169. KEV catalog total: 1883. New KEV this week: 16. Warnings sent: 808.
 
 ## Tracked in Vietnam (verified affected counts)
@@ -21,13 +21,13 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1883. New KEV this week: 
 
 | CVE | Flaw | Impact | CISA due | EPSS |
 |---|---|---|---|---|
-| [CVE-2026-160777](https://www.cve.org/CVERecord?id=CVE-2026-160777) | Halo Service Solutions HaloPSA - Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2027-01-03 | 1% |
+| [CVE-2026-160777](https://www.cve.org/CVERecord?id=CVE-2026-160777) | Halo Service Solutions HaloPSA - Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2027-01-03 | 9% |
 | [CVE-2026-94182](https://www.cve.org/CVERecord?id=CVE-2026-94182) | PaperCut PaperCut NG/MF - PaperCut NG/MF Weak Authentication Vulnerability | Actively exploited | 2027-01-02 | 2% |
 | [CVE-2026-160619](https://www.cve.org/CVERecord?id=CVE-2026-160619) | PaperCut MF - PaperCut MF Deserialization of Untrusted Data Vulnerability | Remote code execution | 2027-01-02 | 4% |
 | [CVE-2026-160618](https://www.cve.org/CVERecord?id=CVE-2026-160618) | PaperCut NG/MF - PaperCut MF External Control of File Name or Path Vulnerability | Actively exploited | 2027-01-13 | 1% |
 | [CVE-2026-160616](https://www.cve.org/CVERecord?id=CVE-2026-160616) | PaperCut PaperCut NG/MF - PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability | Actively exploited | 2027-01-13 | 1% |
-| [CVE-2026-149566](https://www.cve.org/CVERecord?id=CVE-2026-149566) | Broadcom VMware vCenter - Broadcom VMware vCenter OS Command Injection Vulnerability | Remote code execution | 2027-01-02 | 2% |
-| [CVE-2026-13403](https://www.cve.org/CVERecord?id=CVE-2026-13403) | Trellix Trellix HX Console - Trellix HX Console Server-Side Request Forgery Vulnerability | Server-side request forgery | 2027-01-02 | 2% |
+| [CVE-2026-149566](https://www.cve.org/CVERecord?id=CVE-2026-149566) | Broadcom VMware vCenter - Broadcom VMware vCenter OS Command Injection Vulnerability | Remote code execution | 2027-01-02 | 5% |
+| [CVE-2026-13403](https://www.cve.org/CVERecord?id=CVE-2026-13403) | Trellix Trellix HX Console - Trellix HX Console Server-Side Request Forgery Vulnerability | Server-side request forgery | 2027-01-02 | 3% |
 | [CVE-2026-107105](https://www.cve.org/CVERecord?id=CVE-2026-107105) | Trellix Trellix HX Console - Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2027-01-02 | 1% |
 | [CVE-2026-107101](https://www.cve.org/CVERecord?id=CVE-2026-107101) | Trellix Trellix HX Console - Trellix HX Console Authentication Bypass by Spoofing Vulnerability | Authentication bypass | 2027-01-02 | 1% |
 | [CVE-2026-52728](https://www.cve.org/CVERecord?id=CVE-2026-52728) | pluginsGLPI GenericObject - pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability | Remote code execution | 2027-01-01 | 2% |
@@ -36,7 +36,7 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1883. New KEV this week: 
 | [CVE-2020-15175](https://www.cve.org/CVERecord?id=CVE-2020-15175) | GLPI Project / Teclib GLPI - Teclib GLPI Files or Directories Accessible to External Parties Vulnerability | Actively exploited | 2027-01-01 | 70% |
 | [CVE-2026-155261](https://www.cve.org/CVERecord?id=CVE-2026-155261) | Rocket Software Rocket Terminal Emulator - Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability | Authentication bypass | 2026-12-31 | 2% |
 | [CVE-2026-152654](https://www.cve.org/CVERecord?id=CVE-2026-152654) | SonicWall SMA1000 Appliances - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability | Authentication bypass | 2026-12-31 | 7% |
-| [CVE-2026-139968](https://www.cve.org/CVERecord?id=CVE-2026-139968) | Six Apart Movable Type - Six Apart Movable Type Code Injection Vulnerability | Actively exploited | 2026-12-31 | 9% |
+| [CVE-2026-139968](https://www.cve.org/CVERecord?id=CVE-2026-139968) | Six Apart Movable Type - Six Apart Movable Type Code Injection Vulnerability | Actively exploited | 2026-12-31 | 11% |
 | [CVE-2026-156442](https://www.cve.org/CVERecord?id=CVE-2026-156442) | Quantum CatDV - Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability | Actively exploited | 2026-12-26 | 2% |
 | [CVE-2026-156441](https://www.cve.org/CVERecord?id=CVE-2026-156441) | Quantum CatDV - Quantum CatDV Server Missing Authentication for Critical Function Vulnerability | Authentication bypass | 2026-12-26 | 3% |
 | [CVE-2026-144980](https://www.cve.org/CVERecord?id=CVE-2026-144980) | Six Apart Movable Type - Six Apart Movable Type Observable Discrepancy Vulnerability | Information disclosure | 2026-12-26 | 1% |
@@ -94,7 +94,7 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1883. New KEV this week: 
 | [CVE-2026-145693](https://www.cve.org/CVERecord?id=CVE-2026-145693) | Microsoft Exchange Server - Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability | Cross-site scripting | 2026-12-10 | 37% |
 | [CVE-2026-139934](https://www.cve.org/CVERecord?id=CVE-2026-139934) | Microsoft Azure API Management (APIM) - Microsoft Azure API Management Incorrect Authorization Vulnerability | Actively exploited | 2026-12-07 | 12% |
 | [CVE-2026-87887](https://www.cve.org/CVERecord?id=CVE-2026-87887) | Acronis Acronis Backup - Acronis Acronis Backup Incorrect Authorization Vulnerability | Information disclosure | 2026-12-17 | 5% |
-| [CVE-2026-61500](https://www.cve.org/CVERecord?id=CVE-2026-61500) | Rejetto HTTP File Server (HFS) - Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability | Remote code execution | 2026-12-03 | 64% |
+| [CVE-2026-61500](https://www.cve.org/CVERecord?id=CVE-2026-61500) | Rejetto HTTP File Server (HFS) - Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability | Remote code execution | 2026-12-03 | 66% |
 | [CVE-2026-125160](https://www.cve.org/CVERecord?id=CVE-2026-125160) | TYPO3 TYPO3 CMS - TYPO3 CMS Information Disclosure Vulnerability | Cross-site scripting | 2026-12-14 | 1% |
 | [CVE-2026-136716](https://www.cve.org/CVERecord?id=CVE-2026-136716) | Drupal Core - Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability | Actively exploited | 2026-11-30 | 65% |
 | [CVE-2026-129243](https://www.cve.org/CVERecord?id=CVE-2026-129243) | OSGeo GeoServer - OSGeo GeoServer Incorrect Authorization Vulnerability | Remote code execution | 2026-11-30 | 40% |
@@ -162,7 +162,7 @@ Websites tracked in Vietnam: 61169. KEV catalog total: 1883. New KEV this week: 
 Major public security incidents - breaches, supply-chain compromises and platform incidents. These are not CVEs and carry no Vietnam affected count.
 
 ### 2027-01-01 - Halo Service Solutions HaloPSA (CVE-2026-160777): exploitation in the wild reported
-- 1 report(s) from 1 security outlet(s) in the last 14 days link CVE-2026-160777 (Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
+- 2 report(s) from 2 security outlet(s) in the last 14 days link CVE-2026-160777 (Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability) to real-world exploitation. Zeront tracks this flaw in its KEV radar; patch or mitigate per vendor guidance.
 - Source: [The Hacker News](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html)
 
 ### 2026-12-31 - Trellix Trellix HX Console (CVE-2026-107101): exploitation in the wild reported
